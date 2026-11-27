@@ -1,8 +1,8 @@
 ---
 title: "Le budget de vos prestataires, au fil des priorités"
-description: "Les prestations incluses et les dates de paiement donnent une lecture plus précise des devis, au-delà du montant annoncé."
+description: "Deux simulations pour 50 et 100 invités et un tableau par poste pour répartir le budget de vos prestataires et comparer leurs devis de mariage."
 pubDate: 2026-09-23
-updatedDate: 2026-10-27
+updatedDate: 2026-11-27
 category: "organisation-accompagnement"
 tags:
   - budget mariage
@@ -14,6 +14,24 @@ draft: false
 Les premiers devis arrivent sur la table. L’un comprend le matériel, l’autre ajoute la livraison. Derrière les montants, des prestations différentes se dessinent.
 
 Votre budget donne un cadre à la réception. Vos priorités lui donnent une direction, sans obligation de retenir toutes les idées envisagées.
+
+## Deux exemples de budget pour 50 et 100 invités
+
+Ces deux simulations montrent comment répartir une enveloppe. Les montants sont des hypothèses de calcul, pas des moyennes du marché ni des devis.
+
+| Poste | 50 invités | 100 invités |
+| --- | ---: | ---: |
+| Location du lieu | 1 500 € | 2 000 € |
+| Repas et service, à 55 € par personne | 2 750 € | 5 500 € |
+| Reportage photo | 1 000 € | 1 200 € |
+| DJ et sonorisation | 650 € | 800 € |
+| Fleurs et décoration | 350 € | 500 € |
+| Réserve pour les imprévus | 250 € | 400 € |
+| **Total simulé** | **6 500 €** | **10 400 €** |
+
+Les deux exemples supposent la même formule de repas. Ils ne couvrent pas les boissons, la vidéo, l’organisation, les tenues, les alliances ni l’hébergement. Demandez un devis pour chaque dépense non incluse avant de fixer votre enveloppe.
+
+Pour affiner les postes, notez les [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/) et vérifiez ce qui différencie les offres lorsque vous [choisissez votre photographe](/blog/comment-choisir-photographe-mariage/). Si vous souhaitez aussi un film, prévoyez une ligne séparée à partir du [guide sur le prix d’un vidéaste de mariage](/blog/prix-moyen-videaste-mariage/).
 
 ## Les priorités comme point de départ
 
@@ -38,7 +56,7 @@ Les points suivants donnent de la matière à la comparaison :
 - Les options et les heures supplémentaires.
 - Les tâches ou dépenses qui restent à votre charge.
 
-Les [questions autour du traiteur](/blog/questions-poser-traiteur-mariage/) illustrent cette lecture. Le service et la vaisselle peuvent différencier deux offres au prix par personne voisin.
+Le service et la vaisselle peuvent différencier deux offres au prix par personne voisin.
 
 ## Une place pour les ajustements
 

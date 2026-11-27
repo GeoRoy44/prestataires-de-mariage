@@ -2,7 +2,7 @@
 title: "Votre traiteur de mariage : les questions autour de la table"
 description: "Du menu à l’installation, les échanges avec le traiteur précisent le repas, le service et les possibilités pour vos invités."
 pubDate: 2026-09-22
-updatedDate: 2026-10-27
+updatedDate: 2026-11-27
 category: "reception-restauration"
 tags:
   - traiteur mariage
@@ -14,6 +14,17 @@ draft: false
 La liste des convives se précise et le repas entre dans les discussions. Un buffet vous attire, tandis qu’un dîner servi offre une autre organisation.
 
 Au-delà des plats, la prestation réunit parfois le service, le matériel et la livraison. Leur présence dans l’offre reste à confirmer.
+
+## La checklist à garder pendant le rendez-vous
+
+- Que couvrent le prix par invité et le prix total TTC : cocktail, repas, boissons et service ?
+- Quel est le minimum de couverts et jusqu’à quand peut-on en modifier le nombre ?
+- Quels menus proposez-vous pour les enfants et les personnes qui suivent un régime particulier ? Comment gérez-vous les allergènes ?
+- La vaisselle, le nappage, la livraison et le rangement sont-ils inclus ?
+- De quels équipements et accès avez-vous besoin sur place ? Que prévoyez-vous si le repas doit être déplacé à l’intérieur ?
+- Quelles sont les conditions de paiement, de report et d’annulation, et combien coûte une heure de service supplémentaire ?
+
+Demandez une réponse écrite pour les options qui changent le prix ou les tâches à votre charge.
 
 ## Le repas dans le rythme de votre réception
 

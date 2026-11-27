@@ -15,31 +15,31 @@ Les cinq pistes suivantes annoncent Tours ou son secteur. Les mots de style prov
 
 ### Clémentine Photographe
 
-Le site se présente comme une activité de photographie de mariage à Tours. Le reportage et la discrétion sont mis en avant dans la présentation.
+Tours est la zone annoncée. La présentation met en avant le reportage et la discrétion pendant la journée.
 
 Source : [site de Clémentine Photographe](https://clementine-photographe.com/).
 
 ### Mélodie Lochon
 
-La présentation associe Tours, mariage et moments de vie. L’approche annoncée peut se découvrir sur des réalisations complètes.
+Tours figure dans la présentation, qui associe mariage et moments de vie. Demandez à voir un reportage complet pour comparer les images.
 
 Source : [site de Mélodie Lochon](https://melodielochon.fr/).
 
 ### Jean-Christophe Coutand-Méheut / Un Instant Photo
 
-Le site présente un photographe professionnel basé à Tours, avec une activité de mariage. La personne présente et les formules restent à confirmer.
+Le photographe se présente comme basé à Tours et propose des reportages de mariage. Vérifiez qui sera présent et quelles durées sont proposées.
 
 Source : [site Un Instant Photo](https://uninstantphoto.com/).
 
 ### Brian Photographe
 
-Une page est dédiée aux reportages de mariage à Tours. Cette couverture ne suffit pas à établir une implantation dans la commune.
+Une page présente les reportages de mariage à Tours. La ville est une zone couverte, sans preuve d’implantation dans la commune.
 
 Source : [page mariage à Tours](https://www.brianphotographe.com/photographe-mariage-tours/).
 
 ### Essentielles
 
-Le site indique une activité basée à Tours et cite le mariage parmi ses prestations. Les modalités du reportage nécessitent un échange spécifique.
+L’activité se présente comme basée à Tours et cite le mariage parmi ses prestations. Demandez quels moments peuvent être couverts et comment les photos sont livrées.
 
 Source : [site Essentielles](https://www.essentielles-pro.fr/).
 

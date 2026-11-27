@@ -2,7 +2,7 @@
 title: "Le photographe de votre mariage : un regard et des repères"
 description: "Les reportages complets, les moments couverts et les conditions de livraison éclairent la rencontre avec votre photographe."
 pubDate: 2026-09-24
-updatedDate: 2026-10-27
+updatedDate: 2026-11-27
 category: "photographie-video"
 tags:
   - photographe mariage
@@ -31,15 +31,15 @@ La place des images posées et des scènes spontanées mérite aussi votre atten
 
 ## Les contours de la prestation
 
-Un devis détaillé permet de rapprocher le style et les conditions proposées :
+Demandez la même chose à chaque photographe pour comparer les offres sur une base commune.
 
-- Les horaires et la durée de présence.
-- Le nombre de photographes.
-- Les images livrées et les retouches prévues.
-- Le format et le délai de livraison.
-- La galerie en ligne, si elle existe dans l’offre.
-- Les albums et les tirages, inclus ou optionnels.
-- Les déplacements et les éventuels frais d’hébergement.
+| Point à comparer | Ce qu’il faut demander |
+| --- | --- |
+| Galerie complète | Un mariage photographié dans des conditions proches des vôtres, de la cérémonie à la soirée si elle est couverte. |
+| Durée et équipe | Les heures de début et de fin, les moments couverts et le nombre de photographes présents. |
+| Images livrées | Le nombre de photos, les retouches, le format des fichiers et la place éventuelle de l’album et des tirages. |
+| Délai | La date ou le délai écrit de livraison et la durée d’accès à la galerie en ligne. |
+| Contrat | Les frais de déplacement, les conditions de report et les droits d’utilisation des images. |
 
 Une galerie ou un album ne peut être supposé compris. Une confirmation écrite précise la place de chaque élément.
 

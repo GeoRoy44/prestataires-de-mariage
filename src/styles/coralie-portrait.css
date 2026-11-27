@@ -1,6 +1,5 @@
 .coralie-portrait { margin: 0; min-width: 0; }
 .coralie-portrait img { display: block; width: 100%; height: auto; border-radius: 16px; }
-.coralie-portrait figcaption { margin-top: 8px; color: #5e5047; font-size: .8rem; line-height: 1.45; }
 
 .coralie-home {
   display: grid;

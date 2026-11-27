@@ -1,14 +1,26 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
+import CoraliePortrait from '../components/CoraliePortrait.astro';
 ---
-<BaseLayout title="À propos : des repères au fil de vos préparatifs" description="Prestataires de Mariage accompagne vos recherches avec des critères concrets et une place pour les envies de chaque couple.">
+<BaseLayout title="À propos : Coralie Foussard et Prestataires de Mariage" description="Découvrez le parcours de Coralie Foussard, wedding planner depuis 2015, et la méthode de nos guides pour choisir vos prestataires de mariage.">
   <Breadcrumbs items={[{label:'À propos'}]}/>
   <section class="section"><div class="container prose">
     <p class="eyebrow">Notre démarche</p>
     <h1>Des guides pour choisir, sans dicter vos choix.</h1>
     <p class="lead">Vous posez deux devis côte à côte. L’un coûte moins cher, mais vous ne savez pas qui installe le matériel ni quand la prestation prend fin. Que comparer, au juste ?</p>
     <p>Prestataires de Mariage est un média-guide français. Nous écrivons pour les couples qui cherchent à comprendre une offre, préparer un rendez-vous ou savoir ce qu’ils peuvent confier à quelqu’un d’autre. Vous trouverez ici des guides et des comparatifs documentaires, plutôt qu’un annuaire.</p>
+    <section id="coralie-foussard" class="coralie-about" aria-labelledby="titre-coralie">
+      <h2 id="titre-coralie">Coralie Foussard, du Mans aux mariages à l’étranger</h2>
+      <div class="coralie-about-grid">
+        <div>
+          <p>Coralie Foussard vient du Mans et a grandi en partie à Strasbourg. C’est là qu’elle découvre le métier en 2013, lors d’un stage de six mois dans une agence qui organise des mariages en Europe. Comment accueillir des proches qui arrivent de loin ? Elle apprend à organiser les trajets, à coordonner les prestataires sur place et à prévoir du temps pour que chacun profite du séjour.</p>
+          <p>L’année suivante, une autre agence strasbourgeoise lui fait découvrir les réceptions en région parisienne et dans l’Est de la France. Coralie se lance à son compte en 2015, puis recrute ses deux premiers salariés en 2019. Au fil des années, son travail la mène du Mans à Lille, Strasbourg et Paris, et jusqu’en Scandinavie.</p>
+        </div>
+        <CoraliePortrait variant="neige" />
+      </div>
+      <p>Coralie a créé Top Mariage pour écrire sur les préparatifs en dehors de son activité d’agence. Elle collabore aussi avec Lilou Ann Sanchez sur Saison Mariage. D’ailleurs, à ses yeux, le planning sert surtout à vous laisser profiter de vos proches et à célébrer le chemin que vous avez déjà parcouru à deux. Cette journée peut compter longtemps même si elle ne se déroule pas exactement comme prévu.</p>
+    </section>
     <h2>Ce que nous regardons dans une offre</h2>
     <p>Une question toute simple peut changer la lecture du devis : qui remet la salle en ordre après la fête ? Voici ce que nos guides vous aident à regarder avant de signer :</p>
     <ul>

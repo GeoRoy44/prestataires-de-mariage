@@ -1,0 +1,16 @@
+---
+import '../styles/coralie-portrait.css';
+
+interface Props {
+  variant: 'bureau' | 'neige';
+}
+
+const { variant } = Astro.props;
+const portrait = variant === 'bureau'
+  ? { width: 640, height: 758, alt: 'Portrait illustré de Coralie Foussard à son bureau' }
+  : { width: 768, height: 910, alt: 'Portrait illustré de Coralie Foussard sous la neige' };
+---
+<figure class="coralie-portrait">
+  <img src={`/images/coralie-foussard-${variant}.webp`} {...portrait} loading="lazy" decoding="async" />
+  <figcaption>Illustration générée par IA</figcaption>
+</figure>

@@ -23,3 +23,19 @@
 .article .comparison-table caption{padding:16px 20px;background:#f1eee7;color:#1e2424;text-align:left}
 @media(max-width:760px){.article-brief{padding:22px 20px;margin-bottom:28px}.article .prose table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}.article .prose table th,.article .prose table td{min-width:150px;padding:14px 16px}.article .comparison-table table th,.article .comparison-table table td{padding:14px 16px}}
 @media print{.article-brief{box-shadow:none;background:#fff}.article .prose table{display:table;overflow:visible;box-shadow:none}.article .prose table th,.article .prose table td{min-width:0}.article :is(.prose,.comparison-body) table thead{background:#eee;color:#000}.article :is(.prose,.comparison-body) table thead th{color:#000}}
+
+/* FAQ des articles en accordéon (voir src/plugins/rehype-faq-accordion.mjs) */
+html body .prose .faq-accordion{margin-top:24px;border-top:1px solid #d9cfc2}
+html body .prose .faq-item{border-bottom:1px solid #d9cfc2}
+html body .prose .faq-item summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;padding:20px 6px 20px 4px}
+html body .prose .faq-item summary::-webkit-details-marker{display:none}
+html body .prose .faq-item summary::after{content:"+";flex:none;font-size:1.5rem;line-height:1;color:#493D35;transition:transform .2s ease}
+html body .prose .faq-item[open] summary::after{transform:rotate(45deg)}
+html body .prose .faq-item summary:hover{background:#F3EDE4}
+html body .prose .faq-item summary:focus-visible{outline:3px solid #493D35;outline-offset:3px}
+html body .prose .faq-item .faq-item__question{margin:0;padding:0;font-size:1.4rem;line-height:1.4;font-weight:500;color:#252321}
+html body .prose .faq-item[open] .faq-item__question{color:#493D35}
+html body .prose .faq-item__answer{padding:0 18px 20px 4px}
+html body .prose .faq-item__answer > :first-child{margin-top:0}
+html body .prose .faq-item__answer > :last-child{margin-bottom:0}
+@media(max-width:600px){html body .prose .faq-item .faq-item__question{font-size:1.2rem}html body .prose .faq-item summary{padding-block:16px}}

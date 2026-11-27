@@ -11,9 +11,9 @@ tags:
 draft: false
 ---
 
-La liste des convives se précise et le repas entre dans les discussions. Un buffet vous attire, tandis qu’un dîner servi offre une autre organisation.
+Vous imaginez vos proches se resservir au buffet. Puis vous vous demandez où les gens attendront et qui débarrassera. Ce sont de bonnes questions à poser au traiteur, au même titre que celles sur le menu.
 
-Au-delà des plats, la prestation réunit parfois le service, le matériel et la livraison. Leur présence dans l’offre reste à confirmer.
+Demandez ce que le prix couvre : les plats, bien sûr, mais aussi le service, le matériel et la livraison. Vous pourrez profiter du rendez-vous pour parler de la journée telle que vous aimeriez la vivre.
 
 ## La checklist à garder pendant le rendez-vous
 
@@ -28,7 +28,7 @@ Demandez une réponse écrite pour les options qui changent le prix ou les tâch
 
 ## Le repas dans le rythme de votre réception
 
-Le nombre d’invités et les espaces disponibles orientent la conversation avec le traiteur. Chaque formule peut répondre à un déroulé différent.
+Décrivez les espaces et le nombre d’invités. Un buffet dans une petite salle et un dîner servi entre deux discours ne posent pas les mêmes questions de circulation ni d’horaires.
 
 La comparaison peut porter sur :
 
@@ -42,7 +42,7 @@ La date limite de confirmation des couverts mérite d’être précisée. Un cha
 
 ## Une attention aux besoins des convives
 
-Certains proches ont une allergie, d’autres un régime alimentaire particulier. Ces informations gagnent à entrer tôt dans les échanges.
+Si vous savez déjà qu’un proche a une allergie ou suit un régime particulier, parlez-en dès le premier échange. Demandez comment l’équipe le prendra en compte au moment de préparer et de servir.
 
 Une proposition précise permet de comprendre le repas envisagé et son service. La gestion des allergènes et des contacts croisés constitue une question distincte.
 
@@ -58,7 +58,7 @@ Le menu prend place dans un environnement concret. Le traiteur peut préciser se
 - Le temps et la place pour l’installation.
 - Le débarrassage et la gestion des déchets.
 
-Une réception dehors ouvre aussi la question de la météo. Les solutions éventuelles, leur coût et leur disponibilité restent à discuter.
+Vous prévoyez de manger dehors ? Demandez ce qui se passe si la pluie vous oblige à rentrer : où l’équipe pourra servir, à quel prix, et si le matériel de repli sera disponible.
 
 ## Les limites entre inclus et options
 
@@ -70,6 +70,6 @@ Les paiements, l’annulation et les modifications du nombre d’invités compl�
 
 ## Une lecture commune avant la réservation
 
-Un tableau réunissant les réponses laisse apparaître les différences entre les offres. Le prix total se lit alors avec les tâches qui restent à votre charge.
+Posez les offres côte à côte. Si l’une comprend le rangement et que l’autre vous laisse remettre la salle en ordre, notez-le à côté du prix : c’est aussi une décision sur la fin de votre soirée.
 
 Le guide du [budget des prestataires](/blog/budget-prestataires-mariage/) prolonge cette mise en perspective. Les quantités et le service souhaités donnent ensuite une base à votre demande de devis.

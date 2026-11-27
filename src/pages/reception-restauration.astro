@@ -5,4 +5,12 @@ import CategoryHero from '../components/CategoryHero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 const articles=(await getCollection('blog',({data})=>!data.draft&&data.category==='reception-restauration')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
-<BaseLayout title="Réception et restauration : autour de vos invités" description="Le repas, le service et les possibilités du lieu se comparent selon vos invités et le déroulé souhaité."><CategoryHero eyebrow="Les retrouvailles autour de la table" title="Réception & restauration" description="Le plan des tables se précise et le repas entre dans les conversations. Vos invités, votre lieu et votre budget donnent le ton des premières recherches." /><section class="section"><div class="container"><p class="eyebrow">Du menu aux coulisses</p><h2>Une réception se prépare aussi derrière les tables.</h2><p>Le service, la vaisselle et les conditions de livraison participent à l’organisation autant que le menu. Le devis permet de distinguer ces éléments des options.</p><p>Les besoins alimentaires et les espaces disponibles nourrissent aussi l’échange avec le traiteur.</p><div class="card-grid">{articles.length?articles.map(article=><ArticleCard article={article}/>):<p>Cette rubrique ne contient pas encore de guide. Les <a href="/blog/">autres sujets disponibles</a> accompagnent la suite des préparatifs.</p>}</div></div></section></BaseLayout>
+<BaseLayout title="Réception et restauration : autour de vos invités" description="Le repas, le service et les possibilités du lieu se comparent selon vos invités et le déroulé souhaité.">
+  <CategoryHero eyebrow="À table, avec vos proches" title="Réception & restauration" description="Vous hésitez entre un buffet où chacun se sert et un dîner où tout le monde reste à table ? Le choix dépend autant de la salle que de votre façon de recevoir." />
+  <section class="section"><div class="container">
+    <p class="eyebrow">Ce que le devis doit préciser</p><h2>Parlez du repas, mais aussi du service.</h2>
+    <p>Qui apporte la vaisselle ? Jusqu’à quelle heure l’équipe reste-t-elle ? Quand vous comparez deux menus, regardez ce que chaque traiteur facture pour le service et la livraison.</p>
+    <p>Pensez aussi aux besoins alimentaires de vos proches et aux équipements disponibles sur place. Mieux vaut en parler pendant le rendez-vous que découvrir, la veille, qu’il manque un espace pour le service.</p>
+    <div class="card-grid">{articles.length?articles.map(article=><ArticleCard article={article}/>):<p>Vous trouverez d’autres pistes dans nos <a href="/blog/">guides de préparation</a>.</p>}</div>
+  </div></section>
+</BaseLayout>

@@ -7,7 +7,7 @@ tags: [prix traiteur mariage, prix traiteur mariage par personne, prix traiteur 
 draft: false
 ---
 
-Le prix d’un traiteur de mariage se calcule par couvert, puis s’alourdit avec les frais fixes et les options. Dans les guides consultés, un buffet se situe entre 50 et 90 € par personne et un repas servi à table entre 80 et 150 €.
+Vous avez noté le prix du menu, puis le traiteur vous parle de livraison et de service. Avant de multiplier le prix par le nombre d’invités, regardez ce que comprend le couvert et ce qu’il faut ajouter. Dans les guides consultés, un buffet se situe entre 50 et 90 € par personne et un repas servi à table entre 80 et 150 €.
 
 Ces fourchettes viennent de professionnels de la réception, pas d’un relevé national. Le nombre d’invités change le total, mais aussi le poids des frais fixes dans chaque couvert.
 
@@ -26,7 +26,7 @@ Une grille publique montre aussi des prix plus bas pour un vin d’honneur. La T
 
 ## La formule pour estimer votre budget traiteur
 
-Un devis se lit plus facilement quand vous le ramenez à une seule formule :
+Vous pouvez refaire le calcul sur une feuille. Commencez par les couverts que le traiteur vous facture, puis ajoutez les frais fixes et les options séparément :
 
 > Budget traiteur = prix par couvert × nombre de couverts facturés + frais fixes + options
 
@@ -57,7 +57,7 @@ Une fois votre estimation posée, préparez le rendez-vous avec nos [questions �
 
 ## Les postes à distinguer dans un devis
 
-Un devis clair sépare chaque poste. Ce découpage évite de comparer un prix tout compris avec un prix de menu seul.
+Si un prix vous paraît plus intéressant, demandez ce qui arrivera réellement sur place avec l’équipe. Un menu seul et une offre avec service et vaisselle ne laissent pas le même travail à votre charge.
 
 ### Repas et service
 
@@ -91,7 +91,7 @@ La simulation donne 5 868 € pour 50 invités, soit environ 117 € par personn
 
 ### Le droit de bouchon est-il toujours facturé ?
 
-Non. Certains traiteurs l’appliquent par bouteille, d’autres par invité, et d’autres pas du tout. Demandez-le avant de décider d’acheter vous-même le vin.
+Vous avez trouvé un vin que vous aimeriez servir ? Avant de passer commande, demandez au traiteur s’il applique un droit de bouchon. Certains le facturent par bouteille, d’autres par invité, et d’autres n’en facturent pas.
 
 ## Repères et méthode
 

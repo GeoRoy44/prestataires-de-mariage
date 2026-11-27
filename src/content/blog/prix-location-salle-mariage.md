@@ -7,7 +7,7 @@ tags: [prix salle de mariage, prix location salle mariage, prix domaine mariage,
 draft: false
 ---
 
-Le prix d’une salle de mariage va de quelques centaines d’euros pour une salle communale à plus de 20 000 € pour un château privatisé avec hébergement. Les grilles publiques consultées en novembre 2026 montrent cet écart, à capacité et durée variables.
+Vous avez visité une salle communale et un château où vos proches pourraient dormir. Avant de comparer les prix, demandez-vous ce que chaque lieu vous évite de louer ou d’organiser ailleurs. Dans les grilles publiques consultées en novembre 2026, la location va de quelques centaines d’euros pour une salle communale à plus de 20 000 € pour un château privatisé avec hébergement, à capacité et durée variables.
 
 Aucune de ces grilles ne vaut pour toute la France. Chaque tarif dépend du lieu, de la saison, de la durée et de ce que la location comprend.
 
@@ -31,7 +31,7 @@ Le restaurant privatisé fonctionne autrement. La location y est souvent compris
 
 ## Ce que la location comprend vraiment
 
-Deux lieux au même prix peuvent cacher des coûts très différents. Vérifiez chaque poste avant de signer.
+L’un des lieux vous prête tables et chaises ; l’autre vous remet les clés d’une pièce vide. Avant de signer, demandez ce que vous trouverez en arrivant et ce que vous devrez rendre, ranger ou faire nettoyer.
 
 ### Mobilier, cuisine et vaisselle
 
@@ -53,7 +53,7 @@ Certains lieux imposent un traiteur ou une liste de traiteurs agréés. D’autr
 
 ## Séparer la caution du coût de la location
 
-La caution n’est pas une dépense si elle vous est restituée. Elle mobilise pourtant une somme importante pendant plusieurs semaines.
+Si le lieu vous rend la caution, elle ne s’ajoute pas au coût de la fête. Il faut tout de même prévoir cette somme dans votre calendrier de paiements : vous pourriez ne la récupérer que plusieurs semaines plus tard.
 
 À Soudan, la caution de L’Agora atteint 1 000 € pour une location de 400 €. Chez Villa Harriet, elle s’élève à 6 000 € pour le domaine complet ([Mairie de Soudan](https://www.communedesoudan44110.fr/tarifs-des-salles/), [Villa Harriet](https://villaharriet.fr/tarifs-de-location-domaine/)). Notez dans votre budget la date de dépôt, la forme du dépôt et le délai de restitution.
 
@@ -94,7 +94,7 @@ Non, si elle est restituée. Elle reste une somme à immobiliser, parfois supér
 
 ### Le traiteur est-il inclus dans la location ?
 
-Rarement dans une salle ou un domaine. Il l’est souvent dans un restaurant privatisé. Demandez si le lieu impose un traiteur avant de comparer les prix.
+Si vous privatisez un restaurant, le repas fait souvent partie de l’offre. Dans une salle ou un domaine, c’est plus rare. Si vous avez déjà un traiteur en tête, demandez au lieu s’il vous laisse le choisir avant de comparer les prix.
 
 ## Repères et méthode
 

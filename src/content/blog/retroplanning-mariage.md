@@ -7,13 +7,13 @@ tags: [rétroplanning mariage, checklist mariage, rétroplanning mariage 6 mois,
 draft: false
 ---
 
-Un rétroplanning de mariage part de la date et remonte le temps, tâche par tâche. Le tableau ci-dessous couvre douze mois, du budget jusqu’aux remerciements, et se copie tel quel dans un tableur.
+Vous avez marqué la date dans votre calendrier. Reste à savoir ce qui doit être prêt avant, et dans quel ordre. Partez du jour J, puis remontez dans le temps : c’est le principe du rétroplanning de mariage. Vous pouvez copier dans un tableur celui qui suit. Il couvre douze mois, du budget jusqu’aux remerciements.
 
 Les échéances sont de simples repères. Votre date, la saison et les disponibilités de votre lieu peuvent avancer ou décaler chaque ligne.
 
 ## Le tableau à copier, de J-12 mois à l’après-mariage
 
-Chaque ligne indique ce qui doit être fait avant elle. La colonne « responsable » vous aide à répartir les tâches, et la colonne « statut » se met à jour au fil des semaines.
+Avant d’envoyer les invitations, vous avez besoin d’une liste d’invités. La colonne « dépendance » note ces liens entre les tâches. Ajoutez ensuite le nom de la personne qui s’en occupe, puis mettez le statut à jour au fil des semaines.
 
 | Échéance | Tâche | Dépendance | Responsable | Statut |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Certains documents ont aussi une durée de validité. Quand la mairie n’y a pa
 
 ## Répartir les tâches et savoir quoi déléguer
 
-La colonne « responsable » évite que tout repose sur les mêmes personnes. Confiez à un proche les tâches qui dépendent peu de vos choix : hébergement des invités, transport, kit de secours.
+Un proche vous propose son aide ? Confiez-lui une tâche qu’il peut mener sans vous demander de trancher à chaque étape : l’hébergement des invités, le transport ou le kit de secours. Notez son nom dans la colonne « responsable » pour savoir à qui en reparler.
 
 Gardez pour vous les décisions de fond : lieu, budget, prestataires principaux. Si vous manquez de temps, la coordination du jour J reprend le dossier 4 à 8 semaines avant la date, selon Planners.fr ([Planners.fr](https://www.planners.fr/blog/tarif-wedding-planner/)). Notre rubrique [Organisation & accompagnement](/organisation-accompagnement/) aide à choisir les tâches à déléguer et le type d’aide qui vous convient.
 
@@ -95,7 +95,7 @@ Les délais dépendent de votre mairie. Service Public décrit les pièces et le
 
 ### Quand envoyer les invitations ?
 
-Notre tableau les place entre J-4 et J-3 mois. Gardez assez de temps entre la date de réponse et le plan de table.
+Notre tableau les place entre J-4 et J-3 mois. Prévoyez une date de réponse qui vous laisse le temps de relancer les retardataires avant de vous asseoir pour faire le plan de table.
 
 ## Repères et méthode
 

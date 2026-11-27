@@ -7,7 +7,7 @@ tags: [prix photographe mariage, prix photographe mariage civil, prix photograph
 draft: false
 ---
 
-Le prix d’un photographe de mariage dépend d’abord de la durée de présence. Dans les grilles publiques consultées en novembre 2026, une formule courte démarre autour de 990 €. Une journée complète se situe le plus souvent entre 1 500 et 2 800 €.
+Vous voulez des photos en sortant de la mairie, mais hésitez à garder votre photographe jusqu’à la première danse. C’est d’abord cette durée de présence qui change le prix. Dans les grilles publiques consultées en novembre 2026, une formule courte démarre autour de 990 €. Une journée complète se situe le plus souvent entre 1 500 et 2 800 €.
 
 Il n’existe pas de prix moyen national vérifié. Les montants ci-dessous viennent de photographes qui publient leurs tarifs ; ils illustrent des prix observés dans leur région, pas une moyenne française.
 
@@ -27,7 +27,7 @@ Le tarif ne suffit pas à choisir, car le regard du photographe compte autant. N
 
 ## Ce qui explique l’écart entre deux prix
 
-Deux devis pour la même date peuvent varier du simple au double. L’écart a rarement une seule cause.
+Vous avez demandé la même date et reçu un devis qui coûte deux fois plus cher que l’autre ? Regardez d’abord jusqu’où va chaque reportage, puis ce que vous recevrez et les frais qui s’ajouteront. L’écart vient rarement d’une seule ligne.
 
 ### La saison et les horaires
 
@@ -90,7 +90,7 @@ Pas toujours. L’album figure souvent en option, avec un supplément de 300 à 
 
 ### Faut-il prévoir un second photographe ?
 
-Il devient utile quand deux moments se déroulent en même temps ou quand vous recevez beaucoup d’invités. Pour un mariage court, un seul photographe suffit souvent.
+Vous vous préparez à la même heure dans deux lieux différents ? Un second photographe peut couvrir l’autre adresse. Il peut aussi être utile si vous recevez beaucoup d’invités. Pour un mariage court, une seule personne suffit souvent.
 
 ### Les frais de déplacement sont-ils inclus ?
 

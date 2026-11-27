@@ -7,7 +7,7 @@ tags: [vidéaste mariage, budget mariage, film de mariage, tarifs]
 draft: false
 ---
 
-Pour préparer votre budget vidéaste de mariage, retenez une enveloppe indicative de 1 500 à 4 000 € pour une prestation professionnelle, à ajuster selon les horaires, les films livrés et les déplacements. Pour une couverture des préparatifs à la soirée avec un film court travaillé, un objectif de 2 500 à 3 500 € constitue un repère de départ, pas un tarif obligatoire.
+Vous aimeriez réécouter les vœux ou garder un film qui raconte toute la journée ? Dites-le avant de comparer les prix. Pour un vidéaste professionnel, partez d’une enveloppe indicative de 1 500 à 4 000 €, à ajuster selon les horaires, les films et les déplacements. Des préparatifs à la soirée, avec un film court travaillé, 2 500 à 3 500 € vous donnent un repère de départ.
 
 Il n’existe pas, dans les sources réunies pour ce guide, de moyenne nationale représentative permettant de fixer un prix unique. Les montants ci-dessous sont des repères issus de guides professionnels consultés en novembre 2026, et non une enquête statistique. Demandez toujours le montant final à payer, avec les options et frais prévus.
 
@@ -35,7 +35,7 @@ Une arrivée à la mairie et un départ après le cocktail ne couvrent pas le m�
 
 Un deuxième cadreur peut être utile si vos préparatifs ont lieu simultanément dans deux lieux. Il peut aussi apporter d’autres angles pendant la cérémonie. Ce n’est pas une nécessité pour tous les mariages : demandez ce qu’il permettra concrètement de filmer.
 
-La prise de son mérite autant d’attention que les images. Pour conserver des vœux ou des discours compréhensibles, interrogez le prestataire sur les micros et les solutions de secours prévus.
+Imaginez que vous regardez votre film et que vous entendez à peine les vœux. Si les voix comptent pour vous, demandez où le vidéaste placera les micros et quelle solution il prévoit si l’un d’eux tombe en panne.
 
 ### Le montage et la postproduction
 
@@ -61,7 +61,7 @@ Aucun de ces éléments ne doit être supposé inclus simplement parce qu’une 
 
 ## Quel budget selon le film et les options ?
 
-Un teaser, un film court et une captation intégrale ne sont pas interchangeables. Le tableau distingue les livrables des suppléments : les montants ne doivent pas être additionnés si une option figure déjà dans le forfait.
+Un teaser à partager avec vos invités et la cérémonie filmée en entier ne répondent pas à la même envie. Le tableau vous aide à distinguer les films et les suppléments. Si une option figure déjà dans le forfait, ne la comptez pas une seconde fois.
 
 | Prestation ou option | Ce qu’il faut faire préciser | Repère tarifaire disponible |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Photo et vidéo répondent à des attentes différentes. Si vous hésitez entre 
 
 Dès que la date et le lieu sont fixés, contactez les professionnels dont les films vous plaisent. Pour une date recherchée en haute saison, Sylvain B recommande une anticipation de 12 à 18 mois : c’est le conseil de ce prestataire, pas une obligation générale. Une disponibilité plus tardive reste à vérifier au cas par cas.
 
-Avant de réserver, faites préciser les conditions de paiement, de report, d’annulation et de livraison. Ne considérez pas qu’un échange de messages suffit à définir tous les engagements.
+Avant de réserver, relisez les conditions de paiement, de report, d’annulation et de livraison. Si vous avez parlé du film des discours par message, vérifiez qu’il figure aussi dans l’accord que vous vous apprêtez à signer.
 
 ## FAQ : prix et tarifs d’un vidéaste mariage
 

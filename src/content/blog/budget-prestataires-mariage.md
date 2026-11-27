@@ -11,9 +11,9 @@ tags:
 draft: false
 ---
 
-Les premiers devis arrivent sur la table. L’un comprend le matériel, l’autre ajoute la livraison. Derrière les montants, des prestations différentes se dessinent.
+Vous ouvrez deux devis pour le même repas. Le premier prévoit la vaisselle, le second facture la livraison à part. Avant de retenir le moins cher, regardez ce que vous devrez encore réserver vous-mêmes.
 
-Votre budget donne un cadre à la réception. Vos priorités lui donnent une direction, sans obligation de retenir toutes les idées envisagées.
+Puis prenez un moment à deux : sur quoi avez-vous le moins envie de faire un compromis ? Vous pouvez tenir au dîner et préférer des fleurs toutes simples. C’est aussi à ça que sert un budget.
 
 ## Deux exemples de budget pour 50 et 100 invités
 
@@ -35,13 +35,13 @@ Pour affiner les postes, notez les [questions à poser au traiteur](/blog/questi
 
 ## Les priorités comme point de départ
 
-Le repas, les images ou la musique n’occupent pas la même place pour chaque couple. Une liste permet de distinguer plusieurs niveaux :
+Si l’un de vous rêve d’une piste de danse pleine et l’autre tient surtout aux photos de famille, notez les deux. Puis triez vos envies ensemble :
 
 - Les prestations nécessaires à votre projet.
 - Les envies auxquelles vous tenez, avec une marge d’adaptation.
 - Les options qui peuvent rester de côté.
 
-Cette répartition laisse une place aux préférences de chacun. Elle peut évoluer à mesure que le lieu et le nombre d’invités se précisent.
+Revenez à cette liste quand vous aurez trouvé le lieu et affiné le nombre d’invités. Une salle qui vous plaît telle quelle peut, par exemple, vous faire revoir le budget déco.
 
 ## Ce que les montants racontent vraiment
 
@@ -60,7 +60,7 @@ Le service et la vaisselle peuvent différencier deux offres au prix par personn
 
 ## Une place pour les ajustements
 
-Une réponse arrive après les autres et la liste des convives bouge encore. Une location ou un déplacement peut également s’ajouter.
+La liste des invités change, ou vous découvrez qu’il faut louer quelques chaises de plus. Si un poste reste incertain, gardez un peu de marge pour ne pas devoir décider dans l’urgence.
 
 Une réserve peut accompagner ces ajustements. Son montant dépend de votre situation et des éléments encore incertains, sans pourcentage universel.
 
@@ -76,8 +76,8 @@ La nature du premier versement compte aussi. Arrhes et acompte n’ont pas les m
 
 ## Un contenu qui peut trouver son équilibre
 
-Lorsqu’une offre dépasse le budget prévu, la discussion peut porter sur sa durée, les quantités ou les options. Les possibilités restent à confirmer avec le professionnel.
+Avant de renoncer à une offre qui vous plaît, demandez ce que le professionnel peut ajuster : la durée, les quantités ou une option dont vous vous passeriez volontiers.
 
-Une proposition moins chère n’est pas nécessairement plus adaptée. Elle gagne à être rapprochée des moments et des services que vous souhaitez garder.
+Relisez ensuite les deux offres avec vos priorités en tête. Si vous tenez aux photos de la première danse, un forfait qui finit au dessert ne vous rend pas le même service, même s’il rentre dans l’enveloppe.
 
 Les devis et les échéances réunis donnent une vue d’ensemble avant la signature. La rubrique [organisation et accompagnement](/organisation-accompagnement/) prolonge cette réflexion.

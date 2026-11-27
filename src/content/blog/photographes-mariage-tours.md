@@ -8,7 +8,7 @@ tags: [photographe mariage, Tours, Indre-et-Loire]
 draft: false
 comparison:
   summary:
-    - "À Tours, certaines offres indiquent une durée de présence, d’autres les moments de la journée qu’elles couvrent."
+    - "À Tours, une offre peut annoncer un nombre d’heures et une autre les moments couverts. Vérifiez ce que chacune vous laisse comme souvenirs."
     - "Les prix du tableau ne sont pas un classement. Le comparatif chiffre séparément l’ajout des préparatifs dans deux formules d’une même photographe."
     - "Avant de signer, vérifiez les frais de trajet et le nombre d’images, surtout si la mairie et la réception sont sur deux sites."
   rows:
@@ -39,7 +39,7 @@ comparison:
       reviews: "[4,9/5, 45 avis sur Mariages.net](https://www.mariages.net/photo-mariage/agence-essentielles--e124785)."
 ---
 
-Pour vous marier à Tours ou en Indre-et-Loire, vous pouvez réserver seulement la cérémonie et les portraits, ou demander un reportage jusqu’à la soirée. Les cinq offres repérées n’utilisent pas toutes la même unité : certaines donnent des heures, d’autres une liste de moments couverts.
+Vous vous mariez à Tours ou en Indre-et-Loire et hésitez entre les portraits après la mairie et un reportage jusqu’à la soirée. Les cinq offres repérées ne vous aident pas toutes à trancher de la même façon : certaines donnent un nombre d’heures, d’autres nomment les moments couverts. Posez votre programme à côté du devis, et voyez où le reportage commence et où il s’arrête.
 
 ## Cinq regards pour commencer les recherches
 
@@ -77,6 +77,6 @@ Sources : [offre mariage Essentielles](https://www.essentielles-pro.fr/photograp
 
 Sur [la grille de Mélodie Lochon](https://melodielochon.fr/tarifs/prestation-mariage/), Essentiel coûte 1 200 € et couvre cérémonies, cocktail, couple et groupes. For Ever affiche les mêmes moments, avec les préparatifs en plus : 1 600 €, soit 400 € de plus (+33,3 % par rapport à Essentiel). Le calcul porte sur deux forfaits d’un même prestataire, pas sur un tarif moyen ou un supplément horaire.
 
-Pour la mairie seule, fixez une heure de début et de fin, puis précisez quand vous ferez les groupes et les portraits. Pour un reportage en deux lieux, demandez si le trajet compte dans le temps de présence. Le [guide pour choisir votre photographe](/blog/comment-choisir-photographe-mariage/) et le [guide budget](/blog/budget-prestataires-mariage/) permettent de poursuivre avec la même grille. Notre guide du prix d’un photographe donne aussi des [repères pour comparer les devis photo](/blog/prix-photographe-mariage/), distincts des grilles citées ici.
+Pour la mairie seule, notez l’heure de début et de fin, puis prévoyez un moment pour les groupes et les portraits. La réception se tient ailleurs ? Demandez si le trajet compte dans les heures prévues. Gardez votre programme sous les yeux pour lire le [guide pour choisir votre photographe](/blog/comment-choisir-photographe-mariage/) et le [guide budget](/blog/budget-prestataires-mariage/). Vous trouverez aussi des [repères pour comparer les devis photo](/blog/prix-photographe-mariage/), distincts des tarifs relevés ici.
 
 *Repérage actualisé le 27 novembre 2026. La date de fin de validité n’est pas toujours indiquée sur les grilles. Aucun reportage n’a été commandé ni testé ; prix, disponibilité et assurance sont à confirmer.*

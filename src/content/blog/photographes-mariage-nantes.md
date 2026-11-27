@@ -8,7 +8,7 @@ tags: [photographe mariage, Nantes, Loire-Atlantique]
 draft: false
 comparison:
   summary:
-    - "Cinq photographes couvrent Nantes ou ses environs. Les tarifs publics n’incluent pas tous la même durée."
+    - "Vous cherchez un photographe à Nantes ou aux environs ? Ces cinq pistes vous aident à voir ce que chaque tarif couvre."
     - "Pour un mariage civil, demandez une offre courte ; pour une journée entière, précisez si l’ouverture du bal est comprise."
     - "Le tableau distingue les prix du photographe des prix affichés sur Mariages.net."
   rows:
@@ -39,7 +39,7 @@ comparison:
       reviews: "[5,0/5, 5 avis sur Mariages.net](https://www.mariages.net/photo-mariage/laura-leclair-delord--e79336)."
 ---
 
-Vous cherchez un photographe pour la mairie à Nantes, ou pour une journée qui se termine sur un autre lieu ? Définissez d’abord les moments à photographier. Le nombre d’heures ne suffit pas si le trajet entre la cérémonie et la réception n’est pas compris.
+Vous sortez de la mairie à Nantes et la fête continue ailleurs. Vous aimeriez garder les photos de groupe, mais jusqu’où voulez-vous que le photographe vous suive ? Notez vos moments préférés et les deux adresses : si le trajet ne compte pas dans le forfait, le nombre d’heures ne vous dira pas tout.
 
 ## Cinq regards à découvrir
 
@@ -75,7 +75,7 @@ Sources : [prestations de Laura Leclair Delord](https://www.lauraleclairdelord.c
 
 ## Quel devis demander selon votre journée ?
 
-Si vous voulez seulement des photos de la mairie, des groupes et du couple, demandez une offre limitée à ces moments. Photo Stef annonce pouvoir couvrir une partie du mariage, mais le bas de sa fourchette ne constitue pas un prix garanti pour une cérémonie civile.
+Si vos souvenirs tiennent à la sortie de la mairie, aux groupes et à quelques portraits à deux, vous pouvez demander un devis pour ces seuls moments. Photo Stef annonce des reportages sur une partie du mariage. Faites chiffrer le vôtre : le bas de la fourchette ne garantit pas le prix d’un mariage civil.
 
 Pour une journée entre Nantes et un lieu de réception hors ville, donnez à chaque photographe les deux adresses, les mêmes heures de début et de fin, et les mêmes livrables. Les prix de départ relevés ne documentent pas tous ce périmètre : un écart en pourcentage entre eux donnerait une fausse comparaison. Demandez le total, puis comparez les galeries et les conditions à l’aide du [guide pour choisir son photographe](/blog/comment-choisir-photographe-mariage/). Notre guide du prix d’un photographe donne aussi des [repères pour comparer les devis photo](/blog/prix-photographe-mariage/), distincts des grilles citées ici.
 

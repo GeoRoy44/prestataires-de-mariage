@@ -11,21 +11,21 @@ tags:
 draft: false
 ---
 
-Quelques photographies attendent dans votre dossier d’inspiration. Un portrait vous retient, puis une scène autour d’une table. Peu à peu, les souvenirs souhaités prennent forme.
+Vous avez enregistré un portrait et, juste après, une image où toute la table éclate de rire. Qu’est-ce qui vous touche dans ces photos ? La réponse vous aidera à expliquer ce que vous cherchez.
 
-Le choix d’un photographe relie cette sensibilité au contenu d’une prestation. Le regard compte, tout comme les horaires, les images livrées et la manière de travailler.
+Au rendez-vous, parlez de ces images, puis passez aux questions pratiques : qui viendra, jusqu’à quelle heure et que recevrez-vous après le mariage ?
 
 ## Les moments qui ont une place pour vous
 
 La cérémonie, les proches ou le repas peuvent constituer le cœur du reportage. Les préparatifs et la soirée ne sont pas des passages obligés.
 
-Une liste des personnes et des moments importants offre un point de départ au rendez-vous. Elle laisse aussi une place aux images imprévues.
+Si vous tenez à une photo avec quelqu’un que vous voyez rarement, dites-le au rendez-vous. Quelques noms et quelques moments suffisent pour démarrer, sans écrire le scénario de chaque image.
 
 ## Un reportage au-delà de ses images choisies
 
 Une prestation complète montre les portraits, les déplacements et les changements de lumière. Elle apporte une autre lecture qu’une sélection de quelques photographies.
 
-Si votre réception se déroule dans une salle sombre, des exemples comparables peuvent nourrir l’échange. Leur pertinence dépend des conditions réellement rencontrées.
+Votre repas se déroule dans une salle sombre ? Demandez à voir une réception dans des conditions proches. Une galerie prise presque entièrement dehors ne répondra pas à cette question.
 
 La place des images posées et des scènes spontanées mérite aussi votre attention. Elle aide à préciser le type de présence qui vous convient.
 
@@ -53,12 +53,12 @@ Votre programme et les contraintes du lieu donnent un cadre au premier échange.
 - Quel dispositif existe en cas d’empêchement ?
 - Comment sont définis la livraison et les usages des images ?
 
-Les réponses éclairent les aspects pratiques. La qualité de l’écoute participe aussi à votre appréciation, sans constituer à elle seule une garantie.
+Écoutez comment le photographe réagit à votre programme. Vous vous sentirez peut-être plus à l’aise avec quelqu’un qui vous propose un plan pour la pluie plutôt qu’une réponse vague. Gardez toutefois les engagements importants par écrit.
 
 ## Le contrat comme cadre partagé
 
 Le prix, les paiements et les délais annoncés trouvent leur place dans les conditions écrites. L’annulation et l’utilisation des images demandent également une lecture attentive.
 
-Les points encore flous peuvent faire l’objet d’un échange avant tout versement. Une réponse écrite permet de conserver une référence commune.
+S’il reste un doute sur l’heure de départ, la galerie ou l’usage de vos photos, faites préciser ce point par écrit avant de payer. Vous garderez tous la même version de l’accord.
 
 Votre liste de moments et les offres reçues peuvent alors se lire ensemble. Le guide du [budget des prestataires](/blog/budget-prestataires-mariage/) accompagne les autres arbitrages.

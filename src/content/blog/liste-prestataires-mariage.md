@@ -7,13 +7,13 @@ tags: [prestataires mariage, liste prestataires mariage, ordre de réservation, 
 draft: false
 ---
 
-Qui réserver en premier ? Dans la plupart des projets, la date et le lieu passent avant tout le reste, puis le traiteur si le lieu ne l’impose pas. Les autres prestataires de mariage se choisissent ensuite selon vos priorités, le format de la réception et les disponibilités observées.
+Vous avez trouvé un photographe dont les images vous plaisent, mais vous n’avez pas encore de salle. Qui appeler en premier ? Dans la plupart des projets, fixez la date et le lieu, puis cherchez un traiteur si le lieu ne l’impose pas. Pour la suite, partez de vos priorités, du format de la fête et des disponibilités.
 
 Cette liste ne donne pas un ordre valable pour tous les couples. Elle montre de quoi dépend chaque réservation, et distingue les prestataires indispensables à votre format des prestataires optionnels.
 
 ## La liste des prestataires et ce qui conditionne chaque réservation
 
-Un même métier peut être central pour un couple et accessoire pour un autre. Le tableau indique donc un moment de recherche, un prérequis et un statut qui varie selon le format.
+Vous pouvez tenir à une soirée dansante et ne pas vouloir de film, ou préférer l’inverse. Pour chaque métier, le tableau vous aide à voir quand lancer la recherche, ce qu’il faut savoir avant d’appeler et si la prestation a sa place dans votre journée.
 
 | Professionnel | Quand lancer la recherche | Prérequis avant de demander un devis | Option ou nécessité selon le format |
 | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Pour la musique, le lieu donne le cadre : heure de fin, limiteur de son éventue
 
 ## Fleurs, décoration, cérémonie et beauté selon votre projet
 
-Ces postes dépendent davantage du style choisi que d’un calendrier fixe. Un domaine déjà meublé et fleuri ne demande pas le même travail qu’une grange vide.
+Regardez ce que le lieu vous offre déjà. Dans un domaine meublé et fleuri, vous n’aurez pas les mêmes besoins que dans une grange vide. Prenez vos décisions à partir de ce que vous souhaitez y faire plutôt que d’une date fixée par une liste.
 
 Le fleuriste a besoin d’un nombre de tables, d’un lieu de cérémonie et de contraintes d’installation pour chiffrer un devis. La décoration suit la même logique. Notre rubrique [Ambiance & décoration](/ambiance-decoration/) réunit les repères sur la musique, les fleurs et la mise en scène du lieu.
 
@@ -86,7 +86,7 @@ Cela dépend de votre format. Un lieu et un repas restent nécessaires dans la p
 
 ### Faut-il un wedding planner ?
 
-Non, c’est un prestataire optionnel. Il devient utile si vous manquez de temps ou si vous organisez le mariage à distance.
+Non. Si les préparatifs vous plaisent et que vous avez le temps de vous en occuper, vous pouvez les garder entre vos mains. Si vous manquez de temps ou préparez le mariage à distance, demandez-vous quelles tâches vous feraient du bien à déléguer.
 
 ## Repères et méthode
 

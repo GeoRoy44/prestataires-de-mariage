@@ -9,7 +9,7 @@ draft: false
 comparison:
   summary:
     - "Cinq pistes autour de Brest, dont une à Guilers, pour l’organisation, la coordination ou la décoration."
-    - "La coordination seule et l’organisation complète ne couvrent pas le même travail. Une grille locale permet de chiffrer l’écart entre ces deux formules."
+    - "Vous avez déjà réservé le lieu et le traiteur ? Une grille locale vous aide à voir ce que coûte la coordination par rapport à l’organisation complète."
     - "Demandez quand commence la reprise des dossiers, qui sera sur place et quels frais s’ajoutent aux honoraires."
   rows:
     - name: "Di Events"
@@ -39,7 +39,7 @@ comparison:
       reviews: "[4,7/5, 9 avis sur la fiche Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295)."
 ---
 
-Si vous avez déjà réservé le lieu et le traiteur autour de Brest, demandez d’abord un devis de coordination. Si vous êtes encore à la recherche du lieu ou des autres prestataires, comparez les missions d’organisation complète : ce qui se fait avant le mariage compte autant que le nombre d’heures le jour J.
+Le lieu et le traiteur sont réservés autour de Brest. Reste une question : qui accueillera les prestataires pendant que vous serez à la cérémonie ? Un devis de coordination vous aidera à y répondre. Si vous cherchez encore un lieu ou une équipe, regardez plutôt ce que les offres d’organisation complète prévoient avant le jour J.
 
 ## Cinq pistes dans le secteur brestois
 
@@ -77,7 +77,7 @@ Source : [fiche Un Nœud D’Amour](https://www.mariages.net/organisation-mariag
 
 Sur [la grille de Moena Event](https://www.moena-event.com/services/organisation-mariage), les prix de départ sont de 1 600 € TTC pour la coordination et 4 300 € TTC pour l’organisation complète. L’écart affiché est de 2 700 € TTC, soit +168,8 % par rapport à la coordination. La seconde formule ajoute notamment le suivi du budget, la sélection des prestataires et les visites. L’écart compare deux périmètres chez une même agence, pas deux devis pour un mariage donné.
 
-Pour comparer deux offres, indiquez quels prestataires sont déjà réservés, le lieu de la cérémonie et celui de la réception, l’heure du dernier départ et les tâches prévues le lendemain. Faites chiffrer les déplacements, les heures supplémentaires et la présence d’une seconde personne à part.
+Racontez la même journée aux deux agences : qui vous avez déjà réservé, où se passent la cérémonie et la réception, à quelle heure la dernière personne quitte les lieux et ce qu’il reste à faire le lendemain. Demandez ensuite le prix des déplacements, des heures supplémentaires et d’une seconde personne sur place, chacun sur sa ligne.
 
 Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à séparer les honoraires de l’agence des dépenses réglées à d’autres professionnels. Pour [comparer les formules et leurs tarifs](/blog/prix-wedding-planner/) hors de Brest, notre guide présente des repères généraux, distincts des grilles citées ici.
 

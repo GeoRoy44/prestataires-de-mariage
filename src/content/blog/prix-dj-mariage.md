@@ -7,7 +7,7 @@ tags: [prix DJ mariage, tarif DJ mariage, prix moyen DJ mariage, sonorisation ma
 draft: false
 ---
 
-Le prix d’un DJ de mariage varie surtout selon la durée de présence et les moments à sonoriser. LiveTonight, plateforme de réservation de DJs, indique un prix moyen de 1 200 € en 2026, pour une fourchette de 400 à 3 500 € ([LiveTonight](https://www.livetonight.fr/tarifs-dj-mariage)).
+Vous comptez sur votre DJ pour lancer le bal. Mais qui branche le micro pour les discours, et qui s’occupe de la musique au cocktail ? La durée de présence et les moments à sonoriser font varier le prix. LiveTonight, plateforme de réservation de DJs, indique un prix moyen de 1 200 € en 2026, pour une fourchette de 400 à 3 500 € ([LiveTonight](https://www.livetonight.fr/tarifs-dj-mariage)).
 
 Ce prix moyen vient des réservations passées sur cette plateforme. Ce n’est pas une moyenne française, et la page ne dit pas si ses montants sont TTC ou HT.
 
@@ -27,7 +27,7 @@ Chez Gabriel Night, l’ajout de la cérémonie laïque fait passer le forfait d
 
 ## Ce que le forfait doit préciser
 
-Un devis complet décrit la présence du DJ du début à la fin. Un prix et une heure de fin ne suffisent pas.
+Le devis indique « jusqu’à 4 h ». Très bien, mais à quelle heure votre DJ arrive-t-il ? Demandez ce qu’il prend en charge entre l’installation et la dernière chanson.
 
 ### Horaires, installation et démontage
 
@@ -62,7 +62,7 @@ Pour situer ce poste dans l’enveloppe globale, consultez notre [budget des pre
 
 ## Quatre questions avant de signer
 
-Posez ces questions au DJ et notez les réponses dans le contrat :
+Reprenez le déroulé avec votre DJ. Si une réponse change le prix ou l’organisation de la soirée, faites-la figurer dans le contrat :
 
 1. Quel matériel de secours apportez-vous en cas de panne ?
 2. Connaissez-vous la limite horaire du lieu et la présence éventuelle d’un limiteur de son ?
@@ -83,7 +83,7 @@ LiveTonight évoque 10 à 20 % d’économie possible pour un mariage en semaine
 
 ### Le prix comprend-il la cérémonie laïque ?
 
-Rarement dans les formules de base. Elle s’ajoute en option ou figure dans les forfaits les plus complets, comme chez Gabriel Night ou Miguel Events.
+Si vous voulez un micro pour les vœux, dites-le dès le premier échange. Les formules de base couvrent rarement la cérémonie laïque : cherchez-la dans les options ou les forfaits les plus complets, comme chez Gabriel Night ou Miguel Events.
 
 ### Faut-il prévoir le repas du DJ ?
 

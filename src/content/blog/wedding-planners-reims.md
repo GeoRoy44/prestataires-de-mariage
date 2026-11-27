@@ -10,7 +10,7 @@ comparison:
   summary:
     - "Les cinq pistes ne couvrent pas les mêmes missions : La Façonnerie se présente comme spécialiste de la décoration, pas comme organisatrice générale."
     - "Pour une coordination seule, vérifiez les dates acceptées. Pour un mariage sur plusieurs jours, demandez les horaires d’équipe pour chaque temps fort."
-    - "Le tableau sépare les prix de décoration des honoraires d’organisation."
+    - "Regardez séparément le prix du décor et les honoraires pour organiser la journée : vous ne déléguez pas le même travail."
   rows:
     - name: "La Façonnerie"
       scope: "Décoration et scénographie ; organisation complète non annoncée."
@@ -39,7 +39,7 @@ comparison:
       reviews: "Note et volume non relevés."
 ---
 
-Pour un mariage à Reims ou en Champagne, dites d’abord ce que vous voulez déléguer : le déroulé du jour J, l’organisation depuis les premiers préparatifs ou seulement le décor. Ce tableau conserve cinq pistes, sans présenter la décoration comme un substitut à l’organisation.
+Vous préparez un mariage à Reims ou en Champagne. Préféreriez-vous confier le décor, demander à quelqu’un de suivre la journée ou être accompagnés dès les premières visites ? Les cinq pistes ci-dessous vous aident à faire la différence. Une agence peut installer les fleurs sans pour autant coordonner la réception.
 
 ## Les cinq pistes repérées
 
@@ -77,7 +77,7 @@ Source : [zone et missions de Perfect Moment By A](https://www.perfectmomentbya.
 
 Dans [la grille de La Façonnerie](https://www.lafaconnerie-evenement.com/decoration-de-mariage-location-reims/), le forfait sans installation par l’agence démarre à 1 680 €. Celui qui prévoit la livraison et l’installation le jour J démarre à 1 980 €. L’écart affiché est de 300 €, soit +17,9 % par rapport à la première formule. Il porte sur deux forfaits et ne donne pas un prix isolé de la pose ; objets et consommables restent en supplément.
 
-Pour une réception sur plusieurs jours, demandez un devis qui sépare les honoraires, les trajets et les heures de présence pour le dîner d’accueil, le mariage et le brunch. Si vous cherchez uniquement une coordination, indiquez les prestataires déjà réservés et l’heure à laquelle le relais doit passer à votre équipe.
+Si vos proches restent du dîner d’accueil au brunch, décrivez les trois temps, mariage compris. Puis demandez un devis qui sépare les honoraires, les trajets et les heures de présence pour chacun. Si vous voulez seulement de la coordination, indiquez qui vous avez déjà réservé et à quel moment votre équipe prend le relais.
 
 Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à distinguer les honoraires du coût des autres prestations. Pour [comparer les formules et leurs tarifs](/blog/prix-wedding-planner/) hors de Reims, notre guide présente des repères généraux, distincts des grilles citées ici.
 

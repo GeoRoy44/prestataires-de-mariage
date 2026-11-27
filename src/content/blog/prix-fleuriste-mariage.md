@@ -7,7 +7,7 @@ tags: [prix fleuriste mariage, budget fleurs mariage, prix bouquet mariée, prix
 draft: false
 ---
 
-Le budget fleurs d’un mariage dépend du nombre de compositions davantage que du nombre d’invités. Un fleuriste breton documente deux mariages de 2024 à environ 2 570 € TTC chacun, pour 148 et 222 invités ([Les bottes d’Anémone](https://lesbottesdanemone.fr/blogs/actualites/budget-fleurs-pour-un-mariage-que-contient-un-devis-fleuriste-de-2500)).
+Vous savez à peu près combien de personnes viendront. Mais combien de tables voulez-vous fleurir ? Le nombre de compositions pèse davantage que celui des invités. Un fleuriste breton documente deux mariages de 2024 à environ 2 570 € TTC chacun, pour 148 et 222 invités ([Les bottes d’Anémone](https://lesbottesdanemone.fr/blogs/actualites/budget-fleurs-pour-un-mariage-que-contient-un-devis-fleuriste-de-2500)).
 
 Les montants de ce guide viennent de fleuristes qui publient leurs tarifs ou leurs devis. Ils décrivent des prix observés, pas une moyenne française.
 
@@ -26,7 +26,7 @@ Un autre fleuriste affiche un bouquet de mariée à 85 €, des centres de table
 
 ## Ce qui fait varier le devis
 
-Plusieurs éléments pèsent davantage que le nombre de convives. Demandez à chaque fleuriste de les chiffrer séparément.
+Sur votre plan, repérez les endroits que vous avez vraiment envie de fleurir. Demandez ensuite un prix séparé pour chaque poste, pour savoir quoi ajuster si le total dépasse votre budget.
 
 ### La quantité de compositions et le nombre de tables
 
@@ -48,7 +48,7 @@ L’installation et la reprise demandent du temps et un véhicule. Chez Fleur fa
 
 ## Acheter des compositions ou réserver une prestation sur place
 
-Deux modes de travail coexistent. Vous pouvez acheter des compositions et les récupérer, ou confier au fleuriste la livraison, l’installation et la reprise.
+Vous pouvez passer chercher les bouquets et les disposer vous-mêmes. Si vous préférez ne pas vous en occuper le jour J, demandez au fleuriste de chiffrer la livraison, l’installation et la reprise.
 
 Le premier mode réduit le devis, mais vous laisse le transport et la mise en place le jour même. Le second ajoute des frais de main-d’œuvre et de déplacement, et vous libère de ces tâches. Comparez deux devis sur le même mode, sinon l’écart de prix trompe.
 
@@ -98,7 +98,7 @@ Nos simulations donnent entre 790 et 1 327 € pour 100 invités, hors livraison
 
 ### Peut-on réutiliser les fleurs de la cérémonie ?
 
-Oui, si le fleuriste prévoit leur déplacement. Demandez qui transporte les compositions et à quel moment de la journée.
+Vous aimeriez retrouver les fleurs de la cérémonie près du buffet ? C’est possible si le fleuriste prévoit leur déplacement. Demandez qui peut les transporter et à quel moment.
 
 ## Repères et méthode
 

@@ -7,7 +7,7 @@ tags: [prix wedding planner, tarif wedding planner, coordination jour J mariage,
 draft: false
 ---
 
-Le prix d’un wedding planner dépend d’abord de la formule. Une enquête de Planners.fr auprès de 125 professionnels situe la coordination du jour J à 1 750 € en moyenne, et l’organisation complète à 4 250 € TTC ([Planners.fr](https://www.planners.fr/blog/tarif-wedding-planner/)).
+Vous avez déjà choisi le lieu et le traiteur, mais vous aimeriez que quelqu’un accueille les équipes le jour J. Ce coup de main ne coûte pas la même chose qu’un accompagnement depuis les premières visites. Une enquête de Planners.fr auprès de 125 professionnels situe la coordination du jour J à 1 750 € en moyenne, et l’organisation complète à 4 250 € TTC ([Planners.fr](https://www.planners.fr/blog/tarif-wedding-planner/)).
 
 Ces montants couvrent les honoraires du wedding planner seul. Le lieu, le traiteur et les autres prestataires restent à votre charge, en plus.
 
@@ -27,7 +27,7 @@ Notre rubrique [Organisation & accompagnement](/organisation-accompagnement/) ai
 
 ## Forfait, pourcentage ou tarif horaire
 
-Trois modes de facturation coexistent. Demandez lequel s’applique avant de comparer deux devis.
+Avant de mettre deux devis côte à côte, demandez ce qui se passe si vous ajoutez un rendez-vous ou une mission. La réponse ne sera pas la même avec un forfait, un pourcentage ou une facturation à l’heure.
 
 ### Le forfait
 
@@ -68,7 +68,7 @@ Pour situer ces honoraires dans l’enveloppe, consultez notre [guide du budget 
 
 ## Wedding planner, coordination du jour J et référent du lieu
 
-Ces trois personnes ne remplissent pas la même mission. Le wedding planner prépare tout ou partie du mariage pendant plusieurs mois. La coordination du jour J reprend un dossier déjà construit et pilote la journée.
+Votre lieu vous annonce qu’une personne sera présente le samedi. Demandez-lui ce qu’elle fera, notamment si le traiteur ou le DJ a une question. Le wedding planner peut préparer tout ou partie du mariage pendant plusieurs mois ; la personne chargée de la coordination du jour J reprend votre dossier et suit le déroulé de la journée.
 
 Le référent du lieu travaille pour le domaine ou la salle. Maison Belzunce note que certains domaines proposent un coordinateur sur place, sans qu’il remplace une organisation complète ([Maison Belzunce](https://maisonbelzunce.com/blog/cout-wedding-planner/)). Demandez au lieu ce que couvre son référent : accueil des prestataires, horaires, ou suivi de tout le déroulé.
 
@@ -84,7 +84,7 @@ Pas forcément entre 50 et 100 invités. Le forfait est surtout réévalué à p
 
 ### Les honoraires incluent-ils le prix des prestataires ?
 
-Non. Les honoraires rémunèrent le wedding planner. Le lieu, le repas et les autres prestataires sont facturés à part.
+Gardez deux lignes dans votre budget. Sur la première, notez les honoraires du wedding planner. Sur la seconde, comptez le lieu, le repas et les autres prestataires : vous les réglez à part.
 
 ### Quand réserver un wedding planner ?
 

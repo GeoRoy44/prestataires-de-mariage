@@ -79,7 +79,7 @@ const fallback: Record<string, string[]> = {
   'ambiance-decoration': ['Les possibilités du lieu et les conditions d’installation comptent autant que le rendu souhaité.', 'Confirmez les besoins techniques, les horaires et le budget avec les professionnels concernés.'],
   'organisation-accompagnement': ['Vos priorités et les missions attendues donnent une base à la comparaison des prestations.', 'Rassemblez les engagements, les échéances et les montants dans un document partagé avant de réserver.']
 };
-const sentences = summaries[article.id] ?? ((isPhoto || isPlanner) ? comparisonSummary : [article.data.description, ...fallback[article.data.category]]);
+const sentences = article.data.comparison?.summary ?? summaries[article.id] ?? ((isPhoto || isPlanner) ? comparisonSummary : [article.data.description, ...fallback[article.data.category]]);
 ---
 <aside class="article-brief" aria-labelledby="article-brief-title">
   <p class="article-brief__eyebrow">Les points essentiels</p>

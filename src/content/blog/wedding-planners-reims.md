@@ -1,54 +1,84 @@
 ---
 title: "Wedding planners autour de Reims : cinq pistes"
-description: "Cinq pistes pour un mariage à Reims ou en Champagne, avec leurs sources et les éléments à préciser avant une réservation."
+description: "Comparez cinq prestataires à Reims et en Champagne : organisation de mariage, coordination, scénographie et prix publics des formules."
 pubDate: 2026-10-27
+updatedDate: 2026-11-27
 category: "organisation-accompagnement"
 tags: [wedding planner, Reims, Champagne]
 draft: false
+comparison:
+  summary:
+    - "Les cinq pistes ne couvrent pas les mêmes missions : La Façonnerie se présente comme spécialiste de la décoration, pas comme organisatrice générale."
+    - "Pour une coordination seule, vérifiez les dates acceptées. Pour un mariage sur plusieurs jours, demandez les horaires d’équipe pour chaque temps fort."
+    - "Le tableau sépare les prix de décoration des honoraires d’organisation."
+  rows:
+    - name: "La Façonnerie"
+      scope: "Décoration et scénographie ; organisation complète non annoncée."
+      detail: "Installation par le couple ou par l’agence selon la formule ; reprise en option."
+      price: "[Conseil 350 € ; décoration dès 1 680 €](https://www.lafaconnerie-evenement.com/decoration-de-mariage-location-reims/). Objets et consommables en supplément."
+      reviews: "Note et volume non relevés."
+    - name: "Un Chouette Event"
+      scope: "Organisation complète, scénographie ou coordination."
+      detail: "Coordination seule hors juin à septembre, du matin jusqu’à la pièce montée selon le site."
+      price: "[Coordination dès 1 500 € ; organisation complète dès 6 500 €](https://www.un-chouette-event.fr/prestations-mariages-evenements-reims-champagne)."
+      reviews: "Note et volume non relevés."
+    - name: "Lovin’ Concept"
+      scope: "Organisation et design floral ; mariages de destination en Champagne."
+      detail: "Célébrations sur plusieurs jours annoncées ; horaires et équipe non détaillés."
+      price: "Montant non relevé."
+      reviews: "Note et volume non relevés."
+    - name: "Made By Justine"
+      scope: "Coordination du jour J ou accompagnement plus large ; offre Millésime sur 3 jours."
+      detail: "Pour la coordination, prise de contact avec les prestataires 2 à 3 mois avant le mariage."
+      price: "[Dès 2 500 € sur Mariages.net](https://www.mariages.net/organisation-mariage/made-by-justine--e361507), sans montant par formule."
+      reviews: "[5,0/5, 7 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/made-by-justine--e361507)."
+    - name: "Perfect Moment By A"
+      scope: "Organisation, conception et coordination ; Reims est une zone déclarée."
+      detail: "Agence située à Condren ; frais et temps de présence à confirmer."
+      price: "Montant non relevé."
+      reviews: "Note et volume non relevés."
 ---
 
-Quelques lieux sont retenus et les préparatifs trouvent leur rythme. Le choix d’un accompagnement repose aussi sur la manière dont vous souhaitez partager les décisions.
-
-Cette sélection documentaire réunit cinq pistes autour de Reims. Les pages locales et les réalisations passées ne prouvent pas toutes une implantation dans la ville.
+Pour un mariage à Reims ou en Champagne, dites d’abord ce que vous voulez déléguer : le déroulé du jour J, l’organisation depuis les premiers préparatifs ou seulement le décor. Ce tableau conserve cinq pistes, sans présenter la décoration comme un substitut à l’organisation.
 
 ## Les cinq pistes repérées
 
 ### La Façonnerie
 
-Le site présente une activité de wedding planning et de décoration à Reims. L’organisation et la scénographie sont annoncées dans ses accompagnements.
+Le site la présente comme une agence de wedding design basée à Reims. Le tarif porte sur la décoration : ne lui attribuez pas la coordination générale du mariage sur cette base.
 
-Source : [site de La Façonnerie](https://www.lafaconnerie-evenement.com/).
+Sources : [site de La Façonnerie](https://www.lafaconnerie-evenement.com/) et [grille de décoration](https://www.lafaconnerie-evenement.com/decoration-de-mariage-location-reims/).
 
 ### Un Chouette Event
 
-La page de prestations mentionne Reims, la Champagne et le Grand Est. Le périmètre de l’organisation et de la coordination dépend de l’offre choisie.
+L’agence annonce une coordination seule du matin à l’arrivée de la pièce montée, hors juin, juillet, août et septembre. Pour un mariage estival ou une présence jusqu’à la fin de soirée, faites confirmer par écrit l’offre proposée.
 
 Source : [prestations d’Un Chouette Event](https://www.un-chouette-event.fr/prestations-mariages-evenements-reims-champagne).
 
 ### Lovin’ Concept
 
-La page professionnelle associe l’activité à Reims. Les contenus repérés évoquent également l’organisation et le design de mariages en Champagne.
+Le studio se présente comme basé en Champagne et décrit des mariages de destination sur plusieurs jours. Demandez si l’organisation couvre aussi le dîner d’accueil, les transferts ou le lendemain ; le site ne chiffre pas ces postes.
 
-Source : [page professionnelle Lovin’ Concept](https://www.facebook.com/lovinconceptweddings/?locale=fr_FR).
+Source : [site de Lovin’ Concept](https://lovin-concept.com/).
 
 ### Made By Justine
 
-L’agence présente une organisation de mariages en Champagne, notamment pour des célébrations à Reims. L’implantation exacte reste à confirmer.
+La formule Millésime annonce une équipe présente sur trois jours. La formule de coordination Pinot Meunier part d’un autre besoin : les prestataires sont choisis par le couple et l’agence les contacte deux à trois mois avant l’événement.
 
-Source : [services de Made By Justine](https://madeby-justine.com/services/).
+Sources : [services de Made By Justine](https://madeby-justine.com/services/) et [fiche Mariages.net](https://www.mariages.net/organisation-mariage/made-by-justine--e361507).
 
 ### Perfect Moment By A
 
-Une réalisation à Fresne-lès-Reims figure dans le portfolio. La source situe l’activité à Condren : la couverture actuelle de Reims nécessite donc une confirmation.
+Le site annonce Reims dans sa zone d’intervention et indique une implantation à Condren, dans l’Aisne. Faites préciser le temps de présence et le coût des trajets pour votre lieu, surtout en cas de visite technique avant le mariage.
 
-Source : [réalisation de Perfect Moment By A](https://www.perfectmomentbya.fr/galerie-details/mariage-champenois-fresne-les-reims/).
+Source : [zone et missions de Perfect Moment By A](https://www.perfectmomentbya.fr/).
 
-## Une rencontre au-delà des images
+## Décoration : que change l’installation par l’agence ?
 
-Un portfolio peut nourrir les envies, tandis que le devis précise les engagements. Les visites, la recherche de prestataires et le suivi du budget constituent des missions distinctes.
+Dans [la grille de La Façonnerie](https://www.lafaconnerie-evenement.com/decoration-de-mariage-location-reims/), le forfait sans installation par l’agence démarre à 1 680 €. Celui qui prévoit la livraison et l’installation le jour J démarre à 1 980 €. L’écart affiché est de 300 €, soit +17,9 % par rapport à la première formule. Il porte sur deux forfaits et ne donne pas un prix isolé de la pose ; objets et consommables restent en supplément.
 
-La personne présente le jour du mariage et la solution prévue en cas d’empêchement méritent aussi une réponse écrite.
+Pour une réception sur plusieurs jours, demandez un devis qui sépare les honoraires, les trajets et les heures de présence pour le dîner d’accueil, le mariage et le brunch. Si vous cherchez uniquement une coordination, indiquez les prestataires déjà réservés et l’heure à laquelle le relais doit passer à votre équipe.
 
-La rubrique [organisation et accompagnement](/organisation-accompagnement/) et le guide du [budget](/blog/budget-prestataires-mariage/) offrent des repères complémentaires.
+Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à distinguer les honoraires du coût des autres prestations.
 
-*Repérage du 27 octobre 2026, sans classement ni contact. La qualité des prestations, les disponibilités, les assurances et l’identité juridique n’ont pas été validées.*
+*Repérage actualisé le 27 novembre 2026. Aucun prestataire n’a été mandaté ni testé. Les avis et prix sont ceux des sources consultées ; confirmez les dates, le périmètre et les tarifs auprès des agences.*

@@ -1,46 +1,84 @@
 ---
 title: "Wedding planners autour de Brest : cinq pistes"
-description: "Quatre pistes présentées à Brest et une à Guilers, avec leurs sources et les missions à préciser pour votre mariage."
+description: "Comparez cinq wedding planners à Brest et autour : missions, coordination du jour J, prix affichés et avis publics quand ils sont disponibles."
 pubDate: 2026-10-27
+updatedDate: 2026-11-27
 category: "organisation-accompagnement"
 tags: [wedding planner, Brest, Finistère]
 draft: false
+comparison:
+  summary:
+    - "Cinq pistes autour de Brest, dont une à Guilers, pour l’organisation, la coordination ou la décoration."
+    - "La coordination seule et l’organisation complète ne couvrent pas le même travail. Une grille locale permet de chiffrer l’écart entre ces deux formules."
+    - "Demandez quand commence la reprise des dossiers, qui sera sur place et quels frais s’ajoutent aux honoraires."
+  rows:
+    - name: "Di Events"
+      scope: "Suivi de projet, budget et prestataires ; scénographie possible."
+      detail: "Gestion du montage et du démontage annoncée ; horaires sur devis."
+      price: "[Devis sur mesure](https://www.agence-dievents.com/prestations), sans montant sur le site."
+      reviews: "[5,0/5, 8 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
+    - name: "Moena Event"
+      scope: "Coordination du jour J, organisation complète ou décoration."
+      detail: "Visite technique pour la coordination ; installation et reprise le lendemain dans l’offre décoration."
+      price: "[Coordination dès 1 600 € TTC ; organisation complète dès 4 300 € TTC](https://www.moena-event.com/services/organisation-mariage)."
+      reviews: "[5,0/5, 1 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
+    - name: "Gioia"
+      scope: "Organisation sur mesure et coordination du jour J."
+      detail: "Devis après un premier rendez-vous ; pas de commission sur les prestataires selon son site."
+      price: "[Dès 1 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/gioia--e349318), périmètre de départ non détaillé."
+      reviews: "[5,0/5, 10 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
+    - name: "Dear Love"
+      scope: "Conception et coordination de mariages intimistes selon l’annuaire."
+      detail: "Heures sur place et taille de l’équipe à confirmer."
+      price: "[Dès 1 500 € sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest), périmètre non précisé."
+      reviews: "Note et volume non relevés."
+    - name: "Un Nœud D’Amour"
+      scope: "Accompagnement et décoration ; fiche située à Guilers."
+      detail: "Location d’éléments de réception ; inclusions et reprise à préciser."
+      price: "[Dès 1 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295), périmètre de départ non détaillé."
+      reviews: "[4,7/5, 9 avis sur la fiche Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295)."
 ---
 
-Votre réception trouve son lieu et les premières rencontres s’organisent. Le choix d’une personne pour vous accompagner peut se nourrir autant des échanges que des réalisations.
-
-L’annuaire consulté présente quatre activités à Brest et une piste à Guilers. Les indications de commune sont documentaires, sans vérification directe auprès des professionnels.
+Si vous avez déjà réservé le lieu et le traiteur autour de Brest, demandez d’abord un devis de coordination. Si vous êtes encore à la recherche du lieu ou des autres prestataires, comparez les missions d’organisation complète : ce qui se fait avant le mariage compte autant que le nombre d’heures le jour J.
 
 ## Cinq pistes dans le secteur brestois
 
 ### Di Events
 
-Di Events apparaît dans la liste brestoise. Les sources repérées évoquent organisation et design de mariage ; leurs limites restent à préciser dans l’offre actuelle.
+L’agence liste le suivi du budget, les échanges avec les prestataires et la logistique de montage. Pour une réception sur deux sites, demandez quelles tâches sont prises en charge et par combien de personnes.
+
+Sources : [prestations de Di Events](https://www.agence-dievents.com/prestations) et [annuaire Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest).
 
 ### Moena Event
 
-L’annuaire présente cette activité à Brest, avec organisation, décoration et coordination. La présence de ces mots ne suffit pas à définir ce qu’une formule comprend.
+Moena Event sépare les trois missions. La coordination comprend une visite technique et la gestion des prestataires le jour J. La désinstallation le lendemain figure dans l’offre décoration : ne la supposez pas comprise dans la coordination seule.
+
+Source : [formules et tarifs Moena Event](https://www.moena-event.com/services/organisation-mariage).
 
 ### Gioia
 
-Gioia figure parmi les activités d’organisation de mariage à Brest. Le type d’accompagnement et la personne en charge demandent un premier échange.
+L’agence annonce un devis après un premier rendez-vous et indique ne pas prendre de commission sur les prestataires choisis. Demandez si l’installation, le suivi des horaires et la fin de soirée figurent sur la même ligne.
+
+Sources : [site de Gioia](https://gioia-evenements.fr/) et [fiche Mariages.net](https://www.mariages.net/organisation-mariage/gioia--e349318).
 
 ### Dear Love
 
-La présentation associe cette activité à Brest et évoque notamment les mariages intimistes. La taille des réceptions accompagnées et la coordination proposée restent à confirmer.
+La fiche évoque des mariages intimistes en Bretagne. Pour une petite réception, demandez le nombre de rendez-vous, les heures de présence et le minimum facturé.
+
+Source : [fiche Dear Love dans l’annuaire brestois](https://www.mariages.net/organisation-mariage/finistere/brest).
 
 ### Un Nœud D’Amour
 
-Cette piste est située à Guilers dans les options voisines. Elle ne doit donc pas être présentée comme une agence installée à Brest.
+La fiche est située à Guilers, et non à Brest. Elle mentionne aussi la location de matériel de réception : faites distinguer la location, le transport, l’installation et la coordination dans le devis.
 
-Source commune des cinq repérages : [annuaire des wedding planners de Brest et des environs](https://www.mariages.net/organisation-mariage/finistere/brest).
+Source : [fiche Un Nœud D’Amour](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295).
 
-## Une présence dont les contours sont écrits
+## Quel écart entre coordination et organisation complète ?
 
-L’installation, l’accueil des professionnels et la coordination des horaires peuvent constituer des missions différentes. Les documents reçus permettent de distinguer les engagements des intentions.
+Sur [la grille de Moena Event](https://www.moena-event.com/services/organisation-mariage), les prix de départ sont de 1 600 € TTC pour la coordination et 4 300 € TTC pour l’organisation complète. L’écart affiché est de 2 700 € TTC, soit +168,8 % par rapport à la coordination. La seconde formule ajoute notamment le suivi du budget, la sélection des prestataires et les visites. L’écart compare deux périmètres chez une même agence, pas deux devis pour un mariage donné.
 
-Les frais de déplacement, les heures de présence et le remplacement en cas d’empêchement participent aussi à la comparaison.
+Pour comparer deux offres, indiquez quels prestataires sont déjà réservés, le lieu de la cérémonie et celui de la réception, l’heure du dernier départ et les tâches prévues le lendemain. Faites chiffrer les déplacements, les heures supplémentaires et la présence d’une seconde personne à part.
 
-Le guide du [budget des prestataires](/blog/budget-prestataires-mariage/) et la rubrique [organisation](/organisation-accompagnement/) accompagnent cette réflexion.
+Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à séparer les honoraires de l’agence des dépenses réglées à d’autres professionnels.
 
-*Repérage du 27 octobre 2026, sans classement. Les fiches d’annuaire peuvent évoluer. Activité actuelle, identité juridique, assurances et disponibilité restent à confirmer.*
+*Repérage actualisé le 27 novembre 2026. Aucun prestataire n’a été mandaté ni testé. Les prix et les avis peuvent évoluer ; confirmez les missions, les tarifs et les disponibilités avant de réserver.*

@@ -34,6 +34,16 @@ const blog = defineCollection({
     ]),
     tags: z.array(z.string()).min(1),
     draft: z.boolean().default(true),
+    comparison: z.object({
+      summary: z.array(z.string().min(1)).length(3),
+      rows: z.array(z.object({
+        name: z.string().min(1),
+        scope: z.string().min(1),
+        detail: z.string().min(1),
+        price: z.string().min(1),
+        reviews: z.string().min(1),
+      })).length(5),
+    }).optional(),
   }),
 });
 

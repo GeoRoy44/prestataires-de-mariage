@@ -79,6 +79,6 @@ Sur [la grille de Moena Event](https://www.moena-event.com/services/organisation
 
 Pour comparer deux offres, indiquez quels prestataires sont déjà réservés, le lieu de la cérémonie et celui de la réception, l’heure du dernier départ et les tâches prévues le lendemain. Faites chiffrer les déplacements, les heures supplémentaires et la présence d’une seconde personne à part.
 
-Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à séparer les honoraires de l’agence des dépenses réglées à d’autres professionnels.
+Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à séparer les honoraires de l’agence des dépenses réglées à d’autres professionnels. Pour [comparer les formules et leurs tarifs](/blog/prix-wedding-planner/) hors de Brest, notre guide présente des repères généraux, distincts des grilles citées ici.
 
 *Repérage actualisé le 27 novembre 2026. Aucun prestataire n’a été mandaté ni testé. Les prix et les avis peuvent évoluer ; confirmez les missions, les tarifs et les disponibilités avant de réserver.*

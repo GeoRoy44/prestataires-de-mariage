@@ -4,7 +4,7 @@ description: "Estimez votre budget fleurs de mariage par poste : bouquet, céré
 pubDate: 2026-11-27
 category: ambiance-decoration
 tags: [prix fleuriste mariage, budget fleurs mariage, prix bouquet mariée, prix centre de table fleurs mariage]
-draft: true
+draft: false
 ---
 
 Le budget fleurs d’un mariage dépend du nombre de compositions davantage que du nombre d’invités. Un fleuriste breton documente deux mariages de 2024 à environ 2 570 € TTC chacun, pour 148 et 222 invités ([Les bottes d’Anémone](https://lesbottesdanemone.fr/blogs/actualites/budget-fleurs-pour-un-mariage-que-contient-un-devis-fleuriste-de-2500)).

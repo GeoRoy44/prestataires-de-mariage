@@ -79,6 +79,6 @@ Dans [la grille de La Façonnerie](https://www.lafaconnerie-evenement.com/decora
 
 Pour une réception sur plusieurs jours, demandez un devis qui sépare les honoraires, les trajets et les heures de présence pour le dîner d’accueil, le mariage et le brunch. Si vous cherchez uniquement une coordination, indiquez les prestataires déjà réservés et l’heure à laquelle le relais doit passer à votre équipe.
 
-Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à distinguer les honoraires du coût des autres prestations.
+Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à distinguer les honoraires du coût des autres prestations. Pour [comparer les formules et leurs tarifs](/blog/prix-wedding-planner/) hors de Reims, notre guide présente des repères généraux, distincts des grilles citées ici.
 
 *Repérage actualisé le 27 novembre 2026. Aucun prestataire n’a été mandaté ni testé. Les avis et prix sont ceux des sources consultées ; confirmez les dates, le périmètre et les tarifs auprès des agences.*

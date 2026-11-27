@@ -4,7 +4,7 @@ description: "Comparez les forfaits DJ de mariage selon la durée, le matériel 
 pubDate: 2026-11-27
 category: ambiance-decoration
 tags: [prix DJ mariage, tarif DJ mariage, prix moyen DJ mariage, sonorisation mariage]
-draft: true
+draft: false
 ---
 
 Le prix d’un DJ de mariage varie surtout selon la durée de présence et les moments à sonoriser. LiveTonight, plateforme de réservation de DJs, indique un prix moyen de 1 200 € en 2026, pour une fourchette de 400 à 3 500 € ([LiveTonight](https://www.livetonight.fr/tarifs-dj-mariage)).
@@ -69,7 +69,7 @@ Posez ces questions au DJ et notez les réponses dans le contrat :
 3. Combien coûte une heure supplémentaire, et jusqu’à quelle heure peut-elle être ajoutée ?
 4. À quelle heure arrivez-vous pour installer, et à quelle heure repartez-vous après le démontage ?
 
-Le lieu fixe souvent l’heure de fin et le niveau sonore admis. Demandez ces règles à la salle avant de comparer deux DJs.
+Le lieu fixe souvent l’heure de fin et le niveau sonore admis. Demandez ces règles à la salle avant de comparer deux DJs ; notre guide du [prix d’une salle de mariage](/blog/prix-location-salle-mariage/) liste les conditions à vérifier.
 
 ## FAQ : prix d’un DJ de mariage
 

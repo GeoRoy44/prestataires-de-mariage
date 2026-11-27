@@ -21,15 +21,15 @@ Ces deux simulations montrent comment répartir une enveloppe. Les montants sont
 
 | Poste | 50 invités | 100 invités |
 | --- | ---: | ---: |
-| Location du lieu | 1 500 € | 2 000 € |
-| Repas et service, à 55 € par personne | 2 750 € | 5 500 € |
-| Reportage photo | 1 000 € | 1 200 € |
-| DJ et sonorisation | 650 € | 800 € |
-| Fleurs et décoration | 350 € | 500 € |
+| [Location du lieu](/blog/prix-location-salle-mariage/) | 1 500 € | 2 000 € |
+| [Repas et service](/blog/prix-traiteur-mariage/), à 55 € par personne | 2 750 € | 5 500 € |
+| [Reportage photo](/blog/prix-photographe-mariage/) | 1 000 € | 1 200 € |
+| [DJ et sonorisation](/blog/prix-dj-mariage/) | 650 € | 800 € |
+| [Fleurs et décoration](/blog/prix-fleuriste-mariage/) | 350 € | 500 € |
 | Réserve pour les imprévus | 250 € | 400 € |
 | **Total simulé** | **6 500 €** | **10 400 €** |
 
-Les deux exemples supposent la même formule de repas. Ils ne couvrent pas les boissons, la vidéo, l’organisation, les tenues, les alliances ni l’hébergement. Demandez un devis pour chaque dépense non incluse avant de fixer votre enveloppe.
+Les deux exemples supposent la même formule de repas. Ils ne couvrent pas les boissons, la vidéo, l’organisation (voir le [prix d’un wedding planner](/blog/prix-wedding-planner/)), les tenues, les alliances ni l’hébergement. Demandez un devis pour chaque dépense non incluse avant de fixer votre enveloppe.
 
 Pour affiner les postes, notez les [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/) et vérifiez ce qui différencie les offres lorsque vous [choisissez votre photographe](/blog/comment-choisir-photographe-mariage/). Si vous souhaitez aussi un film, prévoyez une ligne séparée à partir du [guide sur le prix d’un vidéaste de mariage](/blog/prix-moyen-videaste-mariage/).
 
@@ -66,7 +66,7 @@ Une réserve peut accompagner ces ajustements. Son montant dépend de votre situ
 
 ## Le calendrier derrière le prix
 
-Le montant total ne dit pas quand les paiements seront demandés. Un tableau peut relier chaque somme à son échéance.
+Le montant total ne dit pas quand les paiements seront demandés. Un tableau peut relier chaque somme à son échéance. Notre [rétroplanning de mariage](/blog/retroplanning-mariage/) place ces paiements dans le calendrier des préparatifs.
 
 | Prestation | Prix TTC | Contenu | Paiements | Points en attente |
 | --- | --- | --- | --- | --- |

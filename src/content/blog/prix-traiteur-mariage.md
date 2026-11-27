@@ -4,7 +4,7 @@ description: "Calculez le budget traiteur de votre mariage pour 50 ou 100 invit�
 pubDate: 2026-11-27
 category: reception-restauration
 tags: [prix traiteur mariage, prix traiteur mariage par personne, prix traiteur mariage 100 personnes, prix traiteur mariage 50 personnes]
-draft: true
+draft: false
 ---
 
 Le prix d’un traiteur de mariage se calcule par couvert, puis s’alourdit avec les frais fixes et les options. Dans les guides consultés, un buffet se situe entre 50 et 90 € par personne et un repas servi à table entre 80 et 150 €.

@@ -4,7 +4,7 @@ description: "Comparez les tarifs d’un wedding planner : coordination du jour 
 pubDate: 2026-11-27
 category: organisation-accompagnement
 tags: [prix wedding planner, tarif wedding planner, coordination jour J mariage, organisation mariage]
-draft: true
+draft: false
 ---
 
 Le prix d’un wedding planner dépend d’abord de la formule. Une enquête de Planners.fr auprès de 125 professionnels situe la coordination du jour J à 1 750 € en moyenne, et l’organisation complète à 4 250 € TTC ([Planners.fr](https://www.planners.fr/blog/tarif-wedding-planner/)).

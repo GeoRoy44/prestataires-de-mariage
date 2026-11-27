@@ -4,7 +4,7 @@ description: "Copiez un rétroplanning de mariage mois par mois et répartissez 
 pubDate: 2026-11-27
 category: organisation-accompagnement
 tags: [rétroplanning mariage, checklist mariage, rétroplanning mariage 6 mois, calendrier mariage]
-draft: true
+draft: false
 ---
 
 Un rétroplanning de mariage part de la date et remonte le temps, tâche par tâche. Le tableau ci-dessous couvre douze mois, du budget jusqu’aux remerciements, et se copie tel quel dans un tableur.
@@ -45,7 +45,7 @@ Trois lignes du tableau en commandent beaucoup d’autres. Le lieu fixe la capac
 
 Le lieu arrive donc tôt dans le calendrier. Monfairepart signale que certains lieux ont une liste d’attente de deux ans ([Monfairepart](https://www.monfairepart.com/mariage/organisation-mariage/retroplanning-mariage.html)). Pour une date très demandée, visitez avant même de fixer la date.
 
-Les prestataires suivent le lieu. Une ligne suffit dans votre tableau : réservez d’abord ceux qui comptent le plus pour vous, puis les autres selon leurs disponibilités.
+Les prestataires suivent le lieu. Une ligne suffit dans votre tableau : réservez d’abord ceux qui comptent le plus pour vous, puis les autres selon leurs disponibilités. Notre [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) indique qui réserver en premier.
 
 ## Le mariage civil : vérifier auprès de la mairie
 

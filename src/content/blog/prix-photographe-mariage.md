@@ -4,7 +4,7 @@ description: "Comparez le prix d’un photographe de mariage pour la mairie, une
 pubDate: 2026-11-27
 category: photographie-video
 tags: [prix photographe mariage, prix photographe mariage civil, prix photographe mariage journée, devis photographe mariage]
-draft: true
+draft: false
 ---
 
 Le prix d’un photographe de mariage dépend d’abord de la durée de présence. Dans les grilles publiques consultées en novembre 2026, une formule courte démarre autour de 990 €. Une journée complète se situe le plus souvent entre 1 500 et 2 800 €.

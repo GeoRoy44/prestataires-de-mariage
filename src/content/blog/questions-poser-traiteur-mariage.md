@@ -62,7 +62,7 @@ Une réception dehors ouvre aussi la question de la météo. Les solutions éven
 
 ## Les limites entre inclus et options
 
-Le devis permet de distinguer le personnel, les déplacements, la livraison et les heures supplémentaires. Une offre détaillée facilite les comparaisons.
+Le devis permet de distinguer le personnel, les déplacements, la livraison et les heures supplémentaires. Une offre détaillée facilite les comparaisons. Notre guide du [prix d’un traiteur de mariage](/blog/prix-traiteur-mariage/) montre comment calculer le budget pour 50 ou 100 invités.
 
 Si vous souhaitez apporter des boissons, l’accord du traiteur et les frais éventuels restent à préciser. Cette possibilité ne peut être présumée.
 

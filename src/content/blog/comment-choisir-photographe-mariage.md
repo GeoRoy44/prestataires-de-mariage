@@ -41,7 +41,7 @@ Demandez la même chose à chaque photographe pour comparer les offres sur une b
 | Délai | La date ou le délai écrit de livraison et la durée d’accès à la galerie en ligne. |
 | Contrat | Les frais de déplacement, les conditions de report et les droits d’utilisation des images. |
 
-Une galerie ou un album ne peut être supposé compris. Une confirmation écrite précise la place de chaque élément.
+Une galerie ou un album ne peut être supposé compris. Une confirmation écrite précise la place de chaque élément. Pour situer les montants, consultez notre guide du [prix d’un photographe de mariage](/blog/prix-photographe-mariage/).
 
 ## Une conversation pour faire connaissance
 

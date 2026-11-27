@@ -4,7 +4,7 @@ description: "Comparez le coût total d’une salle de mariage, de la location n
 pubDate: 2026-11-27
 category: reception-restauration
 tags: [prix salle de mariage, prix location salle mariage, prix domaine mariage, lieu de réception mariage]
-draft: true
+draft: false
 ---
 
 Le prix d’une salle de mariage va de quelques centaines d’euros pour une salle communale à plus de 20 000 € pour un château privatisé avec hébergement. Les grilles publiques consultées en novembre 2026 montrent cet écart, à capacité et durée variables.
@@ -49,7 +49,7 @@ L’hébergement change fortement le total. Chez Array Dou Sou, passer à la for
 
 ### Restauration imposée
 
-Certains lieux imposent un traiteur ou une liste de traiteurs agréés. D’autres le laissent libre : Array Dou Sou indique que les traiteurs sont facturés séparément ([Array Dou Sou](https://arraydousou.com/tarifs-location-chateau-landes)). Un traiteur imposé limite la comparaison, car le prix du repas s’ajoute au choix du lieu.
+Certains lieux imposent un traiteur ou une liste de traiteurs agréés. D’autres le laissent libre : Array Dou Sou indique que les traiteurs sont facturés séparément ([Array Dou Sou](https://arraydousou.com/tarifs-location-chateau-landes)). Un traiteur imposé limite la comparaison, car le prix du repas s’ajoute à celui du lieu. Notre guide du [prix d’un traiteur de mariage](/blog/prix-traiteur-mariage/) aide à estimer ce poste.
 
 ## Séparer la caution du coût de la location
 

@@ -4,7 +4,7 @@ description: "Retrouvez la liste des prestataires de mariage, les priorités de 
 pubDate: 2026-11-27
 category: organisation-accompagnement
 tags: [prestataires mariage, liste prestataires mariage, ordre de réservation, organisation mariage]
-draft: true
+draft: false
 ---
 
 Qui réserver en premier ? Dans la plupart des projets, la date et le lieu passent avant tout le reste, puis le traiteur si le lieu ne l’impose pas. Les autres prestataires de mariage se choisissent ensuite selon vos priorités, le format de la réception et les disponibilités observées.
@@ -70,7 +70,7 @@ Avant de signer, comparez deux offres sur une base commune :
 3. Calculez le total à payer, déplacements et heures supplémentaires compris.
 4. Notez la date limite de réponse, le montant de l’acompte et la date du solde.
 
-Rassemblez ensuite ces échéances dans un seul tableau. Vous verrez d’un coup d’œil quelles réservations restent à faire et quels paiements arrivent.
+Rassemblez ensuite ces échéances dans un seul tableau. Vous verrez d’un coup d’œil quelles réservations restent à faire et quels paiements arrivent. Notre [rétroplanning de mariage](/blog/retroplanning-mariage/) aide à organiser le reste des préparatifs mois par mois.
 
 La liste des prestataires de mariage se construit ainsi par étapes : le lieu, le repas, puis les métiers qui comptent le plus pour vous.
 

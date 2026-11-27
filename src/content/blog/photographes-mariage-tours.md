@@ -14,7 +14,7 @@ comparison:
   rows:
     - name: "Clémentine Photographe"
       scope: "Reportage mariage et vidéo annoncés ; durée à préciser."
-      detail: "Galerie privée et fichiers HD selon la fiche."
+      detail: "[Fichiers HD ; livraison annoncée en 2 semaines environ](https://www.mariages.net/photo-mariage/studio-clementine--e111059)."
       price: "[Dès 850 € sur Mariages.net](https://www.mariages.net/photo-mariage/studio-clementine--e111059) ; durée du prix de départ non précisée."
       reviews: "[4,9/5, 17 avis sur Mariages.net](https://www.mariages.net/photo-mariage/studio-clementine--e111059)."
     - name: "Mélodie Lochon"
@@ -24,17 +24,17 @@ comparison:
       reviews: "[5,0/5, 8 avis sur Mariages.net](https://www.mariages.net/photo-mariage/melodie-lochon--e287610)."
     - name: "Jean-Christophe Coutand-Méheut / Un Instant Photo"
       scope: "8 h pour la formule de départ."
-      detail: "450 photos retouchées minimum pour 8 h ; galerie privée et clé USB."
+      detail: "[450 photos retouchées minimum pour 8 h ; au moins 650 si la soirée est couverte](https://uninstantphoto.com/photographe-mariage/). Galerie et clé USB ; délai annoncé de 4 semaines, variable d’une semaine."
       price: "[Dès 2 000 € pour 8 h](https://uninstantphoto.com/photographe-mariage/)."
       reviews: "Note et volume non relevés pour ce studio."
     - name: "Brian Photographe"
       scope: "Reportage court jusqu’à 2 h ; offre distincte des préparatifs à la fin du cocktail."
-      detail: "Sur la page Tours : 4 à 6 jours ouvrés pour le format court, 3 à 4 semaines pour une journée."
+      detail: "[4 à 6 jours ouvrés pour le format court ; 3 à 4 semaines pour la journée, jusqu’à 1 000 photos selon le déroulé](https://www.brianphotographe.com/photographe-mariage-tours/)."
       price: "[450 € pour le format court, journée dès 1 400 €](https://www.brianphotographe.com/photographe-mariage-tours/)."
       reviews: "Note et volume non relevés ensemble."
     - name: "Essentielles"
       scope: "Cérémonie, couple, groupes et vin d’honneur dans l’offre de départ."
-      detail: "Livre photo de 20 pages annoncé ; durée non précisée."
+      detail: "[Livre de 20 pages annoncé sur le site](https://www.essentielles-pro.fr/photographe-mariage-tours-37/) ; [livraison annoncée sous environ 3 mois sur Mariages.net](https://www.mariages.net/photo-mariage/agence-essentielles--e124785). Durée à confirmer."
       price: "[Dès 1 100 € sur le site](https://www.essentielles-pro.fr/photographe-mariage-tours-37/)."
       reviews: "[4,9/5, 45 avis sur Mariages.net](https://www.mariages.net/photo-mariage/agence-essentielles--e124785)."
 ---
@@ -77,6 +77,16 @@ Sources : [offre mariage Essentielles](https://www.essentielles-pro.fr/photograp
 
 Sur [la grille de Mélodie Lochon](https://melodielochon.fr/tarifs/prestation-mariage/), Essentiel coûte 1 200 € et couvre cérémonies, cocktail, couple et groupes. For Ever affiche les mêmes moments, avec les préparatifs en plus : 1 600 €, soit 400 € de plus (+33,3 % par rapport à Essentiel). Le calcul porte sur deux forfaits d’un même prestataire, pas sur un tarif moyen ou un supplément horaire.
 
+Vous tenez plutôt aux photos de la soirée ? Dans [la même grille](https://melodielochon.fr/tarifs/prestation-mariage/), Lovely Day reprend les moments d’Essentiel et ajoute la soirée pour 1 900 €, soit 700 € de plus (+58,3 %). To the Moon & Back couvre aussi les préparatifs pour 2 300 €, soit 400 € de plus que Lovely Day (+21,1 %). La page ne précise ni les heures de présence ni si les prix sont TTC. Faites confirmer l’heure de fin avant de comparer avec un devis facturé à l’heure.
+
 Pour la mairie seule, notez l’heure de début et de fin, puis prévoyez un moment pour les groupes et les portraits. La réception se tient ailleurs ? Demandez si le trajet compte dans les heures prévues. Gardez votre programme sous les yeux pour lire le [guide pour choisir votre photographe](/blog/comment-choisir-photographe-mariage/) et le [guide budget](/blog/budget-prestataires-mariage/). Vous trouverez aussi des [repères pour comparer les devis photo](/blog/prix-photographe-mariage/), distincts des tarifs relevés ici.
+
+## Trajets, délais et quantité de photos : trois lignes à demander
+
+[Brian Photographe](https://www.brianphotographe.com/photographe-mariage-tours/) inclut 100 km aller-retour dans ses formules mariage et indique que des frais peuvent s’ajouter au-delà, selon les trajets cumulés. [Un Instant Photo](https://uninstantphoto.com/photographe-mariage/) annonce 30 % d’acompte à la signature et précise que des frais de route ou d’hébergement peuvent s’ajouter. Donnez les adresses avant de calculer le montant à payer.
+
+La [fiche de Studio Clémentine](https://www.mariages.net/photo-mariage/studio-clementine--e111059) mentionne 100 km autour de Tours pour les déplacements et 150 € par heure supplémentaire. Celle de [Mélodie Lochon](https://www.mariages.net/photo-mariage/melodie-lochon--e287610) indique 80 € par heure au-delà du forfait et des trajets facturés selon la zone. Un rayon de 100 km et 100 km aller-retour ne correspondent pas au même trajet : faites noter votre itinéraire dans le devis.
+
+Lisez aussi les mots autour des chiffres. Chez [Un Instant Photo](https://uninstantphoto.com/photographe-mariage/), 450 photos retouchées est un minimum annoncé pour 8 heures. Chez [Brian Photographe](https://www.brianphotographe.com/photographe-mariage-tours/), 1 000 photos est un maximum possible pour une journée complète. Demandez le minimum écrit pour votre formule : ces deux nombres ne mesurent pas la même chose.
 
 *Repérage actualisé le 27 novembre 2026. La date de fin de validité n’est pas toujours indiquée sur les grilles. Aucun reportage n’a été commandé ni testé ; prix, disponibilité et assurance sont à confirmer.*

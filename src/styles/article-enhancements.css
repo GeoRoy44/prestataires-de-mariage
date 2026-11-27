@@ -20,6 +20,7 @@
 .article :is(.prose,.comparison-body) table a:focus-visible{outline:3px solid #a87550;outline-offset:3px}
 .article .comparison-table{border-radius:12px}
 .article .comparison-table table{margin:0;border:0;box-shadow:none}
+.article .comparison-table table thead th{background:#E8DED0;color:#252321;border-bottom-color:#d9cfc2}
 .article .comparison-table caption{padding:16px 20px;background:#f1eee7;color:#1e2424;text-align:left}
 @media(max-width:760px){.article-brief{padding:22px 20px;margin-bottom:28px}.article .prose table{display:block;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}.article .prose table th,.article .prose table td{min-width:150px;padding:14px 16px}.article .comparison-table table th,.article .comparison-table table td{padding:14px 16px}}
 @media print{.article-brief{box-shadow:none;background:#fff}.article .prose table{display:table;overflow:visible;box-shadow:none}.article .prose table th,.article .prose table td{min-width:0}.article :is(.prose,.comparison-body) table thead{background:#eee;color:#000}.article :is(.prose,.comparison-body) table thead th{color:#000}}

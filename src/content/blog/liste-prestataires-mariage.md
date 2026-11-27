@@ -29,11 +29,28 @@ Vous pouvez tenir à une soirée dansante et ne pas vouloir de film, ou préfér
 
 Pour répartir l’enveloppe entre ces postes, consultez notre [guide du budget des prestataires de mariage](/blog/budget-prestataires-mariage/). Il aide à vérifier qu’une priorité ne consomme pas tout le budget avant les autres réservations.
 
+## Des exemples chiffrés pour lire vos premiers devis
+
+Vous avez reçu un prix par personne, un forfait et un tarif « à partir de ». Avant de les additionner, notez ce que chaque montant couvre. Les exemples suivants viennent de prestataires différents : ils n’ont pas été relevés pour le même mariage et ne forment pas une moyenne nationale.
+
+| Poste | Prix publié ou exemple documenté | À vérifier sur votre devis |
+| --- | --- | --- |
+| [Salle](/blog/prix-location-salle-mariage/) | Salle des Écureuils, 80 personnes, avec cuisine : **250 €** pour les habitants de Soudan, **350 €** hors commune ([grille municipale 2026](https://www.communedesoudan44110.fr/tarifs-des-salles/)). Autre format : **23 750 € TTC** pour le château et 14 chambres sur 3 nuits, de mai à septembre, au [Domaine Array Dou Sou, grille 2027–2028](https://arraydousou.com/tarifs-location-chateau-landes) | Capacité assise, mobilier, horaires, couchages et caution |
+| [Traiteur](/blog/prix-traiteur-mariage/) | **50 à 90 € par personne** pour un buffet, d’après le guide de [Les Sens en Éveil Traiteur](https://lessenseneveil-traiteur.fr/traiteur-mariage/prix-traiteur-pour-mariage/) (TTC ou HT non indiqué) | Couverts réellement facturés, service, boissons, vaisselle et déplacements |
+| [Photographe](/blog/prix-photographe-mariage/) | **990 €** pour 3 h 30, minimum 120 photos HD, chez [Julien Clavier](https://julienclavier.com/tarifs-photographe-mariage/) (TTC ou HT non indiqué) | Heure de départ, minimum de photos par écrit et délai de livraison |
+| [DJ](/blog/prix-dj-mariage/) | **Dès 1 490 € TTC** pour la formule Romance jusqu’à 2 h chez [Miguel Events](https://miguel-events.com/dj-mariage-paris/) | Heure d’arrivée, locaux à sonoriser, zone de déplacement et supplément horaire |
+| [Fleuriste](/blog/prix-fleuriste-mariage/) | **1 125 € TTC** dans un exemple publié par [Chez Fleur](https://chezfleur.fr/prix-fleuriste-mariage/), livraison comprise, reprise par le couple | Nombre de compositions, installation et personne chargée de rendre les contenants |
+| [Wedding planner](/blog/prix-wedding-planner/) | **1 750 € TTC** en moyenne pour la coordination du jour J, sur 77 réponses pour cette mission dans l’[enquête Planners.fr](https://www.planners.fr/blog/tarif-wedding-planner/), hors budget des autres prestataires | Date de reprise des dossiers, taille de l’équipe, heure de départ et trajet |
+
+Le prix du buffet se multiplie par le nombre de couverts. Celui de la salle peut changer avec la durée, les couchages ou même votre commune de résidence : pour la [salle des Écureuils](https://www.communedesoudan44110.fr/tarifs-des-salles/), le tarif hors commune est de 100 € de plus (+40 % par rapport au tarif des habitants). Ces exemples n’ont pas tous le même statut fiscal. Demandez un **total TTC** et gardez chaque option sur une ligne séparée pour savoir quoi retirer si le budget ne suit pas.
+
 ## Commencer par la date, le lieu et le traiteur
 
 Le lieu fixe la capacité, les horaires, l’accès à une cuisine et parfois la liste des traiteurs acceptés. Tant qu’il n’est pas confirmé, la plupart des devis restent théoriques.
 
 Le traiteur vient ensuite, car il dépend du lieu et du nombre de couverts. Les Sens en Éveil Traiteur indique accorder souvent des conditions préférentielles aux couples qui réservent 8 à 14 mois à l’avance ([Les Sens en Éveil](https://lessenseneveil-traiteur.fr/traiteur-mariage/prix-traiteur-pour-mariage/)). C’est la politique d’un professionnel, pas une règle du secteur.
+
+Si vous préparez une cérémonie civile, vérifiez la date avec la mairie avant de vous engager sur des contrats non reportables. [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F930?lang=fr) indique que le mariage ne peut pas être célébré avant le dixième jour qui suit la publication des bans. Ce délai ne vous dit pas quand obtenir le rendez-vous de dépôt : demandez à la mairie comment elle fixe ses dates.
 
 ### Les exceptions qui changent l’ordre
 
@@ -47,7 +64,7 @@ Dans ce dernier cas, proposez-lui deux ou trois dates possibles. Vous pourrez en
 
 ## Photo, vidéo et musique selon les disponibilités
 
-Ces prestataires travaillent souvent seuls et ne couvrent qu’un mariage par jour. Les samedis de la belle saison partent donc plus vite que les autres dates.
+Vous tenez à une date d’été ? L’[Insee](https://www.insee.fr/fr/metadonnees/source/fichier/Note_Estimations_EC_site_insee_bilan2025.pdf) estime à 251 000 le nombre de mariages en France en 2025 et indique qu’en France métropolitaine, la plupart ont lieu l’été. Cela renseigne sur la saison, pas sur les disponibilités d’un photographe ou d’un DJ. Une fois le lieu confirmé, vérifiez les créneaux des personnes auxquelles vous tenez.
 
 Cotton Bird conseille de chercher votre photographe au moins neuf mois avant le mariage ([Cotton Bird](https://www.cottonbird.fr/mariage/organisation/budget/prix-photographe-mariage)). LiveTonight recommande de contacter les DJs dès que la date et le lieu sont fixés, surtout pour un samedi entre mai et septembre ([LiveTonight](https://www.livetonight.fr/tarifs-dj-mariage)). Ces repères viennent de professionnels du secteur ; ils ne garantissent aucune disponibilité.
 
@@ -90,4 +107,4 @@ Non. Si les préparatifs vous plaisent et que vous avez le temps de vous en occu
 
 ## Repères et méthode
 
-Les délais cités viennent de pages de professionnels et de médias du secteur, consultées le 27 novembre 2026. Ils décrivent des pratiques observées ou des conseils, pas une obligation. Le statut « option ou nécessité » dépend de votre format de réception et n’établit aucun classement.
+Les sources ont été consultées le 27 novembre 2026. Le calendrier civil vient de Service Public et le nombre de mariages 2025 est une estimation de l’Insee. Les tarifs et délais de réservation des professionnels sont des exemples ou des conseils, pas des moyennes ni des obligations. Le statut « option ou nécessité » dépend de votre réception et n’établit aucun classement.

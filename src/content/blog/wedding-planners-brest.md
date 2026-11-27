@@ -15,26 +15,26 @@ comparison:
     - name: "Di Events"
       scope: "Suivi de projet, budget et prestataires ; scénographie possible."
       detail: "Gestion du montage et du démontage annoncée ; horaires sur devis."
-      price: "[Devis sur mesure](https://www.agence-dievents.com/prestations), sans montant sur le site."
+      price: "[Dès 2 200 € dans l’annuaire Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest), sans détail de la formule de départ ; [devis sur mesure sur le site](https://www.agence-dievents.com/prestations)."
       reviews: "[5,0/5, 8 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
     - name: "Moena Event"
       scope: "Coordination du jour J, organisation complète ou décoration."
-      detail: "Visite technique pour la coordination ; installation et reprise le lendemain dans l’offre décoration."
+      detail: "[Visite technique pour la coordination ; reprise le lendemain dans l’offre décoration](https://www.moena-event.com/services/organisation-mariage). Heure de fin et effectif à demander."
       price: "[Coordination dès 1 600 € TTC ; organisation complète dès 4 300 € TTC](https://www.moena-event.com/services/organisation-mariage)."
       reviews: "[5,0/5, 1 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
     - name: "Gioia"
       scope: "Organisation sur mesure et coordination du jour J."
-      detail: "Devis après un premier rendez-vous ; pas de commission sur les prestataires selon son site."
-      price: "[Dès 1 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/gioia--e349318), périmètre de départ non détaillé."
-      reviews: "[5,0/5, 10 avis sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest)."
+      detail: "Devis après un premier rendez-vous ; [pas de commission sur les prestataires selon son site](https://gioia-evenements.fr/)."
+      price: "[1 000 à 6 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/gioia--e349318), périmètre de départ non détaillé."
+      reviews: "[5,0/5, 10 avis sur la fiche Mariages.net](https://www.mariages.net/organisation-mariage/gioia--e349318)."
     - name: "Dear Love"
       scope: "Conception et coordination de mariages intimistes selon l’annuaire."
-      detail: "Heures sur place et taille de l’équipe à confirmer."
-      price: "[Dès 1 500 € sur Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest), périmètre non précisé."
-      reviews: "Note et volume non relevés."
+      detail: "[Environ dix mariages accompagnés par an selon sa fiche](https://www.mariages.net/organisation-mariage/dear-love--e431353) ; horaires et taille de l’équipe à demander."
+      price: "[1 500 à 7 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/dear-love--e431353), sans tarif par mission."
+      reviews: "[0 avis sur la fiche Mariages.net](https://www.mariages.net/organisation-mariage/dear-love--e431353) ; pas de note affichée."
     - name: "Un Nœud D’Amour"
       scope: "Accompagnement et décoration ; fiche située à Guilers."
-      detail: "Location d’éléments de réception ; inclusions et reprise à préciser."
+      detail: "[3 à 4 rencontres avec le couple selon Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295). Location de matériel ; reprise à préciser."
       price: "[Dès 1 000 € sur Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295), périmètre de départ non détaillé."
       reviews: "[4,7/5, 9 avis sur la fiche Mariages.net](https://www.mariages.net/organisation-mariage/un-noeud-damour--e360295)."
 ---
@@ -65,7 +65,7 @@ Sources : [site de Gioia](https://gioia-evenements.fr/) et [fiche Mariages.net](
 
 La fiche évoque des mariages intimistes en Bretagne. Pour une petite réception, demandez le nombre de rendez-vous, les heures de présence et le minimum facturé.
 
-Source : [fiche Dear Love dans l’annuaire brestois](https://www.mariages.net/organisation-mariage/finistere/brest).
+Sources : [fiche Dear Love](https://www.mariages.net/organisation-mariage/dear-love--e431353) et [annuaire brestois](https://www.mariages.net/organisation-mariage/finistere/brest).
 
 ### Un Nœud D’Amour
 
@@ -80,5 +80,11 @@ Sur [la grille de Moena Event](https://www.moena-event.com/services/organisation
 Racontez la même journée aux deux agences : qui vous avez déjà réservé, où se passent la cérémonie et la réception, à quelle heure la dernière personne quitte les lieux et ce qu’il reste à faire le lendemain. Demandez ensuite le prix des déplacements, des heures supplémentaires et d’une seconde personne sur place, chacun sur sa ligne.
 
 Le [guide du budget des prestataires](/blog/budget-prestataires-mariage/) aide à séparer les honoraires de l’agence des dépenses réglées à d’autres professionnels. Pour [comparer les formules et leurs tarifs](/blog/prix-wedding-planner/) hors de Brest, notre guide présente des repères généraux, distincts des grilles citées ici.
+
+## Deux prix identiques peuvent couvrir deux missions différentes
+
+Chez [Moena Event](https://www.moena-event.com/services/organisation-mariage), la coordination et la décoration démarrent toutes deux à 1 600 € TTC. La première prévoit une visite technique et le suivi du déroulé du mariage. La seconde prévoit aussi l’installation du décor le jour J et sa reprise le lendemain. Demandez qui s’occupera des livraisons et qui restera pour les imprévus : un prix identique ne répond pas à ces deux questions.
+
+Pour la même agence, [l’annuaire Mariages.net](https://www.mariages.net/organisation-mariage/finistere/brest) affiche un départ à 1 400 €, sans préciser la formule. Les deux montants ne permettent pas de calculer une remise. Pour comparer, demandez la date de reprise de vos dossiers, le nombre de personnes sur place et une heure de fin écrite.
 
 *Repérage actualisé le 27 novembre 2026. Aucun prestataire n’a été mandaté ni testé. Les prix et les avis peuvent évoluer ; confirmez les missions, les tarifs et les disponibilités avant de réserver.*

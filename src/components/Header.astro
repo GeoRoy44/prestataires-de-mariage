@@ -9,7 +9,7 @@ const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
 ---
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="/" aria-label="Prestataires de Mariage, accueil"><img class="brand-logo" src="/logo.svg" alt="" width="52" height="52" decoding="async" /><span>Prestataires<br />de Mariage</span></a>
+    <a class="brand" href="/" aria-label="Prestataires de Mariage, accueil"><img class="brand-logo" src="/logo.svg?v=bague-loupe-1" alt="" width="52" height="52" decoding="async" /><span>Prestataires<br />de Mariage</span></a>
     <nav aria-label="Navigation principale"><ul>{navItems.map((item) => <li><a href={item.href} aria-current={currentPath === item.href.replace(/\/+$/, '') ? 'page' : undefined}>{item.label}</a></li>)}</ul></nav>
     <a class="header-cta" href="/plan-du-site/">Toutes les rubriques <span aria-hidden="true">↗</span></a>
   </div>

@@ -1,0 +1,63 @@
+---
+import '../styles/wedding-game.css';
+---
+<section class="container wedding-game" id="simulateur-mariage" aria-labelledby="wedding-game-title">
+  <div class="wedding-game__shell">
+    <div class="wedding-game__intro">
+      <div class="wedding-game__seal" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M10 38h28M15 38V23a9 9 0 0 1 18 0v15M24 4v6m-3-3h6M7 17v6m-3-3h6m31 1v6m-3-3h6" />
+        </svg>
+      </div>
+      <div>
+        <p class="wedding-game__eyebrow">Mini-jeu · 4 décisions · 1 minute</p>
+        <h2 id="wedding-game-title">Les coulisses du mariage</h2>
+        <p>Un lieu, un repas, des souvenirs et de la musique. Votre réception prend forme à chaque choix.</p>
+      </div>
+      <button type="button" class="wedding-game__primary" data-game-open hidden aria-expanded="false" aria-controls="wedding-game-board">Jouer la simulation <span aria-hidden="true">↗</span></button>
+      <noscript><p>Le mini-jeu nécessite JavaScript. Le <a href="/blog/budget-prestataires-mariage/">guide du budget</a> reste accessible.</p></noscript>
+    </div>
+    <div class="wedding-game__board" id="wedding-game-board" hidden>
+      <div class="wedding-game__scene">
+        <svg viewBox="0 0 440 254" aria-hidden="true" focusable="false">
+          <defs>
+            <pattern id="wedding-game-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#f8ead7" stroke-opacity=".1"/></pattern>
+          </defs>
+          <rect width="440" height="254" fill="url(#wedding-game-grid)" />
+          <path d="M31 49v-18h18m342 0h18v18M31 201v18h18m342 0h18v-18" fill="none" stroke="#c7a883" stroke-width="2"/>
+          <path d="M60 195h320M96 85h7m-3.5-3.5v7m242-14h9m-4.5-4.5v9M210 50h10m-5-5v10" stroke="#ddbe97" fill="none" opacity=".65"/>
+          <g class="wedding-game__prop" data-game-prop="0" fill="none" stroke="#f8dfbd" stroke-width="3">
+            <path d="M181 195v-67a39 39 0 0 1 78 0v67m-66-1v-66a27 27 0 0 1 54 0v66M172 195h96m-79-81-11-7m76 7 10-7"/>
+          </g>
+          <g class="wedding-game__prop" data-game-prop="1" fill="none" stroke="#f8dfbd" stroke-width="3">
+            <path d="M72 156h79v12H72zm9 12v27m61-27v27m-54-39a23 23 0 0 1 46 0m-23-24v-7m47 70h-14m-62 0H68"/>
+          </g>
+          <g class="wedding-game__prop" data-game-prop="2" fill="none" stroke="#f8dfbd" stroke-width="3">
+            <path d="M304 145h14l5-8h20l5 8h13v35h-57z"/><circle cx="333" cy="162" r="9"/><path d="M333 180v15m-12 0 12-15 12 15"/>
+          </g>
+          <g class="wedding-game__prop" data-game-prop="3" fill="none" stroke="#f8dfbd" stroke-width="3">
+            <path d="M143 74q77 55 154 0m-111 26v14m34-6v15m34-23v14"/><circle cx="186" cy="116" r="3" fill="#f8dfbd"/><circle cx="220" cy="125" r="3" fill="#f8dfbd"/><circle cx="254" cy="116" r="3" fill="#f8dfbd"/>
+          </g>
+        </svg>
+        <div class="wedding-game__hud">
+          <span>Budget fictif</span>
+          <strong data-game-budget>12 / 12 crédits</strong>
+        </div>
+      </div>
+      <div class="wedding-game__play">
+        <p class="wedding-game__eyebrow" data-game-step></p>
+        <h3 data-game-heading tabindex="-1"></h3>
+        <p data-game-description></p>
+        <div class="wedding-game__choices" data-game-choices aria-label="Choix de simulation" role="group"></div>
+        <div class="wedding-game__actions">
+          <button type="button" data-game-back hidden>Retour</button>
+          <button type="button" data-game-reset hidden>Rejouer</button>
+          <button type="button" data-game-close>Fermer le jeu</button>
+          <a data-game-guide href="/blog/budget-prestataires-mariage/" hidden>Le guide du budget ↗</a>
+        </div>
+        <p class="wedding-game__sr" data-game-status role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+<script is:inline type="module" src="/scripts/wedding-game.js"></script>

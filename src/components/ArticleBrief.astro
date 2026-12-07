@@ -3,65 +3,30 @@ import type { CollectionEntry } from 'astro:content';
 interface Props { article: CollectionEntry<'blog'>; }
 const { article } = Astro.props;
 const summaries: Record<string, string[]> = {
+  'livre-d-or-audio-marseille-nice-toulon': [
+    'Pour un mariage dans les Bouches-du-Rhône, le Var ou les Alpes-Maritimes, le livre d’or audio se loue à distance, avec une livraison en point relais.',
+    'L’offre la moins chère de ce comparatif est livre-d-or-audio.com : 85 € pour 2 jours, livraison incluse jusqu’à Marseille, Toulon ou Nice, sans caution.',
+    'Comparez aussi la caution, le mode de livraison et les frais d’envoi avant de réserver.'
+  ],
   'prix-moyen-videaste-mariage': [
     'Pour votre vidéaste de mariage, prévoyez une enveloppe indicative de 1 500 à 4 000 €, à ajuster selon la couverture et les films livrés.',
     'Ces repères ne constituent pas une moyenne nationale : les horaires, le montage et les options expliquent une partie des écarts.',
-    'Donnez le même programme à chaque vidéaste, puis demandez le total à payer, trajets et suppléments compris.'
+    'Comparez des devis de même périmètre et demandez le total à payer, déplacements et suppléments compris.'
   ],
   'budget-prestataires-mariage': [
-    'Partez du lieu et du nombre d’invités, puis demandez-vous ce que vous tenez à garder dans votre budget.',
-    'Deux devis au même prix peuvent vous laisser des tâches différentes. Regardez ce qui est inclus et quand il faut payer.',
+    'Le budget des prestataires de mariage se construit autour de vos priorités, du lieu et du nombre d’invités.',
+    'Le prix seul ne suffit pas : les prestations incluses et les échéances peuvent différencier deux devis.',
     'Réunissez les montants, les options et les dates de paiement dans un même tableau avant de signer.'
   ],
   'comment-choisir-photographe-mariage': [
     'Le choix de votre photographe de mariage repose sur le style du reportage, les moments couverts et les images livrées.',
-    'Des portraits vous plaisent ? Demandez à voir aussi une galerie complète et regardez comment le photographe raconte le reste de la journée.',
+    'Une sélection de belles photos ne remplace pas l’examen de galeries complètes et des conditions proposées.',
     'Précisez vos horaires et vos attentes, puis comparez les prestations écrites avant de réserver.'
   ],
   'questions-poser-traiteur-mariage': [
     'Votre traiteur de mariage doit préciser le menu, le service et les conditions d’installation dans votre lieu.',
-    'Avant de comparer deux prix par personne, vérifiez les quantités, la taille de l’équipe et ce qu’elle apporte sur place.',
+    'Deux prix par personne ne sont comparables que si les quantités, le personnel et le matériel inclus sont connus.',
     'Demandez un devis détaillé et confirmez les besoins alimentaires, les frais supplémentaires et la date limite de modification des couverts.'
-  ],
-  'liste-prestataires-mariage': [
-    'Commencez par le lieu, puis cherchez le traiteur si le lieu ne l’impose pas : vous connaîtrez mieux la capacité, les horaires et les formats de repas possibles.',
-    'Pour la photo, la musique, les fleurs et la beauté, partez de vos priorités, du format de la réception et des disponibilités.',
-    'Comparez deux offres sur le même programme et notez les acomptes et les échéances dans un seul tableau.'
-  ],
-  'prix-photographe-mariage': [
-    'Dans les grilles publiques consultées, une formule courte démarre autour de 990 € et une journée complète va souvent de 1 500 à 2 800 €.',
-    'Ces prix observés chez deux photographes ne forment pas une moyenne nationale.',
-    'Demandez les mêmes horaires à chaque photographe, puis vérifiez si le prix comprend l’album, un second photographe ou le trajet.'
-  ],
-  'prix-traiteur-mariage': [
-    'Les guides consultés situent un buffet entre 50 et 90 € par personne et un repas servi entre 80 et 150 €.',
-    'Multipliez le prix du couvert par le nombre de couverts facturés, puis ajoutez les frais fixes et les options.',
-    'Notre simulation donne 5 868 € pour 50 invités et 11 130 € pour 100 invités, hors boissons.'
-  ],
-  'prix-dj-mariage': [
-    'LiveTonight indique un prix moyen de 1 200 € pour un DJ de mariage, à partir des réservations passées sur sa plateforme.',
-    'Le forfait varie selon l’heure d’arrivée, les moments sonorisés et le matériel fourni.',
-    'Donnez les mêmes horaires aux deux DJs. Faites préciser les options et demandez si le montant indiqué est TTC ou HT.'
-  ],
-  'prix-fleuriste-mariage': [
-    'Le budget fleurs dépend du nombre de compositions et de tables davantage que du nombre d’invités.',
-    'Comptez le bouquet, les fleurs de cérémonie et celles des tables. Décidez ensuite qui livre, installe et reprend le tout.',
-    'Comparez deux fleuristes sur les mêmes quantités et le même mode de prestation.'
-  ],
-  'prix-wedding-planner': [
-    'Une enquête Planners.fr situe la coordination du jour J à 1 750 € en moyenne et l’organisation complète à 4 250 € TTC.',
-    'Ces honoraires ne comprennent pas le lieu, le traiteur ni les autres prestataires.',
-    'Demandez ce que le wedding planner facture et ce qu’il fera. Si votre lieu fournit un référent, voyez jusqu’où il peut aussi vous aider.'
-  ],
-  'prix-location-salle-mariage': [
-    'Le prix d’une salle de mariage va de quelques centaines d’euros pour une salle communale à plus de 20 000 € pour un château avec hébergement.',
-    'Mobilier, vaisselle, ménage, prolongation et hébergement changent fortement le coût réel.',
-    'Notez la caution à part. Avant de comparer une salle nue et un lieu équipé, ajoutez ce que vous devrez louer dans la première.'
-  ],
-  'retroplanning-mariage': [
-    'Ce rétroplanning couvre douze mois, du budget aux remerciements, dans un tableau à copier.',
-    'Ajustez les échéances à votre date. Commencez par le lieu et la liste des invités : beaucoup de décisions en dépendent.',
-    'Pour le mariage civil, vérifiez les pièces et les délais auprès de votre mairie.'
   ]
 };
 const isPhoto = article.id.startsWith('photographes-mariage-');
@@ -79,7 +44,7 @@ const fallback: Record<string, string[]> = {
   'ambiance-decoration': ['Les possibilités du lieu et les conditions d’installation comptent autant que le rendu souhaité.', 'Confirmez les besoins techniques, les horaires et le budget avec les professionnels concernés.'],
   'organisation-accompagnement': ['Vos priorités et les missions attendues donnent une base à la comparaison des prestations.', 'Rassemblez les engagements, les échéances et les montants dans un document partagé avant de réserver.']
 };
-const sentences = article.data.comparison?.summary ?? summaries[article.id] ?? ((isPhoto || isPlanner) ? comparisonSummary : [article.data.description, ...fallback[article.data.category]]);
+const sentences = summaries[article.id] ?? ((isPhoto || isPlanner) ? comparisonSummary : [article.data.description, ...fallback[article.data.category]]);
 ---
 <aside class="article-brief" aria-labelledby="article-brief-title">
   <p class="article-brief__eyebrow">Les points essentiels</p>

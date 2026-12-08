@@ -31,7 +31,7 @@ Ces deux simulations montrent comment répartir une enveloppe. Les montants sont
 
 Les deux exemples supposent la même formule de repas. Ils ne couvrent pas les boissons, la vidéo, l’organisation (voir le [prix d’un wedding planner](/blog/prix-wedding-planner/)), les tenues, les alliances ni l’hébergement. Demandez un devis pour chaque dépense non incluse avant de fixer votre enveloppe.
 
-Pour affiner les postes, notez les [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/) et vérifiez ce qui différencie les offres lorsque vous [choisissez votre photographe](/blog/comment-choisir-photographe-mariage/). Si vous souhaitez aussi un film, prévoyez une ligne séparée à partir du [guide sur le prix d’un vidéaste de mariage](/blog/prix-moyen-videaste-mariage/).
+Pour affiner les postes, notez les [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/) et vérifiez ce qui différencie les offres lorsque vous [choisissez votre photographe](/blog/comment-choisir-photographe-mariage/). Si vous souhaitez aussi un film, prévoyez une ligne séparée à partir du [guide sur le prix d’un vidéaste de mariage](/blog/prix-moyen-videaste-mariage/). Pour la mise en beauté, appuyez-vous sur nos guides dédiés au [prix d’une coiffure de mariage](/blog/prix-coiffure-mariage/) et au [budget maquillage](/blog/prix-maquillage-mariage/).
 
 ## Les priorités comme point de départ
 

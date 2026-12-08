@@ -23,7 +23,7 @@ Le tableau reprend les fourchettes de l’enquête Planners.fr, publiée le 11 a
 
 Ces chiffres décrivent des tarifs déclarés par des professionnels interrogés par une plateforme. Ils ne forment pas un barème. Maison Belzunce, de son côté, annonce des formules à partir de 900, 1 600 et 4 000 € ([Maison Belzunce](https://maisonbelzunce.com/blog/cout-wedding-planner/)).
 
-Notre rubrique [Organisation & accompagnement](/organisation-accompagnement/) aide à délimiter les missions que vous souhaitez confier et celles que vous gardez.
+Notre rubrique [Organisation & accompagnement](/organisation-accompagnement/) aide à délimiter les missions que vous souhaitez confier et celles que vous gardez. Si vous préparez votre réception en Loire-Atlantique, vous pouvez aussi consulter notre sélection de [wedding planners à Nantes](/blog/wedding-planners-nantes/).
 
 ## Forfait, pourcentage ou tarif horaire
 

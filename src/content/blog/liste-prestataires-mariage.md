@@ -103,7 +103,7 @@ Cela dépend de votre format. Un lieu et un repas restent nécessaires dans la p
 
 ### Faut-il un wedding planner ?
 
-Non. Si les préparatifs vous plaisent et que vous avez le temps de vous en occuper, vous pouvez les garder entre vos mains. Si vous manquez de temps ou préparez le mariage à distance, demandez-vous quelles tâches vous feraient du bien à déléguer.
+Non. Si les préparatifs vous plaisent et que vous avez le temps de vous en occuper, vous pouvez les garder entre vos mains. Si vous manquez de temps ou préparez le mariage à distance, demandez-vous quelles tâches vous feraient du bien à déléguer. Pour un projet en Loire-Atlantique, consultez notre comparatif des [wedding planners à Nantes](/blog/wedding-planners-nantes/).
 
 ## Repères et méthode
 

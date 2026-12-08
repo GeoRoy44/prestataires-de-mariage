@@ -1,0 +1,121 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import '../styles/trouver-prestataire.css';
+const mail = 'mailto:contact@prestatairesdemariage.fr?subject=Question%20sur%20un%20prestataire%20de%20mariage';
+const articles = (await getCollection('blog', ({ data }) => !data.draft)).sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
+const hubs = [
+  { key: 'photographie-video', label: 'Photographie & vidéo', href: '/photographie-video/', text: 'Reportages, films, horaires et images livrées.' },
+  { key: 'reception-restauration', label: 'Réception & restauration', href: '/reception-restauration/', text: 'Lieu, repas, service et conditions du devis.' },
+  { key: 'ambiance-decoration', label: 'Ambiance & décoration', href: '/ambiance-decoration/', text: 'Musique, fleurs et animations pour votre réception.' },
+  { key: 'organisation-accompagnement', label: 'Organisation & accompagnement', href: '/organisation-accompagnement/', text: 'Budget, calendrier et accompagnement.' },
+];
+const levels = [
+  ['essentiel', 'Essentiel', 'Formules courtes ou simples, bas des fourchettes'],
+  ['confort', 'Confort', 'Formules de journée, milieu des fourchettes'],
+  ['premium', 'Étendu', 'Formules complètes, haut des fourchettes'],
+];
+const services = [
+  { id: 'lieu', label: 'Lieu de réception', checked: true, options: [['menage', 'Ménage de fin facturé'], ['jour', 'Journée supplémentaire d’installation']] },
+  { id: 'traiteur', label: 'Traiteur', checked: true, options: [['vaisselle', 'Vaisselle facturée à part'], ['service', 'Personnel de service']] },
+  { id: 'photo', label: 'Photographe', checked: true, options: [['album', 'Album'], ['second', 'Second photographe'], ['drone', 'Drone photo']] },
+  { id: 'video', label: 'Vidéaste', checked: false, options: [['drone', 'Drone vidéo'], ['long', 'Film long en supplément'], ['discours', 'Cérémonie et discours montés']] },
+  { id: 'dj', label: 'DJ', checked: true, options: [['cerem', 'Sonorisation de la cérémonie'], ['heures', 'Deux heures supplémentaires']] },
+  { id: 'fleur', label: 'Fleuriste', checked: false, options: [['arche', 'Arche de cérémonie']] },
+];
+---
+<BaseLayout title="Trouver un prestataire de mariage : guides et simulateur de budget" description="Retrouvez tous nos guides par univers, écrivez-nous et estimez votre budget selon vos invités, vos prestataires et le niveau de prestation.">
+<Breadcrumbs items={[{label:'Trouver un prestataire'}]}/>
+<section class="section"><div class="container tp-hero">
+<div><p class="eyebrow">Par où commencer ?</p><h1>Trouver un prestataire</h1><p class="lead">Photographe, traiteur, lieu, DJ ou wedding planner : retrouvez les guides utiles pour préparer vos rendez-vous, puis estimez le budget de vos prestataires.</p><div class="tp-actions"><a class="tp-button" href={mail}>Nous écrire <span aria-hidden="true">✉</span></a><a class="tp-button tp-button--ghost" href="#simulateur">Simuler mon budget <span aria-hidden="true">↓</span></a></div><p class="tp-hint">Une question avant de choisir ? Écrivez à <a href={mail}>contact@prestatairesdemariage.fr</a>.</p></div>
+<figure><img src="/images/trouver-un-prestataire.svg" alt="Illustration de deux alliances entrelacées et d’une loupe posée sur des fiches de prestataires" width="640" height="520" decoding="async"/></figure>
+</div></section>
+<section class="section"><div class="container"><div class="tp-head"><p class="eyebrow">Les grands guides</p><h2>Choisissez par univers</h2><p>Chaque rubrique réunit les guides publiés : prix, critères de choix et comparatifs. Les <a href="/prestataires-var/">prestataires de mariage dans le Var</a> et le <a href="/plan-du-site/">plan du site</a> complètent ce récapitulatif.</p></div>
+<div class="tp-hub">{hubs.map(hub => { const entries = articles.filter(article => article.data.category === hub.key); return <article class="tp-card"><h3><a href={hub.href}>{hub.label}</a></h3><p>{hub.text}</p>{entries.length > 0 && <ul>{entries.map(article => <li><a href={`/blog/${article.id}/`}>{article.data.title}</a></li>)}</ul>}</article>; })}</div></div></section>
+<section class="section" id="simulateur"><div class="container"><div class="tp-head"><p class="eyebrow">Simulateur</p><h2>Estimez le budget de vos prestataires</h2><p>Choisissez le nombre d’invités, les prestataires qui vous intéressent, le niveau de prestation et les options. Le résultat se met à jour automatiquement.</p></div>
+<form id="simulateur" class="tp-sim" aria-label="Simulateur de budget des prestataires" onsubmit="return false"><div>
+<fieldset><legend>Nombre d’invités</legend><div class="tp-guests"><label for="sim-guests">Invités</label><output id="sim-guests-value" for="sim-guests">100 invités</output></div><input id="sim-guests" type="range" min="20" max="250" step="5" value="100"/><p class="tp-hint">Il influence surtout le traiteur et les fleurs.</p></fieldset>
+<fieldset><legend>Niveau de prestation</legend>{levels.map(([value, label, hint], i) => <label><input type="radio" name="level" value={value} checked={i === 1}/><span><strong>{label}</strong> : {hint}</span></label>)}</fieldset>
+<fieldset><legend>Prestataires et options</legend>{services.map(service => <div class="tp-service"><label><input type="checkbox" name="service" value={service.id} checked={service.checked}/><span><strong>{service.label}</strong></span></label><div class="tp-options">{service.options.map(([option, label]) => <label><input type="checkbox" data-service={service.id} data-option={option}/><span>{label}</span></label>)}</div></div>)}
+<div class="tp-service"><label for="sim-planner"><strong>Wedding planner</strong></label><select id="sim-planner"><option value="none">Sans wedding planner</option><option value="coord">Coordination du jour J</option><option value="partielle">Organisation partielle</option><option value="complete">Organisation complète</option></select></div></fieldset></div>
+<aside class="tp-result" aria-live="polite"><h3>Estimation indicative</h3><p class="tp-total" id="sim-total">—</p><p class="tp-perguest" id="sim-perguest"></p><p id="sim-empty" hidden>Cochez au moins un prestataire pour obtenir une estimation.</p><table class="tp-table"><thead><tr><th scope="col">Poste</th><th scope="col">Détail</th><th scope="col" class="num">Fourchette</th></tr></thead><tbody id="sim-rows"></tbody></table><p class="tp-note">Ces fourchettes reprennent les prix publiés par des professionnels et cités dans nos guides. Elles ne forment pas une moyenne nationale, mélangent des montants TTC et HT et ne remplacent pas un devis. Le lieu étendu correspond à un château privatisé.</p></aside></form>
+<div class="tp-head"><h2>Comment lire cette estimation ?</h2><p>Retrouvez les sources et les calculs dans nos guides : <a href="/blog/prix-location-salle-mariage/">salle</a>, <a href="/blog/prix-traiteur-mariage/">traiteur</a>, <a href="/blog/prix-photographe-mariage/">photographe</a>, <a href="/blog/prix-moyen-videaste-mariage/">vidéaste</a>, <a href="/blog/prix-dj-mariage/">DJ</a>, <a href="/blog/prix-fleuriste-mariage/">fleuriste</a> et <a href="/blog/prix-wedding-planner/">wedding planner</a>. Pour répartir le total, consultez le <a href="/blog/budget-prestataires-mariage/">budget des prestataires de mariage</a>.</p></div></div></section>
+</BaseLayout>
+<script>
+const fmt=new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const LEVELS=['essentiel','confort','premium'];
+const pick=(l,a)=>a[LEVELS.indexOf(l)];
+const mul=(r,k)=>[r[0]*k,r[1]*k];
+const SERVICES={
+  lieu:{label:'Lieu de réception',calc:(l)=>[{label:pick(l,['Salle communale','Salle de réception ou domaine','Château privatisé']),range:pick(l,[[250,600],[1750,3000],[19750,23750]])}]},
+  traiteur:{label:'Traiteur',calc:(l,g)=>[{label:pick(l,['Buffet','Repas servi à table','Repas servi, formule la plus complète'])+' pour '+g+' invités',range:mul(pick(l,[[50,90],[80,130],[90,150]]),g)}]},
+  photo:{label:'Photographe',calc:(l)=>[{label:pick(l,['Formule courte ou demi-journée','Journée complète','Journée complète, haut de grille']),range:pick(l,[[990,1390],[1500,2290],[2290,2800]])}]},
+  video:{label:'Vidéaste',calc:(l)=>[{label:pick(l,['Couverture courte','Journée et film monté','Couverture étendue ou équipe']),range:pick(l,[[800,1500],[1800,3000],[3500,6000]])}]},
+  dj:{label:'DJ',calc:(l)=>[{label:pick(l,['Soirée seule','Cocktail et soirée','Cérémonie, cocktail et soirée']),range:pick(l,[[800,1190],[1250,1690],[2160,2500]])}]},
+  fleur:{label:'Fleuriste',calc:(l,g)=>{
+    if(l==='essentiel'){return [{label:'Bouquet de mariée',range:[70,85]},{label:Math.ceil(g/10)+' centres de table simples',range:mul([40,49],Math.ceil(g/10))}];}
+    if(l==='confort'){return [{label:'Bouquet et accessoires',range:[200,200]},{label:'Composition d’autel',range:[100,150]},{label:Math.ceil(g/8)+' centres de table',range:mul([49,85],Math.ceil(g/8))}];}
+    return [{label:'Bouquet et accessoires',range:[200,200]},{label:'Arche de cérémonie',range:[390,390]},{label:'Bouquets de bancs (20)',range:[100,240]},{label:Math.ceil(g/8)+' grands centres de table',range:mul([85,180],Math.ceil(g/8))}];
+  }}
+};
+const OPTIONS={
+  'lieu:menage':{label:'Ménage de fin facturé',calc:()=>[200,600]},
+  'lieu:jour':{label:'Journée supplémentaire d’installation',calc:()=>[300,300]},
+  'traiteur:vaisselle':{label:'Vaisselle facturée à part',calc:(l,g)=>mul([2,5],g)},
+  'traiteur:service':{label:'Personnel de service',calc:(l,g)=>mul([25*8,40*8],Math.ceil(g/20))},
+  'photo:album':{label:'Album',calc:()=>[300,800]},
+  'photo:second':{label:'Second photographe',calc:()=>[400,800]},
+  'photo:drone':{label:'Drone photo',calc:()=>[300,600]},
+  'video:drone':{label:'Drone vidéo',calc:()=>[250,500]},
+  'video:long':{label:'Film long en supplément',calc:()=>[800,1500]},
+  'video:discours':{label:'Cérémonie et discours montés',calc:()=>[500,1000]},
+  'dj:cerem':{label:'Sonorisation de la cérémonie',calc:(l)=>l==='premium'?null:[120,300]},
+  'dj:heures':{label:'Deux heures supplémentaires',calc:()=>[300,400]},
+  'fleur:arche':{label:'Arche de cérémonie',calc:(l)=>l==='premium'?null:[390,390]}
+};
+const PLANNER={coord:['Wedding planner : coordination du jour J',[1300,3050]],partielle:['Wedding planner : organisation partielle',[1500,4700]],complete:['Wedding planner : organisation complète',[3050,6050]]};
+const form=document.getElementById('simulateur');
+if(form){
+  const guests=form.querySelector('#sim-guests');
+  const guestsOut=form.querySelector('#sim-guests-value');
+  const tbody=document.getElementById('sim-rows');
+  const totalOut=document.getElementById('sim-total');
+  const perGuestOut=document.getElementById('sim-perguest');
+  const emptyOut=document.getElementById('sim-empty');
+  const cell=(text,cls)=>{const td=document.createElement('td');td.textContent=text;if(cls){td.className=cls;}return td;};
+  const update=()=>{
+    const g=Number(guests.value);
+    guestsOut.textContent=g+' invités';
+    const level=form.querySelector('input[name="level"]:checked').value;
+    const selected=new Set([...form.querySelectorAll('input[name="service"]:checked')].map(i=>i.value));
+    form.querySelectorAll('input[data-option]').forEach(i=>{const on=selected.has(i.dataset.service);i.disabled=!on;if(!on){i.checked=false;}i.closest('label').classList.toggle('is-off',!on);});
+    const rows=[];
+    selected.forEach(id=>{
+      const s=SERVICES[id];
+      s.calc(level,g).forEach(l=>rows.push({group:s.label,label:l.label,range:l.range}));
+      form.querySelectorAll('input[data-option][data-service="'+id+'"]:checked').forEach(i=>{
+        const o=OPTIONS[id+':'+i.dataset.option];
+        const r=o&&o.calc(level,g);
+        if(r){rows.push({group:s.label,label:o.label,range:r});}
+      });
+    });
+    const planner=form.querySelector('#sim-planner').value;
+    if(PLANNER[planner]){rows.push({group:'Wedding planner',label:PLANNER[planner][0],range:PLANNER[planner][1]});}
+    tbody.textContent='';
+    let low=0,high=0;
+    rows.forEach(r=>{
+      low+=r.range[0];high+=r.range[1];
+      const tr=document.createElement('tr');
+      tr.append(cell(r.group),cell(r.label),cell(r.range[0]===r.range[1]?fmt.format(r.range[0]):fmt.format(r.range[0])+' à '+fmt.format(r.range[1]),'num'));
+      tbody.append(tr);
+    });
+    emptyOut.hidden=rows.length>0;
+    totalOut.textContent=rows.length?fmt.format(low)+' à '+fmt.format(high):'—';
+    perGuestOut.textContent=rows.length?fmt.format(Math.round(low/g))+' à '+fmt.format(Math.round(high/g))+' par invité':'';
+  };
+  form.addEventListener('input',update);
+  form.addEventListener('change',update);
+  update();
+}
+</script>

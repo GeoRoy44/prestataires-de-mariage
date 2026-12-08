@@ -9,8 +9,14 @@ import '../styles/wedding-game.css';
       </figure>
       <div>
         <p class="wedding-game__eyebrow">Mini-jeu · 4 décisions · 1 minute</p>
-        <h2 id="wedding-game-title">Les coulisses du mariage</h2>
-        <p>Un lieu, un repas, des souvenirs et de la musique. Votre réception prend forme à chaque choix.</p>
+        <h2 id="wedding-game-title">Vous avez 12 crédits pour votre mariage</h2>
+        <p>Imaginez que vous organisez votre réception avec <strong>12 crédits à dépenser</strong>. Vous prenez 4 décisions : le lieu, le repas, les souvenirs et la musique. Chaque option coûte un certain nombre de crédits.</p>
+        <p class="wedding-game__rule">Choisissez judicieusement : vous ne pourrez pas tout avoir !</p>
+        <ol class="wedding-game__howto">
+          <li>Lisez la question de l’étape.</li>
+          <li>Cliquez sur l’option qui vous ressemble.</li>
+          <li>Surveillez vos crédits restants.</li>
+        </ol>
       </div>
       <noscript><p>Le mini-jeu nécessite JavaScript. Le <a href="/blog/budget-prestataires-mariage/">guide du budget</a> reste accessible.</p></noscript>
     </div>
@@ -37,7 +43,7 @@ import '../styles/wedding-game.css';
           </g>
         </svg>
         <div class="wedding-game__hud">
-          <span>Budget fictif</span>
+          <span>Crédits restants</span>
           <strong data-game-budget>12 / 12 crédits</strong>
         </div>
       </div>
@@ -54,7 +60,15 @@ import '../styles/wedding-game.css';
         <p class="wedding-game__sr" data-game-status role="status"></p>
       </div>
     </div>
-    <p class="wedding-game__credit">Photo : <a href="https://unsplash.com/photos/IAXH4tMEx_s" target="_blank" rel="noopener noreferrer">Jen Vazquez / Unsplash<span class="wedding-game__sr"> (nouvel onglet)</span></a>. Le budget du jeu est fictif.</p>
+    <p class="wedding-game__credit">Photo : <a href="https://unsplash.com/photos/IAXH4tMEx_s" target="_blank" rel="noopener noreferrer">Jen Vazquez / Unsplash<span class="wedding-game__sr"> (nouvel onglet)</span></a>. Les crédits du jeu sont fictifs : ils ne correspondent à aucun prix réel.</p>
   </div>
 </section>
 <script is:inline type="module" src="/scripts/wedding-game.js?v=2"></script>
+<style>
+.wedding-game__intro strong{color:#fff}
+.wedding-game .wedding-game__rule{display:inline-block;margin:14px 0 0;padding:8px 16px;border-radius:999px;background:#eee2bd;color:#30453c;font-weight:800;line-height:1.4}
+.wedding-game__howto{display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 0;padding:0;list-style:none;counter-reset:howto}
+.wedding-game__howto li{display:flex;align-items:center;gap:8px;font-size:.88rem;color:#e8ded0;counter-increment:howto}
+.wedding-game__howto li::before{content:counter(howto);display:inline-grid;place-items:center;flex-shrink:0;width:24px;height:24px;border-radius:50%;border:1px solid #eee2bd;font-weight:800;font-size:.78rem;color:#eee2bd}
+@media(max-width:700px){.wedding-game__howto{flex-direction:column}}
+</style>

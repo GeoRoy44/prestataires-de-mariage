@@ -37,7 +37,6 @@ const stages = [
 const game = document.querySelector('.wedding-game');
 if (game) {
   const find = (name) => game.querySelector(`[data-game-${name}]`);
-  const open = find('open');
   const board = document.getElementById('wedding-game-board');
   const heading = find('heading');
   const choices = find('choices');
@@ -52,7 +51,7 @@ if (game) {
     ? `${creditLabel(-left)} de dépassement`
     : `${creditLabel(left)} en réserve`;
 
-  function render() {
+  function render(shouldFocus) {
     const turn = picks.length;
     const left = budget - picks.reduce((sum, option) => sum + option[1], 0);
     const complete = turn === stages.length;
@@ -103,30 +102,22 @@ if (game) {
         button.append(nameNode, costNode, detailNode);
         button.addEventListener('click', () => {
           picks.push(option);
-          render();
+          render(true);
         });
         choices.append(button);
       }
     }
-    heading.focus();
+    if (shouldFocus) heading.focus();
   }
 
-  function toggle(visible) {
-    open.setAttribute('aria-expanded', String(visible));
-    board.hidden = !visible;
-    if (visible) render();
-    else open.focus();
-  }
-
-  open.addEventListener('click', () => toggle(board.hidden));
   back.addEventListener('click', () => {
     picks.pop();
-    render();
+    render(true);
   });
   reset.addEventListener('click', () => {
     picks.length = 0;
-    render();
+    render(true);
   });
-  find('close').addEventListener('click', () => toggle(false));
-  open.hidden = false;
+  board.hidden = false;
+  render(false);
 }

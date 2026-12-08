@@ -14,7 +14,6 @@ import '../styles/wedding-game.css';
         <h2 id="wedding-game-title">Les coulisses du mariage</h2>
         <p>Un lieu, un repas, des souvenirs et de la musique. Votre réception prend forme à chaque choix.</p>
       </div>
-      <button type="button" class="wedding-game__primary" data-game-open hidden aria-expanded="false" aria-controls="wedding-game-board">Jouer la simulation <span aria-hidden="true">↗</span></button>
       <noscript><p>Le mini-jeu nécessite JavaScript. Le <a href="/blog/budget-prestataires-mariage/">guide du budget</a> reste accessible.</p></noscript>
     </div>
     <div class="wedding-game__board" id="wedding-game-board" hidden>
@@ -52,7 +51,6 @@ import '../styles/wedding-game.css';
         <div class="wedding-game__actions">
           <button type="button" data-game-back hidden>Retour</button>
           <button type="button" data-game-reset hidden>Rejouer</button>
-          <button type="button" data-game-close>Fermer le jeu</button>
           <a data-game-guide href="/blog/budget-prestataires-mariage/" hidden>Le guide du budget ↗</a>
         </div>
         <p class="wedding-game__sr" data-game-status role="status"></p>
@@ -60,4 +58,4 @@ import '../styles/wedding-game.css';
     </div>
   </div>
 </section>
-<script is:inline type="module" src="/scripts/wedding-game.js"></script>
+<script is:inline type="module" src="/scripts/wedding-game.js?v=2"></script>

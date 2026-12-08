@@ -55,7 +55,7 @@ Vous pouvez recevoir une maquilleuse et une coiffeuse, ou une seule personne pou
 
 Demandez trois choses. L'essai est-il commun, ou chacun facture-t-il le sien ? Qui se déplace, et le kilomètre est-il compté une fois ou deux ? Qui passe en premier le jour J, et que se passe-t-il si la coiffure prend du retard sur le maquillage ?
 
-Le prix de la coiffure relève d'un autre guide. Il n'est pas encore en ligne, donc pas de fourchette ici, et pas de lien. En attendant, comparez un forfait commun à deux devis séparés sur le même périmètre : essai, domicile ou atelier, durée, et nombre de personnes.
+Pour comparer la partie capillaire, consultez notre [guide sur le prix d'une coiffure de mariage](/blog/prix-coiffure-mariage/). Comparez ensuite un forfait commun à deux devis séparés sur le même périmètre : essai, domicile ou atelier, durée, et nombre de personnes.
 
 ## Comment lire le devis et réserver
 

@@ -1,0 +1,36 @@
+---
+interface Props { articleId: string; }
+const { articleId } = Astro.props;
+const titles: Record<string, string> = {
+  'prix-photographe-mariage': 'Quelle place pour le photographe dans votre budget ?',
+  'prix-moyen-videaste-mariage': 'Quelle place pour le vidéaste dans votre budget ?',
+  'prix-traiteur-mariage': 'Quelle place pour le traiteur dans votre budget ?',
+  'prix-dj-mariage': 'Quelle place pour le DJ dans votre budget ?',
+  'prix-fleuriste-mariage': 'Quelle place pour le fleuriste dans votre budget ?',
+  'prix-location-salle-mariage': 'Quelle place pour la salle dans votre budget ?',
+  'prix-wedding-planner': 'Quelle place pour le wedding planner dans votre budget ?',
+  'prix-decoration-mariage': 'Quelle place pour la décoration dans votre budget ?',
+  'prix-maquillage-mariage': 'Quelle place pour le maquillage dans votre budget ?',
+  'prix-coiffure-mariage': 'Quelle place pour la coiffure dans votre budget ?',
+  'budget-prestataires-mariage': 'Testez votre propre répartition'
+};
+const title = titles[articleId];
+---
+{title && (
+  <aside class="budget-callout" aria-labelledby="budget-callout-title">
+    <p class="budget-callout__eyebrow">Simulateur de budget</p>
+    <h2 id="budget-callout-title">{title}</h2>
+    <p>Un devis n’a de sens que rapporté à l’ensemble de votre enveloppe. Répartissez votre budget entre les prestataires, puis repérez ceux qui correspondent à vos priorités.</p>
+    <a class="budget-callout__link" href="/trouver-un-prestataire/">Estimer mon budget <span aria-hidden="true">→</span></a>
+  </aside>
+)}
+<style>
+.budget-callout{max-width:880px;margin:48px 0 0;padding:28px 32px;border:1px solid #d9cfc2;border-left:6px solid #493d35;border-radius:4px;background:#fffdf9}
+.budget-callout__eyebrow{margin:0 0 6px;font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#493d35}
+.budget-callout h2{margin:0 0 10px;font-size:1.5rem;line-height:1.25;color:#252321}
+.budget-callout p:not(.budget-callout__eyebrow){margin:0 0 18px;max-width:640px;color:#493d35;line-height:1.7}
+.budget-callout a.budget-callout__link{display:inline-block;padding:12px 22px;border-radius:3px;background:#493d35;color:#f8f5ef;font-weight:700;text-decoration:none}
+.budget-callout a.budget-callout__link:hover{background:#252321;color:#f8f5ef}
+.budget-callout a.budget-callout__link:focus-visible{outline:3px solid #493d35;outline-offset:4px}
+@media(max-width:600px){.budget-callout{padding:22px 20px}.budget-callout a.budget-callout__link{display:block;text-align:center}}
+</style>

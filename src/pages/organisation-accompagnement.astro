@@ -1,11 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CategoryHero from '../components/CategoryHero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 const articles=(await getCollection('blog',({data})=>!data.draft&&data.category==='organisation-accompagnement')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
 <BaseLayout title="Organisation et accompagnement : le fil des préparatifs" description="Le calendrier, le budget et les tâches à partager éclairent l’accompagnement qui correspond à votre mariage.">
+  <Breadcrumbs items={[{label:'Organisation & accompagnement'}]}/>
   <CategoryHero eyebrow="Un planning qui vous laisse respirer" title="Organisation & accompagnement" description="Vous aimez choisir le lieu et rencontrer les prestataires, mais beaucoup moins relancer les réponses ou surveiller les livraisons. Voilà déjà une piste pour répartir les rôles." />
   <section class="section"><div class="container">
     <p class="eyebrow">À faire à deux ou à confier</p><h2>De quel coup de main avez-vous besoin ?</h2>

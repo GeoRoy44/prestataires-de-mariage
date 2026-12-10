@@ -1,11 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CategoryHero from '../components/CategoryHero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 const articles=(await getCollection('blog',({data})=>!data.draft&&data.category==='photographie-video')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
 <BaseLayout title="Photographie et vidéo : les souvenirs de votre mariage" description="Le regard du photographe, les moments couverts et les images livrées constituent des repères pour comparer les prestations.">
+  <Breadcrumbs items={[{label:'Photographie & vidéo'}]}/>
   <CategoryHero eyebrow="Les moments que vous voulez garder" title="Photographie & vidéo" description="Vous tenez peut-être à la photo avec vos grands-parents ou à la voix de vos proches pendant les discours. Parlez de ces moments avant de comparer les formules." />
   <section class="section"><div class="container">
     <p class="eyebrow">Des exemples pour choisir</p><h2>Demandez à voir un reportage entier.</h2>

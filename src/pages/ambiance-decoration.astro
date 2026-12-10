@@ -1,11 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CategoryHero from '../components/CategoryHero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 const articles=(await getCollection('blog',({data})=>!data.draft&&data.category==='ambiance-decoration')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
 <BaseLayout title="Ambiance et décoration : les détails de votre réception" description="Les couleurs, les fleurs et la musique prennent place selon votre lieu, vos usages et les conditions d’installation.">
+  <Breadcrumbs items={[{label:'Ambiance & décoration'}]}/>
   <CategoryHero eyebrow="Fleurs, lumière et musique" title="Ambiance & décoration" description="Vous avez peut-être déjà une chanson pour ouvrir le bal, mais aucune idée des fleurs à mettre sur les tables. Vous pouvez très bien commencer par ce que vous savez." />
   <section class="section"><div class="container">
     <p class="eyebrow">Du décor à l’installation</p><h2>Gardez de la place pour vos invités.</h2>

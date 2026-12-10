@@ -11,7 +11,6 @@ const titles:Record<string,string>={
 '/ambiance-decoration':'Ambiance et décoration | Prestataires de Mariage',
 '/organisation-accompagnement':'Organisation du mariage | Prestataires de Mariage',
 '/blog':'Guides pratiques | Prestataires de Mariage',
-'/a-propos':'Notre démarche | Prestataires de Mariage',
 '/plan-du-site':'Plan du site | Prestataires de Mariage',
 '/mentions-legales':'Mentions légales | Prestataires de Mariage',
 '/politique-confidentialite':'Confidentialité | Prestataires de Mariage',
@@ -28,7 +27,7 @@ const titles:Record<string,string>={
 '/blog/questions-poser-traiteur-mariage':'Questions à poser à un traiteur de mariage avant de signer',
 };
 const descriptions:Record<string,string>={'/plan-du-site':'Les rubriques et les guides de Prestataires de Mariage, réunis par thème : photographie, repas, décoration et organisation de votre réception.'};
-const names:Record<string,string>={'/blog':'Guides','/photographie-video':'Photographie & vidéo','/reception-restauration':'Réception & restauration','/ambiance-decoration':'Ambiance & décoration','/organisation-accompagnement':'Organisation & accompagnement','/a-propos':'Notre démarche','/plan-du-site':'Plan du site','/mentions-legales':'Mentions légales','/politique-confidentialite':'Confidentialité','/devenir-partenaire':'Devenir partenaire','/trouver-un-prestataire':'Trouver un prestataire','/prestataires-var':'Prestataires de mariage dans le Var'};
+const names:Record<string,string>={'/blog':'Guides','/photographie-video':'Photographie & vidéo','/reception-restauration':'Réception & restauration','/ambiance-decoration':'Ambiance & décoration','/organisation-accompagnement':'Organisation & accompagnement','/a-propos':'À propos','/plan-du-site':'Plan du site','/mentions-legales':'Mentions légales','/politique-confidentialite':'Politique de confidentialité','/devenir-partenaire':'Devenir partenaire','/trouver-un-prestataire':'Trouver un prestataire','/prestataires-var':'Prestataires de mariage dans le Var'};
 const pageTypes:Record<string,string>={'/blog':'CollectionPage','/photographie-video':'CollectionPage','/reception-restauration':'CollectionPage','/ambiance-decoration':'CollectionPage','/organisation-accompagnement':'CollectionPage','/plan-du-site':'CollectionPage','/trouver-un-prestataire':'CollectionPage','/a-propos':'AboutPage','/devenir-partenaire':'ContactPage'};
 const metaDescription=descriptions[path]||description;
 const fullTitle=titles[path]||title;
@@ -39,7 +38,7 @@ const orgId=`${site}/#organization`;
 const siteId=`${site}/#website`;
 const personId=`${site}/a-propos/#coralie-foussard`;
 const pageId=`${url}#webpage`;
-const crumbs:Crumb[]=breadcrumbs||(path==='/'?[]:[{name:'Accueil',url:`${site}/`},{name:names[path]||title,url}]);
+const crumbs:Crumb[]=breadcrumbs||((path==='/'||path==='/prestataires-var')?[]:[{name:'Accueil',url:`${site}/`},{name:names[path]||title,url}]);
 const organization={'@type':'Organization','@id':orgId,name:'Prestataires de Mariage',url:site,email:'contact@prestatairesdemariage.fr',logo:{'@type':'ImageObject',url:new URL('/favicon.svg',site).toString()}};
 const website={'@type':'WebSite','@id':siteId,url:site,name:'Prestataires de Mariage',inLanguage:'fr-FR',publisher:{'@id':orgId}};
 const person={'@type':'Person','@id':personId,name:'Coralie Foussard',jobTitle:'Wedding planner',url:`${site}/a-propos/#coralie-foussard`};

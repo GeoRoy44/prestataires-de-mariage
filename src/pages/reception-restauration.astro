@@ -1,11 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
 import CategoryHero from '../components/CategoryHero.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 const articles=(await getCollection('blog',({data})=>!data.draft&&data.category==='reception-restauration')).sort((a,b)=>b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
 ---
 <BaseLayout title="Réception et restauration : autour de vos invités" description="Le repas, le service et les possibilités du lieu se comparent selon vos invités et le déroulé souhaité.">
+  <Breadcrumbs items={[{label:'Réception & restauration'}]}/>
   <CategoryHero eyebrow="À table, avec vos proches" title="Réception & restauration" description="Vous hésitez entre un buffet où chacun se sert et un dîner où tout le monde reste à table ? Le choix dépend autant de la salle que de votre façon de recevoir." />
   <section class="section"><div class="container">
     <p class="eyebrow">Ce que le devis doit préciser</p><h2>Parlez du repas, mais aussi du service.</h2>

@@ -1,6 +1,7 @@
 ---
-interface Props { title:string; description:string; canonical?:string; image?:string; type?:'website'|'article'; publishedTime?:Date; modifiedTime?:Date; }
-const {title,description,canonical,image='/favicon.svg',type='website',publishedTime,modifiedTime}=Astro.props;
+interface Crumb { name:string; url:string; }
+interface Props { title:string; description:string; canonical?:string; image?:string; type?:'website'|'article'; publishedTime?:Date; modifiedTime?:Date; breadcrumbs?:Crumb[]; section?:string; keywords?:string[]; }
+const {title,description,canonical,image='/favicon.svg',type='website',publishedTime,modifiedTime,breadcrumbs,section,keywords}=Astro.props;
 const site='https://prestatairesdemariage.fr';
 const path=Astro.url.pathname.replace(/\/+$/,'')||'/';
 const titles:Record<string,string>={
@@ -27,10 +28,37 @@ const titles:Record<string,string>={
 '/blog/questions-poser-traiteur-mariage':'Questions à poser à un traiteur de mariage avant de signer',
 };
 const descriptions:Record<string,string>={'/plan-du-site':'Les rubriques et les guides de Prestataires de Mariage, réunis par thème : photographie, repas, décoration et organisation de votre réception.'};
+const names:Record<string,string>={'/blog':'Guides','/photographie-video':'Photographie & vidéo','/reception-restauration':'Réception & restauration','/ambiance-decoration':'Ambiance & décoration','/organisation-accompagnement':'Organisation & accompagnement','/a-propos':'Notre démarche','/plan-du-site':'Plan du site','/mentions-legales':'Mentions légales','/politique-confidentialite':'Confidentialité','/devenir-partenaire':'Devenir partenaire','/trouver-un-prestataire':'Trouver un prestataire'};
+const pageTypes:Record<string,string>={'/blog':'CollectionPage','/photographie-video':'CollectionPage','/reception-restauration':'CollectionPage','/ambiance-decoration':'CollectionPage','/organisation-accompagnement':'CollectionPage','/plan-du-site':'CollectionPage','/a-propos':'AboutPage','/devenir-partenaire':'ContactPage'};
 const metaDescription=descriptions[path]||description;
 const fullTitle=titles[path]||title;
 const url=canonical||new URL(Astro.url.pathname,site).toString();
 const imageUrl=new URL(image,site).toString();
-const schema=type==='article'?{'@context':'https://schema.org','@type':'Article',headline:title,description:metaDescription,datePublished:publishedTime?.toISOString(),dateModified:(modifiedTime||publishedTime)?.toISOString(),mainEntityOfPage:url,publisher:{'@type':'Organization',name:'Prestataires de Mariage',url:site}}:{'@context':'https://schema.org','@type':'WebSite',name:'Prestataires de Mariage',url:site,description:metaDescription};
+const isArticle=type==='article';
+const orgId=`${site}/#organization`;
+const siteId=`${site}/#website`;
+const personId=`${site}/a-propos/#coralie-foussard`;
+const pageId=`${url}#webpage`;
+const crumbs:Crumb[]=breadcrumbs||(path==='/'?[]:[{name:'Accueil',url:`${site}/`},{name:names[path]||title,url}]);
+const organization={'@type':'Organization','@id':orgId,name:'Prestataires de Mariage',url:site,email:'contact@prestatairesdemariage.fr',logo:{'@type':'ImageObject',url:new URL('/favicon.svg',site).toString()}};
+const website={'@type':'WebSite','@id':siteId,url:site,name:'Prestataires de Mariage',inLanguage:'fr-FR',publisher:{'@id':orgId}};
+const person={'@type':'Person','@id':personId,name:'Coralie Foussard',jobTitle:'Wedding planner',url:`${site}/a-propos/#coralie-foussard`};
+const webpage:Record<string,unknown>={'@type':pageTypes[path]||'WebPage','@id':pageId,url,name:fullTitle,description:metaDescription,inLanguage:'fr-FR',isPartOf:{'@id':siteId},publisher:{'@id':orgId}};
+const graph:Record<string,unknown>[]=[organization,website,webpage];
+if(crumbs.length){webpage.breadcrumb={'@id':`${url}#breadcrumb`};graph.push({'@type':'BreadcrumbList','@id':`${url}#breadcrumb`,itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:c.url}))});}
+if(path==='/'||path==='/a-propos')webpage.about={'@id':orgId};
+if(path==='/a-propos')graph.push(person);
+if(isArticle){
+  webpage.mainEntity={'@id':`${url}#article`};
+  webpage.primaryImageOfPage={'@type':'ImageObject',url:imageUrl};
+  const article:Record<string,unknown>={'@type':'Article','@id':`${url}#article`,headline:title.slice(0,110),description:metaDescription,inLanguage:'fr-FR',mainEntityOfPage:{'@id':pageId},author:{'@id':personId},publisher:{'@id':orgId},image:[imageUrl]};
+  if(publishedTime)article.datePublished=publishedTime.toISOString();
+  const modified=modifiedTime||publishedTime;
+  if(modified)article.dateModified=modified.toISOString();
+  if(section)article.articleSection=section;
+  if(keywords&&keywords.length)article.keywords=keywords.join(', ');
+  graph.push(article,person);
+}
+const jsonLd=JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,String.fromCharCode(92)+'u003c');
 ---
-<title>{fullTitle}</title><meta name="description" content={metaDescription}/><link rel="canonical" href={url}/><meta property="og:type" content={type}/><meta property="og:site_name" content="Prestataires de Mariage"/><meta property="og:title" content={fullTitle}/><meta property="og:description" content={metaDescription}/><meta property="og:url" content={url}/><meta property="og:image" content={imageUrl}/><meta name="twitter:card" content="summary"/><meta name="twitter:title" content={fullTitle}/><meta name="twitter:description" content={metaDescription}/><script type="application/ld+json" set:html={JSON.stringify(schema)}/>
+<title>{fullTitle}</title><meta name="description" content={metaDescription}/><link rel="canonical" href={url}/><meta property="og:type" content={type}/><meta property="og:locale" content="fr_FR"/><meta property="og:site_name" content="Prestataires de Mariage"/><meta property="og:title" content={fullTitle}/><meta property="og:description" content={metaDescription}/><meta property="og:url" content={url}/><meta property="og:image" content={imageUrl}/>{isArticle&&publishedTime&&<meta property="article:published_time" content={publishedTime.toISOString()}/>}{isArticle&&modifiedTime&&<meta property="article:modified_time" content={modifiedTime.toISOString()}/>}<meta name="twitter:card" content={isArticle?'summary_large_image':'summary'}/><meta name="twitter:title" content={fullTitle}/><meta name="twitter:description" content={metaDescription}/><script type="application/ld+json" set:html={jsonLd}/>

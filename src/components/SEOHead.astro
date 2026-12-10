@@ -28,8 +28,8 @@ const titles:Record<string,string>={
 '/blog/questions-poser-traiteur-mariage':'Questions à poser à un traiteur de mariage avant de signer',
 };
 const descriptions:Record<string,string>={'/plan-du-site':'Les rubriques et les guides de Prestataires de Mariage, réunis par thème : photographie, repas, décoration et organisation de votre réception.'};
-const names:Record<string,string>={'/blog':'Guides','/photographie-video':'Photographie & vidéo','/reception-restauration':'Réception & restauration','/ambiance-decoration':'Ambiance & décoration','/organisation-accompagnement':'Organisation & accompagnement','/a-propos':'Notre démarche','/plan-du-site':'Plan du site','/mentions-legales':'Mentions légales','/politique-confidentialite':'Confidentialité','/devenir-partenaire':'Devenir partenaire','/trouver-un-prestataire':'Trouver un prestataire'};
-const pageTypes:Record<string,string>={'/blog':'CollectionPage','/photographie-video':'CollectionPage','/reception-restauration':'CollectionPage','/ambiance-decoration':'CollectionPage','/organisation-accompagnement':'CollectionPage','/plan-du-site':'CollectionPage','/a-propos':'AboutPage','/devenir-partenaire':'ContactPage'};
+const names:Record<string,string>={'/blog':'Guides','/photographie-video':'Photographie & vidéo','/reception-restauration':'Réception & restauration','/ambiance-decoration':'Ambiance & décoration','/organisation-accompagnement':'Organisation & accompagnement','/a-propos':'Notre démarche','/plan-du-site':'Plan du site','/mentions-legales':'Mentions légales','/politique-confidentialite':'Confidentialité','/devenir-partenaire':'Devenir partenaire','/trouver-un-prestataire':'Trouver un prestataire','/prestataires-var':'Prestataires de mariage dans le Var'};
+const pageTypes:Record<string,string>={'/blog':'CollectionPage','/photographie-video':'CollectionPage','/reception-restauration':'CollectionPage','/ambiance-decoration':'CollectionPage','/organisation-accompagnement':'CollectionPage','/plan-du-site':'CollectionPage','/trouver-un-prestataire':'CollectionPage','/a-propos':'AboutPage','/devenir-partenaire':'ContactPage'};
 const metaDescription=descriptions[path]||description;
 const fullTitle=titles[path]||title;
 const url=canonical||new URL(Astro.url.pathname,site).toString();
@@ -47,6 +47,7 @@ const webpage:Record<string,unknown>={'@type':pageTypes[path]||'WebPage','@id':p
 const graph:Record<string,unknown>[]=[organization,website,webpage];
 if(crumbs.length){webpage.breadcrumb={'@id':`${url}#breadcrumb`};graph.push({'@type':'BreadcrumbList','@id':`${url}#breadcrumb`,itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:c.url}))});}
 if(path==='/'||path==='/a-propos')webpage.about={'@id':orgId};
+if(path==='/prestataires-var')webpage.about={'@type':'AdministrativeArea',name:'Var'};
 if(path==='/a-propos')graph.push(person);
 if(isArticle){
   webpage.mainEntity={'@id':`${url}#article`};

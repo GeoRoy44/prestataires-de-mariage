@@ -58,7 +58,7 @@ Le calcul du devis A donne 1 300 + 300 + 100 = 1 700 €. Le forfait le plus bas
 
 Cette simulation exclut les effets spéciaux, la cérémonie et le déplacement. Elle suppose aussi deux montants TTC. Si un devis est HT, ajoutez la TVA indiquée : un forfait de 2 500 € HT avec 20 % de TVA revient à 3 000 € TTC.
 
-Pour situer ce poste dans l’enveloppe globale, consultez notre [budget des prestataires de mariage](/blog/budget-prestataires-mariage/). La rubrique [Ambiance & décoration](/ambiance-decoration/) réunit nos autres repères sur la musique et la mise en scène du lieu.
+Pour situer ce poste dans l’enveloppe globale, consultez notre [budget des prestataires de mariage](/blog/budget-prestataires-mariage/). La rubrique [Ambiance & décoration](/ambiance-decoration/) réunit nos autres repères sur la musique et la mise en scène du lieu. Vous cherchez un DJ en Loire-Atlantique ? Notre [sélection de DJ mariage à Nantes](/blog/dj-mariage-nantes/) compare des profils réels.
 
 ## Quatre questions avant de signer
 

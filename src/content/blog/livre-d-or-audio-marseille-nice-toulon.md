@@ -51,6 +51,8 @@ Prestataire basé en Haute-Savoie : pour un mariage dans le Sud-Est, comptez l'e
 - **Placez le téléphone à l'ombre** : en extérieur l'été, évitez le plein soleil.
 - **Prévoyez un coin calme** : à l'écart des cigales et de la musique, les messages seront plus audibles.
 
+Le livre d'or audio n'est qu'une animation parmi d'autres : retrouvez [12 idées d'animation de mariage originale](/blog/animations-mariage-originales/), classées par moment de la journée.
+
 ## Questions fréquentes
 
 ### Combien coûte un livre d'or audio pour un mariage à Marseille ?

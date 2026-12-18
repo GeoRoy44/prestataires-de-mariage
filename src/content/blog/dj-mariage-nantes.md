@@ -101,7 +101,7 @@ Cela dépend de l’événement. La loi ne permet pas d’interdire les représe
 
 ## Et maintenant ?
 
-Un bon DJ de mariage à Nantes, c’est un interlocuteur qui répond clairement, un devis où chaque ligne se comprend, et un lieu qui laisse la musique vivre. Faites votre petit tour de la sélection, demandez les devis, comparez à durée égale. Le reste appartient à la piste de danse. Pour le reste de la journée, consultez nos guides des [wedding planners à Nantes](/blog/wedding-planners-nantes/) et des [traiteurs de mariage à Nantes](/blog/traiteurs-mariage-nantes/), ainsi que notre rubrique [Ambiance et décoration](/ambiance-decoration/).
+Un bon DJ de mariage à Nantes, c’est un interlocuteur qui répond clairement, un devis où chaque ligne se comprend, et un lieu qui laisse la musique vivre. Faites votre petit tour de la sélection, demandez les devis, comparez à durée égale. Le reste appartient à la piste de danse. Pour meubler le vin d’honneur et le reste de la soirée, voyez aussi nos [idées d’animation de mariage originale](/blog/animations-mariage-originales/). Pour le reste de la journée, consultez nos guides des [wedding planners à Nantes](/blog/wedding-planners-nantes/) et des [traiteurs de mariage à Nantes](/blog/traiteurs-mariage-nantes/), ainsi que notre rubrique [Ambiance et décoration](/ambiance-decoration/).
 
 ![Couple de mariés qui danse pendant la réception](https://unsplash.com/photos/Wc1K3jEc49Y/download?force=true&w=960)
 

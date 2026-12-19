@@ -25,7 +25,7 @@ Pensez au droit à l’image : si les photos de vos invités sont publiées, les
 
 ### 2. Les jeux en bois géants
 
-Mölkky, jeu de palets, billard hollandais, tour de blocs géante : ces jeux de mariage s’apprennent en une minute et fonctionnent bien dans un cadre champêtre ([Le Cadre Magique](https://le-cadre-magique.fr/blogs/reussir-sa-fete/idees-animation-mariage-40-idees-originales)). Deux ou trois jeux suffisent pour une centaine d’invités, installés sur un sol plat près du bar, avec une solution de repli en cas de pluie ([I Do](https://planwithido.com/resources/wedding-lawn-games)). Demandez au lieu où les installer et qui les range.
+Mölkky, jeu de palets, billard hollandais, tour de blocs géante : ces jeux de mariage s’apprennent en une minute et fonctionnent bien dans un cadre champêtre ([Le Cadre Magique](https://le-cadre-magique.fr/blogs/reussir-sa-fete/idees-animation-mariage-40-idees-originales)). Deux ou trois jeux suffisent pour une centaine d’invités, installés sur un sol plat près du bar, avec une solution de repli en cas de pluie ([I Do](https://planwithido.com/resources/wedding-lawn-games)). Demandez au lieu où les installer et qui les range. Si le lieu ne fournit pas de mobilier pour la pelouse, notre guide de la [location de mobilier de mariage en extérieur](/blog/location-mobilier-mariage/) détaille le sol, la tente et les chaises.
 
 ![Invités installés sur une pelouse lors d’un mariage en extérieur](https://unsplash.com/photos/ZtLvYiO8jUs/download?force=true&w=960)
 

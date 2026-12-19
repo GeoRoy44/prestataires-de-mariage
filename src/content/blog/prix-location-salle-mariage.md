@@ -35,7 +35,7 @@ L’un des lieux vous prête tables et chaises ; l’autre vous remet les clés 
 
 ### Mobilier, cuisine et vaisselle
 
-À Soudan, la salle L’Agora accueille 275 personnes, sans vaisselle ni verres. La salle des Écureuils, plus petite, inclut cuisine et vaisselle ([Mairie de Soudan](https://www.communedesoudan44110.fr/tarifs-des-salles/)). Dans le premier cas, la location de vaisselle s’ajoute au budget du traiteur.
+À Soudan, la salle L’Agora accueille 275 personnes, sans vaisselle ni verres. La salle des Écureuils, plus petite, inclut cuisine et vaisselle ([Mairie de Soudan](https://www.communedesoudan44110.fr/tarifs-des-salles/)). Dans le premier cas, la location de vaisselle s’ajoute au budget du traiteur. Pour les tables, les chaises et les nappes, voyez notre guide de la [location de mobilier de mariage](/blog/location-mobilier-mariage/) : prix publiés, quantités et devis.
 
 ### Ménage, accès et prolongation
 

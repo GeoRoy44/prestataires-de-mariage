@@ -85,7 +85,7 @@ Annoncez les régimes dès le premier échange. Demandez ensuite comment le plat
 
 ## Ce qui change le devis, et ce qui est inclus
 
-Selon 1001Traiteurs, un devis détaillé liste le coût par personne, les boissons, le personnel, la location de matériel et les frais de déplacement. Mariages.net précise qu'environ la moitié des professionnels de la zone louent aussi de la vaisselle.
+Selon 1001Traiteurs, un devis détaillé liste le coût par personne, les boissons, le personnel, la location de matériel et les frais de déplacement. Mariages.net précise qu'environ la moitié des professionnels de la zone louent aussi de la vaisselle. Pour les tables, chaises et nappes, voyez notre guide de la [location de mobilier de mariage](/blog/location-mobilier-mariage/).
 
 | Élément | Inclus ou option ? | Question à poser |
 | --- | --- | --- |

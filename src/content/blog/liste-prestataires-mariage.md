@@ -72,7 +72,7 @@ Pour la musique, le lieu donne le cadre : heure de fin, limiteur de son éventue
 
 ## Fleurs, décoration, cérémonie et beauté selon votre projet
 
-Regardez ce que le lieu vous offre déjà. Dans un domaine meublé et fleuri, vous n’aurez pas les mêmes besoins que dans une grange vide. Prenez vos décisions à partir de ce que vous souhaitez y faire plutôt que d’une date fixée par une liste.
+Regardez ce que le lieu vous offre déjà. Dans un domaine meublé et fleuri, vous n’aurez pas les mêmes besoins que dans une grange vide. Si le lieu est vide, prévoyez aussi la [location de mobilier de mariage](/blog/location-mobilier-mariage/) : chaises, tables et nappes se réservent tôt. Prenez vos décisions à partir de ce que vous souhaitez y faire plutôt que d’une date fixée par une liste.
 
 Le fleuriste a besoin d’un nombre de tables, d’un lieu de cérémonie et de contraintes d’installation pour chiffrer un devis. La décoration suit la même logique. Notre rubrique [Ambiance & décoration](/ambiance-decoration/) réunit les repères sur la musique, les fleurs et la mise en scène du lieu.
 

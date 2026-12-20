@@ -37,7 +37,7 @@ Source : [Mariages.net, liste Traiteur mariage Nantes](https://www.mariages.net/
 
 ### Saveurs Gourmandes
 
-Un traiteur et chef à domicile, qui organise le repas avec une équipe d'assistants. Mariages.net affiche 4,9 sur 5 (101 avis), un tarif à partir de 35 € et une capacité de 10 à 200 invités. Les annuaires divergent sur l'adresse : Nantes pour Mariages.net, La Regrippière pour 1001Traiteurs.
+Un traiteur et chef à domicile, qui organise le repas avec une équipe d'assistants. Mariages.net affiche 4,9 sur 5 (101 avis), un tarif à partir de 35 € et une capacité de 10 à 200 invités. Les annuaires divergent sur l'adresse : Nantes pour Mariages.net, La Regrippère pour 1001Traiteurs.
 
 Source : [Mariages.net, liste Traiteur mariage Nantes](https://www.mariages.net/traiteur-mariage/loire-atlantique/nantes), consultée le 10 décembre 2026 ; [1001Traiteurs](https://www.1001traiteurs.com/traiteur-2-nantes-v.html).
 
@@ -76,6 +76,8 @@ Bon, les trois formats ne créent pas la même ambiance. Le tableau reprend ce q
 | Repas assis | Formule traditionnelle, avec un timing maîtrisé et une attention à chaque invité | Combien de serveurs, et pour quels services ? |
 
 Votre salle accueille-t-elle un buffet sans bousculade ? Le plan du lieu répond souvent avant le goût. Vérifiez aussi ce que le lieu impose, avec notre guide du [prix d'une location de salle](/blog/prix-location-salle-mariage/).
+
+Pour un repas décontracté en extérieur, un camion de restauration peut remplacer ou compléter le traiteur : voyez notre guide du [food truck de mariage](/blog/food-truck-mariage/).
 
 ## Menus personnalisés et régimes alimentaires
 

@@ -60,6 +60,8 @@ Le menu prend place dans un environnement concret. Le traiteur peut préciser se
 
 Vous prévoyez de manger dehors ? Demandez ce qui se passe si la pluie vous oblige à rentrer : où l’équipe pourra servir, à quel prix, et si le matériel de repli sera disponible.
 
+Si vous hésitez entre un traiteur et un camion de restauration, notre guide du [food truck de mariage](/blog/food-truck-mariage/) liste les questions propres à ce format.
+
 ## Les limites entre inclus et options
 
 Le devis permet de distinguer le personnel, les déplacements, la livraison et les heures supplémentaires. Une offre détaillée facilite les comparaisons. Notre guide du [prix d’un traiteur de mariage](/blog/prix-traiteur-mariage/) montre comment calculer le budget pour 50 ou 100 invités.

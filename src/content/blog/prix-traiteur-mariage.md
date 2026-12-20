@@ -24,6 +24,8 @@ Le format du repas détermine le prix de départ. Le tableau réunit les fourche
 
 Une grille publique montre aussi des prix plus bas pour un vin d’honneur. La Table Ronde Traiteur affiche 10,10 € par personne pour 13 pièces, service compris, TVA à 10 % incluse et hors boissons ([La Table Ronde](https://www.latableronde-traiteur.fr/mariage/)). C’est le prix d’un traiteur, pas un repère national.
 
+Si votre budget est serré, le food truck est une autre option : plusieurs guides publient 10 à 20 € par invité, avec parfois un minimum de facturation de 1 200 €. Notre guide du [food truck de mariage](/blog/food-truck-mariage/) détaille ces prix et ce qu’il faut comparer avec un devis de traiteur.
+
 ## La formule pour estimer votre budget traiteur
 
 Vous pouvez refaire le calcul sur une feuille. Commencez par les couverts que le traiteur vous facture, puis ajoutez les frais fixes et les options séparément :

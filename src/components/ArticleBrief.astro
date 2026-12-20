@@ -1,4 +1,3 @@
----
 import type { CollectionEntry } from 'astro:content';
 interface Props { article: CollectionEntry<'blog'>; }
 const { article } = Astro.props;
@@ -32,6 +31,11 @@ const summaries: Record<string, string[]> = {
     'Pour louer le mobilier de votre mariage, comptez une chaise par invité, plus 2 à 5 % de réserve, et 8 à 10 invités par table ronde de 152 cm selon Evenement & Objet.',
     'Les prix publiés par des loueurs vont de 4,90 à 8,90 € HT par chaise Napoléon courante et de 12 à 22 € HT par table ronde, hors livraison, montage et caution.',
     'Comparez des devis de même périmètre : HT ou TTC, durée, livraison, montage, caution et conditions d’annulation.'
+  ],
+  'food-truck-mariage': [
+    'Pour un food truck de mariage, plusieurs guides publient 10 à 20 € par invité, soit 1 000 à 2 000 € pour 100 convives ; un prestataire de type traiteur impose un minimum de 1 200 €.',
+    'Mariage.com recommande ce format pour 60 à 70 convives au plus, en extérieur ; le prestataire doit justifier sa formation à l’hygiène de 14 heures, sa déclaration d’activité et l’information sur les allergènes.',
+    'Comparez des devis de même périmètre : HT ou TTC, boissons, vaisselle, déplacement, électricité et conditions d’annulation.'
   ]
 };
 const isPhoto = article.id.startsWith('photographes-mariage-');

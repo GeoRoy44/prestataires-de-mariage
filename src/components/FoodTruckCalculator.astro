@@ -1,0 +1,162 @@
+---
+---
+<section class='ft-calc' aria-labelledby='ft-calc-title' data-ft-calc>
+  <p class='ft-calc__eyebrow'>Calculateur</p>
+  <p class='ft-calc__title' id='ft-calc-title'>Estimez le prix d’un food truck de mariage</p>
+  <p class='ft-calc__intro'>
+    Indiquez votre nombre d’invités : vous obtenez trois repères tirés de prix publiés le 20 décembre 2026.
+  </p>
+
+  <form class='ft-calc__form' novalidate>
+    <div class='ft-calc__field'>
+      <label for='ft-guests'>Nombre d’invités</label>
+      <input id='ft-guests' name='guests' type='number' inputmode='numeric' min='20' max='300' step='1' value='60' />
+    </div>
+    <div class='ft-calc__field ft-calc__field--check'>
+      <input id='ft-fees' name='fees' type='checkbox' />
+      <label for='ft-fees'>Ajouter privatisation et déplacement (50 à 200 €, selon Eventigo)</label>
+    </div>
+  </form>
+
+  <p class='ft-calc__error' data-error hidden>Saisissez entre 20 et 300 invités.</p>
+
+  <div class='ft-calc__result' data-result aria-live='polite'>
+    <dl class='ft-calc__grid'>
+      <div><dt>Fourchette des guides (10 à 20 € par invité)</dt><dd data-out='guides'>-</dd></div>
+      <div><dt>Moyenne parisienne (environ 14 € par invité)</dt><dd data-out='paris'>-</dd></div>
+      <div><dt>Prestataire de type traiteur</dt><dd data-out='traiteur'>-</dd></div>
+    </dl>
+    <p class='ft-calc__warn' data-warn hidden>
+      Au-delà de 60 à 70 convives, Mariage.com conseille de prévoir plusieurs camions pour limiter la file d’attente.
+    </p>
+  </div>
+
+  <div class='ft-calc__actions'>
+    <button type='button' class='ft-calc__button' data-copy>Copier ma demande de devis</button>
+    <p class='ft-calc__status' data-status aria-live='polite'></p>
+  </div>
+
+  <p class='ft-calc__note'>
+    Estimation indicative : multiplication de prix par invité publiés par des sites commerciaux, sans mention HT ou TTC.
+    Le prestataire de type traiteur affiche un minimum de 1 200 € (environ 30 € par invité pour 40) et un prix dégressif :
+    au-delà de 40 invités, demandez un devis. Ces repères ne sont pas des offres.
+  </p>
+</section>
+
+<style>
+.ft-calc{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.ft-calc__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.ft-calc__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.ft-calc__intro{margin:0 0 22px;max-width:640px;color:var(--muted)}
+.ft-calc__form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px;margin-bottom:12px}
+.ft-calc__field{display:flex;flex-direction:column;gap:6px}
+.ft-calc__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.ft-calc__field input[type='number']{min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.ft-calc__field input:focus-visible,.ft-calc__button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ft-calc__field--check{flex-direction:row;align-items:center;gap:10px}
+.ft-calc__field--check input{width:20px;height:20px;accent-color:var(--forest)}
+.ft-calc__field--check label{font-weight:600;color:var(--ink)}
+.ft-calc__error{margin:0 0 12px;color:#9b2c2c;font-weight:700}
+.ft-calc__result{margin-top:18px}
+.ft-calc__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.ft-calc__grid div{padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.ft-calc__grid dt{font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ft-calc__grid dd{margin:6px 0 0;font-size:1.25rem;font-weight:800;color:var(--forest)}
+.ft-calc__warn{margin:14px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600}
+.ft-calc__actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
+.ft-calc__button{min-height:46px;padding:10px 20px;border:1px solid var(--forest);border-radius:999px;background:var(--forest);color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:background .2s ease}
+.ft-calc__button:hover{background:var(--gold-dark);border-color:var(--gold-dark)}
+.ft-calc__status{margin:0;color:var(--forest);font-weight:700}
+.ft-calc__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.ft-calc__result[hidden],.ft-calc__error[hidden],.ft-calc__warn[hidden]{display:none}
+:global(.ft-calc__sr){position:absolute;left:-9999px;top:0}
+@media(max-width:700px){.ft-calc{padding:22px 18px}.ft-calc__form,.ft-calc__grid{grid-template-columns:minmax(0,1fr)}.ft-calc__button{width:100%}}
+</style>
+
+<script>
+  const LOW = 10;
+  const HIGH = 20;
+  const PARIS = 14;
+  const MIN_TRAITEUR = 1200;
+  const TRAITEUR_MAX_GUESTS = 40;
+  const FEES_LOW = 50;
+  const FEES_HIGH = 200;
+  const WARN_FROM = 70;
+  const NL = String.fromCharCode(10);
+  const euro = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+
+  const root = document.querySelector<HTMLElement>('[data-ft-calc]');
+
+  if (root) {
+    const guestsInput = root.querySelector<HTMLInputElement>('#ft-guests')!;
+    const feesInput = root.querySelector<HTMLInputElement>('#ft-fees')!;
+    const errorEl = root.querySelector<HTMLElement>('[data-error]')!;
+    const resultEl = root.querySelector<HTMLElement>('[data-result]')!;
+    const warnEl = root.querySelector<HTMLElement>('[data-warn]')!;
+    const copyBtn = root.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const statusEl = root.querySelector<HTMLElement>('[data-status]')!;
+    const out = (key: string) => root.querySelector<HTMLElement>(`[data-out='${key}']`)!;
+    let message = '';
+
+    const compute = () => {
+      statusEl.textContent = '';
+      const guests = Math.round(Number(guestsInput.value));
+      const valid = Number.isFinite(guests) && guests >= 20 && guests <= 300;
+      errorEl.hidden = valid;
+      resultEl.hidden = !valid;
+      copyBtn.disabled = !valid;
+      if (!valid) return;
+
+      const fees = feesInput.checked;
+      const low = guests * LOW + (fees ? FEES_LOW : 0);
+      const high = guests * HIGH + (fees ? FEES_HIGH : 0);
+
+      out('guides').textContent = `${euro.format(low)} à ${euro.format(high)}`;
+      out('paris').textContent = euro.format(guests * PARIS);
+      out('traiteur').textContent =
+        guests <= TRAITEUR_MAX_GUESTS
+          ? `${euro.format(MIN_TRAITEUR)} (minimum)`
+          : `dès ${euro.format(MIN_TRAITEUR)}, sur devis`;
+      warnEl.hidden = guests <= WARN_FROM;
+
+      message = [
+        'Bonjour,',
+        '',
+        `Nous nous marions le [date] à [lieu], avec ${guests} invités. Pouvez-vous nous envoyer un devis détaillé pour un repas en food truck, avec :`,
+        '- le prix par invité et le minimum de facturation',
+        '- la durée de service et le nombre de passages possible',
+        '- les boissons, la vaisselle ou les emballages, les desserts',
+        '- vos besoins en électricité, en eau et en emplacement',
+        '- les frais de déplacement et de privatisation',
+        '- l’acompte et les conditions d’annulation',
+        '',
+        'Merci de préciser si les prix sont HT ou TTC et de joindre votre attestation de formation à l’hygiène et votre déclaration d’activité.',
+        '',
+        'Cordialement'
+      ].join(NL);
+    };
+
+    const copy = async () => {
+      if (!message) return;
+      try {
+        await navigator.clipboard.writeText(message);
+        statusEl.textContent = 'Demande copiée : collez-la dans votre mail.';
+      } catch {
+        const area = document.createElement('textarea');
+        area.value = message;
+        area.setAttribute('readonly', '');
+        area.className = 'ft-calc__sr';
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand('copy');
+        area.remove();
+        statusEl.textContent = ok ? 'Demande copiée : collez-la dans votre mail.' : 'Copie impossible : sélectionnez le texte manuellement.';
+      }
+    };
+
+    root.querySelector('form')!.addEventListener('input', compute);
+    root.querySelector('form')!.addEventListener('submit', (e) => e.preventDefault());
+    copyBtn.addEventListener('click', copy);
+    compute();
+  }
+</script>

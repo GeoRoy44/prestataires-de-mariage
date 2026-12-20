@@ -43,6 +43,8 @@ Un téléphone vintage, un message vocal par invité, et vous écoutez tout apr�
 
 Retrouver la bague de la mariée, ou les clés de la salle « disparues » : jouée en équipes, cette animation mélange les invités et les fait découvrir le lieu avant le dîner ([Cotton Bird](https://www.cottonbird.fr/mariage/organisation/animation)). Vérifiez avec le lieu quelles zones sont accessibles aux invités.
 
+Pour un vin d’honneur plus gourmand, un food truck peut aussi en être la pièce centrale : voyez notre guide du [food truck de mariage](/blog/food-truck-mariage/).
+
 ## Pendant le repas : trois idées qui ne bousculent pas le service
 
 À table, l’animation doit rester courte, et caler son moment avec le traiteur. Ce que le service permet change d’un menu à l’autre, comme le détaillent nos [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/).

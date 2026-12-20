@@ -26,7 +26,7 @@ Si vous partez de zéro, un loueur propose en général tables, chaises, nappage
 - **Les nappes et housses :** les loueurs proposent des nappes rondes, rectangulaires ou carrées, et des housses pour chaises et mange-debout ([Evenement & Objet](https://evenement-objet.fr/10-nappage)).
 - **Les mange-debout :** ils conviennent au vin d’honneur, où l’on se tient debout. Evenement & Objet compte un mange-debout pour 6 à 8 invités, soit 15 pour 100 personnes, et propose une housse lycra à partir de 8,50 € HT ([Evenement & Objet](https://evenement-objet.fr/blog/news/mariage-100-invites-liste-materiel-a-louer)).
 
-La vaisselle, le service et la tente suivent leur propre logique : pour la vaisselle, voyez nos [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/). Pour la décoration, rendez-vous dans la rubrique [Ambiance et décoration](/ambiance-decoration/).
+La vaisselle, le service et la tente suivent leur propre logique : pour la vaisselle, voyez nos [questions à poser au traiteur](/blog/questions-poser-traiteur-mariage/). Pour la décoration, rendez-vous dans la rubrique [Ambiance et décoration](/ambiance-decoration/). Si le repas est servi par un food truck, tables et chaises restent nécessaires : voyez notre guide du [food truck de mariage](/blog/food-truck-mariage/).
 
 ## Combien coûte la location de chaises et de tables pour un mariage ?
 

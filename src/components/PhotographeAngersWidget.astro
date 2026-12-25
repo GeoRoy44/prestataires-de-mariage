@@ -1,0 +1,200 @@
+---
+---
+<section class='pa-widget' aria-labelledby='pa-title' data-pa-widget>
+  <p class='pa-widget__eyebrow'>Outil</p>
+  <p class='pa-widget__title' id='pa-title'>Quels forfaits couvrent votre journée ?</p>
+  <p class='pa-widget__intro'>
+    Indiquez jusqu’où vous voulez être photographiés et la distance depuis Angers. Les formules publiées au 26 décembre 2026 s’affichent de la moins chère à la plus chère.
+  </p>
+
+  <form class='pa-widget__form' novalidate>
+    <fieldset class='pa-widget__fieldset'>
+      <legend>Jusqu’où le photographe vous suit-il ?</legend>
+      <label class='pa-widget__choice'><input type='radio' name='level' value='1' />Cérémonie et photos de couple</label>
+      <label class='pa-widget__choice'><input type='radio' name='level' value='2' checked />Jusqu’au vin d’honneur</label>
+      <label class='pa-widget__choice'><input type='radio' name='level' value='3' />Jusqu’à la soirée</label>
+    </fieldset>
+    <div class='pa-widget__field'>
+      <label for='pa-km'>Distance depuis Angers (km)</label>
+      <input id='pa-km' name='km' type='number' inputmode='numeric' min='0' max='300' step='1' value='20' />
+    </div>
+  </form>
+
+  <p class='pa-widget__error' data-error hidden>Saisissez une distance entre 0 et 300 km.</p>
+
+  <ul class='pa-widget__list' data-list aria-live='polite'></ul>
+
+  <p class='pa-widget__side'>
+    Tarifs à la durée : Adélaïde Photographe (collections de 8 à 12 heures, 30 km inclus, prix à confirmer) et Nathalie Marteau (2 000 € pour 10 heures, 2 400 € pour 13 heures, déplacements inclus en Maine-et-Loire, Loire-Atlantique et Ille-et-Vilaine).
+  </p>
+
+  <div class='pa-widget__actions'>
+    <button type='button' class='pa-widget__button' data-copy>Copier ma demande de devis</button>
+    <p class='pa-widget__status' data-status aria-live='polite'></p>
+  </div>
+
+  <p class='pa-widget__note'>
+    Prix relevés sur les sites des photographes le 26 décembre 2026, sans mention HT ou TTC. Les formules ne couvrent pas toutes la même durée : ce tri est indicatif et ne remplace pas un devis.
+  </p>
+</section>
+
+<style>
+.pa-widget{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.pa-widget__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.pa-widget__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.pa-widget__intro{margin:0 0 22px;max-width:640px;color:var(--muted)}
+.pa-widget__form{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px 24px;margin-bottom:12px}
+.pa-widget__fieldset{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;border:0}
+.pa-widget__fieldset legend{margin-bottom:8px;padding:0;font-size:.85rem;font-weight:700;color:var(--forest)}
+.pa-widget__choice{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-weight:600;cursor:pointer}
+.pa-widget__choice input{width:20px;height:20px;accent-color:var(--forest)}
+.pa-widget__field{display:flex;flex-direction:column;gap:6px}
+.pa-widget__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.pa-widget__field input{min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.pa-widget__field input:focus-visible,.pa-widget__choice:focus-within,.pa-widget__button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pa-widget__error{margin:0 0 12px;color:#9b2c2c;font-weight:700}
+.pa-widget__list{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.pa-widget__item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.pa-widget__who{margin:0;font-weight:800;color:var(--ink)}
+.pa-widget__what{margin:0;color:var(--muted);font-size:.9rem}
+.pa-widget__price{margin:0;font-size:1.25rem;font-weight:800;color:var(--forest);text-align:right}
+.pa-widget__trip{grid-column:1 / -1;margin:0;color:var(--muted);font-size:.85rem}
+.pa-widget__side{margin:16px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600;line-height:1.5}
+.pa-widget__actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
+.pa-widget__button{min-height:46px;padding:10px 20px;border:1px solid var(--forest);border-radius:999px;background:var(--forest);color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:background .2s ease}
+.pa-widget__button:hover{background:var(--gold-dark);border-color:var(--gold-dark)}
+.pa-widget__status{margin:0;color:var(--forest);font-weight:700}
+.pa-widget__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.pa-widget__error[hidden],.pa-widget__list[hidden]{display:none}
+:global(.pa-sr){position:absolute;left:-9999px;top:0}
+@media(max-width:700px){.pa-widget{padding:22px 18px}.pa-widget__form{grid-template-columns:minmax(0,1fr)}.pa-widget__item{grid-template-columns:minmax(0,1fr)}.pa-widget__price{text-align:left}.pa-widget__button{width:100%}}
+</style>
+
+<script>
+  type Travel = 'free200' | 'rate' | 'unknown';
+  type Formula = { who: string; what: string; price: number; from: boolean; level: 1 | 2 | 3; travel: Travel };
+
+  const RATE = 0.4;
+  const FREE_KM = 200;
+  const NL = String.fromCharCode(10);
+  const euro = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const LEVELS: Record<number, string> = {
+    1: 'la cérémonie et les photos de couple',
+    2: 'le vin d’honneur',
+    3: 'la soirée'
+  };
+
+  const FORMULAS: Formula[] = [
+    { who: 'RoxanneStudio', what: 'Formule Argent : mairie, cérémonie, sortie d’église, couple, famille proche', price: 700, from: false, level: 1, travel: 'rate' },
+    { who: 'RoxanneStudio', what: 'Formule Or : jusqu’au vin d’honneur et au bouquet', price: 1000, from: false, level: 2, travel: 'rate' },
+    { who: 'Les mariages de Tom', what: 'De la cérémonie au vin d’honneur', price: 1390, from: true, level: 2, travel: 'unknown' },
+    { who: 'RoxanneStudio', what: 'Formule Rêve : jusqu’à la soirée', price: 1500, from: false, level: 3, travel: 'rate' },
+    { who: 'Samuel Faivre', what: 'Forfait 1 : des préparatifs à la fin du vin d’honneur', price: 1650, from: false, level: 2, travel: 'free200' },
+    { who: 'Les mariages de Tom', what: 'Des préparatifs à la fin du cocktail', price: 1790, from: true, level: 2, travel: 'unknown' },
+    { who: 'Samuel Faivre', what: 'Forfait 2 : jusqu’à la soirée dansante, avec brunch du lendemain', price: 1850, from: false, level: 3, travel: 'free200' },
+    { who: 'Samuel Faivre', what: 'Forfait 3 : forfait 2 avec séance « trash the dress » et livre 30 × 30', price: 2300, from: false, level: 3, travel: 'free200' },
+    { who: 'Les mariages de Tom', what: 'Reportage complet de la journée', price: 2390, from: true, level: 3, travel: 'unknown' },
+    { who: 'Les mariages de Tom', what: 'Formule prestige : engagement, brunch, album de 50 pages', price: 3190, from: true, level: 3, travel: 'unknown' }
+  ];
+
+  const root = document.querySelector<HTMLElement>('[data-pa-widget]');
+
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const kmInput = root.querySelector<HTMLInputElement>('#pa-km')!;
+    const errorEl = root.querySelector<HTMLElement>('[data-error]')!;
+    const listEl = root.querySelector<HTMLElement>('[data-list]')!;
+    const copyBtn = root.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const statusEl = root.querySelector<HTMLElement>('[data-status]')!;
+    let message = '';
+
+    const tripCost = (f: Formula, km: number) => (f.travel === 'rate' ? Math.round(km * RATE) : 0);
+
+    const tripText = (f: Formula, km: number) => {
+      if (f.travel === 'free200') {
+        return km <= FREE_KM ? 'Déplacement offert jusqu’à 200 km.' : 'Au-delà de 200 km : déplacement à demander.';
+      }
+      if (f.travel === 'rate') {
+        return `Déplacement facturé 0,40 € par km : environ ${euro.format(tripCost(f, km))} pour ${km} km (à confirmer : aller simple ou aller-retour).`;
+      }
+      return 'Déplacement : non précisé sur le site.';
+    };
+
+    const line = (tag: string, className: string, text: string) => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+
+    const selectedLevel = () => Number(form.querySelector<HTMLInputElement>('input[name="level"]:checked')?.value ?? 2);
+
+    const compute = () => {
+      statusEl.textContent = '';
+      const km = Math.round(Number(kmInput.value));
+      const valid = Number.isFinite(km) && km >= 0 && km <= 300 && kmInput.value !== '';
+      errorEl.hidden = valid;
+      listEl.hidden = !valid;
+      copyBtn.disabled = !valid;
+      if (!valid) return;
+
+      const level = selectedLevel();
+      const rows = FORMULAS.filter((f) => f.level >= level).sort(
+        (a, b) => a.price + tripCost(a, km) - (b.price + tripCost(b, km))
+      );
+
+      listEl.replaceChildren(
+        ...rows.map((f) => {
+          const li = document.createElement('li');
+          li.className = 'pa-widget__item';
+          const text = document.createElement('div');
+          text.append(line('p', 'pa-widget__who', f.who), line('p', 'pa-widget__what', f.what));
+          const priceLabel = `${f.from ? 'dès ' : ''}${euro.format(f.price)}`;
+          const price = line('p', 'pa-widget__price', f.travel === 'rate' ? `${priceLabel} + trajet` : priceLabel);
+          li.append(text, price, line('p', 'pa-widget__trip', tripText(f, km)));
+          return li;
+        })
+      );
+
+      message = [
+        'Bonjour,',
+        '',
+        `Nous nous marions le [date] à [lieu de cérémonie], avec une réception à [lieu de réception], à environ ${km} km d’Angers. Nous souhaitons une couverture jusqu’à ${LEVELS[level]}.`,
+        'Pouvez-vous nous envoyer un devis détaillé avec :',
+        '- les moments couverts, les heures de début et de fin',
+        '- la livraison (galerie en ligne, nombre de photos, délai)',
+        '- les frais de déplacement',
+        '- le montant du versement à la réservation : acompte ou arrhes',
+        '- les conditions d’utilisation et de cession des photos',
+        '',
+        'Merci de préciser si les prix sont HT ou TTC.',
+        '',
+        'Cordialement'
+      ].join(NL);
+    };
+
+    const copy = async () => {
+      if (!message) return;
+      try {
+        await navigator.clipboard.writeText(message);
+        statusEl.textContent = 'Demande copiée : collez-la dans votre mail.';
+      } catch {
+        const area = document.createElement('textarea');
+        area.value = message;
+        area.setAttribute('readonly', '');
+        area.className = 'pa-sr';
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand('copy');
+        area.remove();
+        statusEl.textContent = ok ? 'Demande copiée : collez-la dans votre mail.' : 'Copie impossible : sélectionnez le texte manuellement.';
+      }
+    };
+
+    form.addEventListener('input', compute);
+    form.addEventListener('change', compute);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    copyBtn.addEventListener('click', copy);
+    compute();
+  }
+</script>

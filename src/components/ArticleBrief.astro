@@ -1,3 +1,4 @@
+---
 import type { CollectionEntry } from 'astro:content';
 interface Props { article: CollectionEntry<'blog'>; }
 const { article } = Astro.props;
@@ -36,6 +37,11 @@ const summaries: Record<string, string[]> = {
     'Pour un food truck de mariage, plusieurs guides publient 10 à 20 € par invité, soit 1 000 à 2 000 € pour 100 convives ; un prestataire de type traiteur impose un minimum de 1 200 €.',
     'Mariage.com recommande ce format pour 60 à 70 convives au plus, en extérieur ; le prestataire doit justifier sa formation à l’hygiène de 14 heures, sa déclaration d’activité et l’information sur les allergènes.',
     'Comparez des devis de même périmètre : HT ou TTC, boissons, vaisselle, déplacement, électricité et conditions d’annulation.'
+  ],
+  'photographes-mariage-angers': [
+    'Pour votre photographe de mariage à Angers, le prix d’entrée publié par cinq photographes va de 700 € à 2 000 €, mais les formules ne couvrent pas la même journée.',
+    'Comparez d’abord les moments couverts, les heures, la livraison et le déplacement (30 km inclus, 200 km offerts ou 0,40 € par km selon le photographe), puis les prix.',
+    'Faites écrire si le versement à la réservation est un acompte ou des arrhes, et demandez par écrit ce que vous pouvez faire des photos.'
   ]
 };
 const isPhoto = article.id.startsWith('photographes-mariage-');

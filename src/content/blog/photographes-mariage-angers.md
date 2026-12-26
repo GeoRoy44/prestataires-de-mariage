@@ -121,7 +121,7 @@ Envoyez le même message à deux ou trois photographes pour comparer des offres 
 
 Modèle : « Bonjour, nous nous marions le [date] à [lieu de cérémonie], avec une réception à [lieu de réception]. Pouvez-vous nous envoyer un devis pour une couverture de [heure] à [heure], avec galerie en ligne, et nous préciser le déplacement, le délai de livraison et la nature du versement à la réservation ? » Pour mettre ces devis en regard d'autres prestataires, voyez notre [liste des prestataires de mariage](/blog/liste-prestataires-mariage/).
 
-Vous préparez aussi un mariage ailleurs ? Retrouvez nos comparatifs de [photographes de mariage à Nantes](/blog/photographes-mariage-nantes/) et de [photographes de mariage à Tours](/blog/photographes-mariage-tours/), ainsi que la rubrique [photographie et vidéo](/photographie-video/).
+Vous préparez aussi un mariage ailleurs ? Retrouvez nos comparatifs de [photographes de mariage à Nantes](/blog/photographes-mariage-nantes/), de [photographes de mariage à Rennes](/blog/photographes-mariage-rennes/) et de [photographes de mariage à Tours](/blog/photographes-mariage-tours/), ainsi que la rubrique [photographie et vidéo](/photographie-video/).
 
 ## FAQ : photographe de mariage à Angers
 

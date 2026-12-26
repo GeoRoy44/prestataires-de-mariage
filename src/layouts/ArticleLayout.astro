@@ -15,7 +15,7 @@ import { pickPhoto, photoImageUrl } from '../data/stockPhotos';
 import '../styles/article-enhancements.css';
 const {article,related,headings=[]}=Astro.props as {article:CollectionEntry<'blog'>;related:CollectionEntry<'blog'>[];headings?:{depth:number;slug:string;text:string}[]};
 const labels:Record<string,string>={'photographie-video':'Photographie & vidéo','reception-restauration':'Réception & restauration','ambiance-decoration':'Ambiance & décoration','organisation-accompagnement':'Organisation & accompagnement'};
-const comparisonIds=new Set(['wedding-planners-metz','wedding-planners-marseille','wedding-planners-cholet','wedding-planners-reims','wedding-planners-rochefort','wedding-planners-caen','wedding-planners-brest','wedding-planners-valence','photographes-mariage-nantes','photographes-mariage-la-rochelle','photographes-mariage-nice','photographes-mariage-grenoble','photographes-mariage-chartres','photographes-mariage-tours','photographes-mariage-vannes','photographes-mariage-angers']);
+const comparisonIds=new Set(['wedding-planners-metz','wedding-planners-marseille','wedding-planners-cholet','wedding-planners-reims','wedding-planners-rochefort','wedding-planners-caen','wedding-planners-brest','wedding-planners-valence','photographes-mariage-nantes','photographes-mariage-la-rochelle','photographes-mariage-nice','photographes-mariage-grenoble','photographes-mariage-chartres','photographes-mariage-tours','photographes-mariage-vannes','photographes-mariage-angers','photographes-mariage-rennes']);
 const isComparison=comparisonIds.has(article.id);
 const site='https://prestatairesdemariage.fr';
 const photo=pickPhoto(article.id,article.data.category);

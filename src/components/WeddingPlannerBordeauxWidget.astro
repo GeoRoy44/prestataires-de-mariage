@@ -1,0 +1,269 @@
+---
+---
+<section class='wb-widget' aria-labelledby='wb-title' data-wb-widget>
+  <p class='wb-widget__eyebrow'>Outil</p>
+  <p class='wb-widget__title' id='wb-title'>Quelle formule est encore dans le calendrier pour votre date ?</p>
+  <p class='wb-widget__intro'>
+    Indiquez la date de votre mariage, la formule qui vous intéresse et la zone de réception. Le calendrier habituel vient de l’enquête Planners.fr, les prix des pages consultées le 27 décembre 2026.
+  </p>
+
+  <form class='wb-widget__form' novalidate>
+    <div class='wb-widget__field'>
+      <label for='wb-date'>Date du mariage</label>
+      <input id='wb-date' name='date' type='date' required />
+    </div>
+    <div class='wb-widget__field'>
+      <label for='wb-guests'>Nombre d’invités (facultatif)</label>
+      <input id='wb-guests' name='guests' type='number' inputmode='numeric' min='1' max='500' step='1' placeholder='80' />
+    </div>
+    <div class='wb-widget__field'>
+      <label for='wb-zone'>Zone de réception</label>
+      <select id='wb-zone' name='zone'>
+        <option value='Bordeaux et agglomération'>Bordeaux et agglomération</option>
+        <option value='Gironde (hors agglomération)'>Gironde (hors agglomération)</option>
+        <option value='Bassin d’Arcachon'>Bassin d’Arcachon</option>
+        <option value='Dordogne'>Dordogne</option>
+        <option value='Pays basque ou Pyrénées'>Pays basque ou Pyrénées</option>
+        <option value='ailleurs en France'>Ailleurs en France</option>
+      </select>
+    </div>
+    <fieldset class='wb-widget__fieldset'>
+      <legend>Formule envisagée</legend>
+      <label class='wb-widget__choice'><input type='radio' name='formula' value='coordination' checked />Coordination du jour J</label>
+      <label class='wb-widget__choice'><input type='radio' name='formula' value='partielle' />Organisation partielle</label>
+      <label class='wb-widget__choice'><input type='radio' name='formula' value='complete' />Organisation complète</label>
+    </fieldset>
+  </form>
+
+  <p class='wb-widget__error' data-error hidden>Choisissez une date à venir, dans les trois prochaines années.</p>
+
+  <ul class='wb-widget__list' data-list aria-live='polite' hidden></ul>
+
+  <p class='wb-widget__side'>
+    Repères bordelais : Your Vibes Events affiche 1 800 € TTC en coordination et dès 3 900 € TTC en organisation complète. Les quatre autres agences passent par un devis. Mariages.net indique un prix moyen de 2 413 € à Bordeaux, toutes formules confondues.
+  </p>
+
+  <div class='wb-widget__actions'>
+    <button type='button' class='wb-widget__button' data-copy>Copier ma demande de devis</button>
+    <p class='wb-widget__status' data-status aria-live='polite'></p>
+  </div>
+
+  <p class='wb-widget__note'>
+    Calendrier et fourchettes : enquête Planners.fr (125 professionnels), prix en TTC. Prix bordelais relevés sur les sites des agences le 27 décembre 2026. Ces repères sont indicatifs et ne remplacent pas un devis ni la confirmation de disponibilité de l’agence.
+  </p>
+</section>
+
+<style>
+.wb-widget{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.wb-widget__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.wb-widget__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.wb-widget__intro{margin:0 0 22px;max-width:640px;color:var(--muted)}
+.wb-widget__form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px;margin-bottom:12px}
+.wb-widget__field{display:flex;flex-direction:column;gap:6px}
+.wb-widget__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.wb-widget__field input,.wb-widget__field select{min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.wb-widget__fieldset{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;border:0}
+.wb-widget__fieldset legend{grid-column:1 / -1;margin-bottom:8px;padding:0;font-size:.85rem;font-weight:700;color:var(--forest)}
+.wb-widget__choice{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-weight:600;cursor:pointer}
+.wb-widget__choice input{width:20px;height:20px;accent-color:var(--forest)}
+.wb-widget__field input:focus-visible,.wb-widget__field select:focus-visible,.wb-widget__choice:focus-within,.wb-widget__button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wb-widget__error{margin:0 0 12px;color:#9b2c2c;font-weight:700}
+.wb-widget__list{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.wb-widget__item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.wb-widget__item--selected{border-color:var(--forest);box-shadow:0 0 0 2px var(--forest)}
+.wb-widget__who{margin:0;font-weight:800;color:var(--ink)}
+.wb-widget__what{margin:0;color:var(--muted);font-size:.9rem}
+.wb-widget__badge{margin:0;align-self:start;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800;text-align:center}
+.wb-widget__badge--ok{background:var(--forest);color:#fff}
+.wb-widget__badge--short{background:#f3e3c3;color:#6b4a0a}
+.wb-widget__price{grid-column:1 / -1;margin:0;color:var(--muted);font-size:.85rem}
+.wb-widget__side{margin:16px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600;line-height:1.5}
+.wb-widget__actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
+.wb-widget__button{min-height:46px;padding:10px 20px;border:1px solid var(--forest);border-radius:999px;background:var(--forest);color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:background .2s ease}
+.wb-widget__button:hover{background:var(--gold-dark);border-color:var(--gold-dark)}
+.wb-widget__button:disabled{opacity:.5;cursor:not-allowed}
+.wb-widget__status{margin:0;color:var(--forest);font-weight:700}
+.wb-widget__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.wb-widget__error[hidden],.wb-widget__list[hidden]{display:none}
+:global(.wb-sr){position:absolute;left:-9999px;top:0}
+@media(max-width:700px){.wb-widget{padding:22px 18px}.wb-widget__form,.wb-widget__fieldset{grid-template-columns:minmax(0,1fr)}.wb-widget__item{grid-template-columns:minmax(0,1fr)}.wb-widget__button{width:100%}}
+</style>
+
+<script>
+  type Key = 'coordination' | 'partielle' | 'complete';
+  type Formula = {
+    key: Key;
+    label: string;
+    minDays: number;
+    timing: string;
+    planners: string;
+    bordeaux: string;
+  };
+
+  const NL = String.fromCharCode(10);
+  const DAY = 86400000;
+
+  const FORMULAS: Formula[] = [
+    {
+      key: 'coordination',
+      label: 'Coordination du jour J',
+      minDays: 28,
+      timing: 'Intervention habituelle : 4 à 8 semaines avant la date.',
+      planners: 'Planners.fr : 1 300 à 3 050 €, moyenne 1 750 € TTC.',
+      bordeaux: 'Bordeaux : Your Vibes Events, 1 800 € TTC ; quatre agences sur devis.'
+    },
+    {
+      key: 'partielle',
+      label: 'Organisation partielle',
+      minDays: 183,
+      timing: 'Intervention habituelle : environ 6 mois avant la date.',
+      planners: 'Planners.fr : 1 500 à 4 700 €, moyenne 2 500 € TTC.',
+      bordeaux: 'Bordeaux : aucun prix publié sur les pages consultées.'
+    },
+    {
+      key: 'complete',
+      label: 'Organisation complète',
+      minDays: 365,
+      timing: 'Intervention habituelle : 12 à 18 mois avant la date.',
+      planners: 'Planners.fr : 3 050 à 6 050 €, moyenne 4 250 € TTC.',
+      bordeaux: 'Bordeaux : Your Vibes Events, dès 3 900 € TTC ; quatre agences sur devis.'
+    }
+  ];
+
+  const root = document.querySelector<HTMLElement>('[data-wb-widget]');
+
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const dateInput = root.querySelector<HTMLInputElement>('#wb-date')!;
+    const guestsInput = root.querySelector<HTMLInputElement>('#wb-guests')!;
+    const zoneSelect = root.querySelector<HTMLSelectElement>('#wb-zone')!;
+    const errorEl = root.querySelector<HTMLElement>('[data-error]')!;
+    const listEl = root.querySelector<HTMLElement>('[data-list]')!;
+    const copyBtn = root.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const statusEl = root.querySelector<HTMLElement>('[data-status]')!;
+    let message = '';
+
+    const startOfToday = () => {
+      const now = new Date();
+      return new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    };
+
+    const toIso = (d: Date) => {
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${d.getFullYear()}-${m}-${day}`;
+    };
+
+    const parseLocal = (value: string) => {
+      const [y, m, d] = value.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    };
+
+    const today = startOfToday();
+    const limit = new Date(today.getFullYear() + 3, today.getMonth(), today.getDate());
+    dateInput.min = toIso(today);
+    dateInput.max = toIso(limit);
+
+    const line = (tag: string, className: string, text: string) => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+
+    const selectedKey = () =>
+      (form.querySelector<HTMLInputElement>('input[name="formula"]:checked')?.value ?? 'coordination') as Key;
+
+    const delayText = (days: number) => {
+      if (days < 61) return `${Math.max(days, 0)} jours avant le mariage`;
+      const months = Math.floor(days / 30.44);
+      return `environ ${months} mois avant le mariage`;
+    };
+
+    const compute = () => {
+      statusEl.textContent = '';
+      const value = dateInput.value;
+      const wedding = value ? parseLocal(value) : null;
+      const valid = !!wedding && wedding >= today && wedding <= limit;
+      errorEl.hidden = valid || !value;
+      listEl.hidden = !valid;
+      copyBtn.disabled = !valid;
+      if (!valid || !wedding) {
+        message = '';
+        return;
+      }
+
+      const days = Math.round((wedding.getTime() - today.getTime()) / DAY);
+      const chosen = selectedKey();
+
+      listEl.replaceChildren(
+        ...FORMULAS.map((f) => {
+          const inTime = days >= f.minDays;
+          const li = document.createElement('li');
+          li.className = 'wb-widget__item' + (f.key === chosen ? ' wb-widget__item--selected' : '');
+          const text = document.createElement('div');
+          text.append(
+            line('p', 'wb-widget__who', f.label),
+            line('p', 'wb-widget__what', `${f.timing} Aujourd’hui : ${delayText(days)}.`)
+          );
+          const badge = line(
+            'p',
+            'wb-widget__badge ' + (inTime ? 'wb-widget__badge--ok' : 'wb-widget__badge--short'),
+            inTime ? 'Dans le calendrier habituel' : 'Plus court que d’habitude'
+          );
+          li.append(text, badge, line('p', 'wb-widget__price', `${f.planners} ${f.bordeaux}`));
+          return li;
+        })
+      );
+
+      const formula = FORMULAS.find((f) => f.key === chosen)!;
+      const guests = Math.round(Number(guestsInput.value));
+      const guestText = Number.isFinite(guests) && guests > 0 ? `${guests} invités` : '[nombre] invités';
+      const dateFr = wedding.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+
+      message = [
+        'Bonjour,',
+        '',
+        `Nous nous marions le ${dateFr} à [lieu de cérémonie], avec une réception à [lieu de réception] (${zoneSelect.value}), pour environ ${guestText}.`,
+        `Nous souhaitons un devis pour : ${formula.label.toLowerCase()}.`,
+        'Pouvez-vous nous préciser :',
+        '- votre disponibilité à cette date',
+        '- ce que la formule comprend et ce qu’elle laisse de côté',
+        '- l’heure de fin de votre présence le jour J',
+        '- les frais de déplacement et la langue de travail',
+        '- le montant du versement à la réservation : acompte ou arrhes',
+        '- si vous percevez une commission sur les prestataires recommandés',
+        '',
+        'Merci de préciser si les prix sont HT ou TTC.',
+        '',
+        'Cordialement'
+      ].join(NL);
+    };
+
+    const copy = async () => {
+      if (!message) return;
+      try {
+        await navigator.clipboard.writeText(message);
+        statusEl.textContent = 'Demande copiée : collez-la dans votre mail.';
+      } catch {
+        const area = document.createElement('textarea');
+        area.value = message;
+        area.setAttribute('readonly', '');
+        area.className = 'wb-sr';
+        document.body.appendChild(area);
+        area.select();
+        const ok = document.execCommand('copy');
+        area.remove();
+        statusEl.textContent = ok
+          ? 'Demande copiée : collez-la dans votre mail.'
+          : 'Copie impossible : sélectionnez le texte manuellement.';
+      }
+    };
+
+    form.addEventListener('input', compute);
+    form.addEventListener('change', compute);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    copyBtn.addEventListener('click', copy);
+    compute();
+  }
+</script>

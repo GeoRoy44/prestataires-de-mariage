@@ -8,6 +8,8 @@ export const stockPhotos: Record<string, StockPhoto> = {
   'IAXH4tMEx_s': { id: 'IAXH4tMEx_s', author: 'Jen Vazquez', alt: 'Une table de mariage décorée de fleurs et de bougies' },
   '3nj-jsGwjVg': { id: '3nj-jsGwjVg', author: 'Bruno Ngarukiye', alt: 'Une table de réception ornée de compositions florales' },
   'slQQXlY-3ww': { id: 'slQQXlY-3ww', author: 'Cody Chan', alt: 'Une mariée tenant un bouquet coloré' },
+  'a6Kee4s4aPw': { id: 'a6Kee4s4aPw', author: 'Vidit Goswami', alt: 'Une réception de mariage en extérieur avec des tables joliment décorées' },
+  'maniSlspSyg': { id: 'maniSlspSyg', author: 'Mikael Padeiro', alt: 'Le miroir d’eau et la place de la Bourse à Bordeaux' },
 };
 
 const pools: Record<string, string[]> = {
@@ -17,7 +19,13 @@ const pools: Record<string, string[]> = {
   'organisation-accompagnement': ['SljsxQcjZl0', 'ZBu-tVLMBto', 'slQQXlY-3ww'],
 };
 
+const overrides: Record<string, string> = {
+  'wedding-planners-bordeaux': 'a6Kee4s4aPw',
+};
+
 export function pickPhoto(articleId: string, category: string): StockPhoto {
+  const forced = overrides[articleId];
+  if (forced && stockPhotos[forced]) return stockPhotos[forced];
   const pool = pools[category] ?? pools['photographie-video'];
   let hash = 0;
   for (const char of articleId) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;

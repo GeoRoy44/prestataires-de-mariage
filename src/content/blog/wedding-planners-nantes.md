@@ -113,7 +113,7 @@ Le premier échange permet de vérifier si la méthode de l'agence correspond à
 - Jusqu'à quelle heure l'équipe reste-t-elle présente le soir ?
 - Les frais de déplacement autour de Nantes sont-ils inclus dans le forfait ?
 
-Pour préparer votre sélection de professionnels en amont, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou notre comparatif des [photographes de mariage à Nantes](/blog/photographes-mariage-nantes/). Pour situer ces tarifs, rapprochez-les des [wedding planners à Angers](/blog/wedding-planners-angers/), où deux agences sur cinq publient leurs prix, et des [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/), où une seule le fait.
+Pour préparer votre sélection de professionnels en amont, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou notre comparatif des [photographes de mariage à Nantes](/blog/photographes-mariage-nantes/). Pour situer ces tarifs, rapprochez-les des [wedding planners à Angers](/blog/wedding-planners-angers/), où deux agences sur cinq publient leurs prix, des [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/), où une seule le fait, et des [wedding planners à Toulouse](/blog/wedding-planners-toulouse/), où une seule affiche un tarif de départ sur son site.
 
 ## FAQ : wedding planner à Nantes
 

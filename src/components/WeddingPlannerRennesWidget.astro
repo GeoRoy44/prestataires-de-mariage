@@ -1,0 +1,220 @@
+---
+const quotes = [
+  { id: 'a', label: 'Devis A' },
+  { id: 'b', label: 'Devis B' }
+];
+const items = [
+  { key: 'evening', label: 'Présence jusqu’à la fin de soirée' },
+  { key: 'travel', label: 'Déplacement inclus' },
+  { key: 'decor', label: 'Décoration ou matériel de location inclus' },
+  { key: 'secular', label: 'Cérémonie laïque incluse' },
+  { key: 'meetings', label: 'Rendez-vous de préparation (au moins trois)' },
+  { key: 'eve', label: 'Installation la veille du mariage' }
+];
+---
+<section class='rn-widget' aria-labelledby='rn-title' data-rn-widget>
+  <p class='rn-widget__eyebrow'>Outil</p>
+  <p class='rn-widget__title' id='rn-title'>Comparez deux devis de wedding planner à périmètre égal</p>
+  <p class='rn-widget__intro'>
+    À Rennes, les prix affichés ne reposent pas sur la même base : HT chez l’une, base non précisée chez l’autre, avec ou sans cérémonie laïque. Saisissez deux devis pour les ramener en TTC et voir ce que chacun laisse de côté.
+  </p>
+
+  <form class='rn-widget__form' novalidate>
+    <fieldset class='rn-widget__fieldset'>
+      <legend>Formule concernée</legend>
+      <label class='rn-widget__choice'><input type='radio' name='rn-formula' value='coordination' checked />Coordination du jour J</label>
+      <label class='rn-widget__choice'><input type='radio' name='rn-formula' value='partielle' />Organisation partielle</label>
+      <label class='rn-widget__choice'><input type='radio' name='rn-formula' value='complete' />Organisation complète</label>
+    </fieldset>
+
+    {quotes.map((q) => (
+      <fieldset class='rn-widget__quote'>
+        <legend>{q.label}</legend>
+        <div class='rn-widget__field'>
+          <label for={`rn-${q.id}-name`}>Agence (facultatif)</label>
+          <input id={`rn-${q.id}-name`} type='text' maxlength='60' autocomplete='off' placeholder='Nom de l’agence' />
+        </div>
+        <div class='rn-widget__field'>
+          <label for={`rn-${q.id}-amount`}>Montant du devis en euros</label>
+          <input id={`rn-${q.id}-amount`} type='number' inputmode='numeric' min='0' max='50000' step='10' placeholder='2 500' />
+        </div>
+        <div class='rn-widget__field'>
+          <label for={`rn-${q.id}-tax`}>Base du montant</label>
+          <select id={`rn-${q.id}-tax`}>
+            <option value='ttc'>TTC</option>
+            <option value='ht'>HT (TVA 20 % ajoutée)</option>
+            <option value='franchise'>TVA non applicable</option>
+          </select>
+        </div>
+        <fieldset class='rn-widget__checks'>
+          <legend>Ce que le devis inclut</legend>
+          {items.map((item) => (
+            <label class='rn-widget__check'>
+              <input type='checkbox' name={`rn-${q.id}-inc`} value={item.key} data-label={item.label} />{item.label}
+            </label>
+          ))}
+        </fieldset>
+      </fieldset>
+    ))}
+  </form>
+
+  <ul class='rn-widget__list' data-list aria-live='polite' hidden></ul>
+  <p class='rn-widget__diff' data-diff aria-live='polite' hidden></p>
+  <p class='rn-widget__side' data-side></p>
+
+  <p class='rn-widget__note'>
+    Fourchettes : enquête Planners.fr auprès de 125 professionnels, en TTC. Repères rennais relevés le 28 décembre 2026 sur les sites des agences et sur Mariages.net. La conversion HT vers TTC applique une TVA de 20 %. Ces repères sont indicatifs : ils ne jugent pas la qualité d’une agence et ne remplacent pas un devis.
+  </p>
+</section>
+
+<style>
+.rn-widget{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.rn-widget__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.rn-widget__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.rn-widget__intro{margin:0 0 22px;max-width:660px;color:var(--muted)}
+.rn-widget__form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-bottom:12px}
+.rn-widget__fieldset{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;border:0}
+.rn-widget__fieldset legend,.rn-widget__checks legend{grid-column:1 / -1;margin-bottom:8px;padding:0;font-size:.85rem;font-weight:700;color:var(--forest)}
+.rn-widget__choice{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-weight:600;cursor:pointer}
+.rn-widget__choice input{width:20px;height:20px;accent-color:var(--forest)}
+.rn-widget__quote{display:flex;flex-direction:column;gap:12px;min-width:0;margin:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.rn-widget__quote>legend{padding:0 6px;font-weight:800;color:var(--ink)}
+.rn-widget__field{display:flex;flex-direction:column;gap:6px}
+.rn-widget__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.rn-widget__field input,.rn-widget__field select{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.rn-widget__checks{display:grid;gap:6px;margin:0;padding:0;border:0}
+.rn-widget__check{display:flex;align-items:center;gap:10px;min-height:36px;color:var(--ink);font-size:.92rem;cursor:pointer}
+.rn-widget__check input{width:18px;height:18px;accent-color:var(--forest)}
+.rn-widget__field input:focus-visible,.rn-widget__field select:focus-visible,.rn-widget__choice:focus-within,.rn-widget__check:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.rn-widget__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.rn-widget__item{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.rn-widget__who{margin:0;font-weight:800;color:var(--ink)}
+.rn-widget__amount{margin:0;font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:var(--forest)}
+.rn-widget__what{margin:0;color:var(--muted);font-size:.9rem}
+.rn-widget__badge{align-self:flex-start;margin:0;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800}
+.rn-widget__badge--in{background:var(--forest);color:#fff}
+.rn-widget__badge--out{background:#f3e3c3;color:#6b4a0a}
+.rn-widget__diff{margin:14px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600;line-height:1.5}
+.rn-widget__side{margin:14px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);line-height:1.5}
+.rn-widget__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.rn-widget__list[hidden],.rn-widget__diff[hidden]{display:none}
+@media(max-width:700px){.rn-widget{padding:22px 18px}.rn-widget__form,.rn-widget__fieldset,.rn-widget__list{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<script>
+  type Key = 'coordination' | 'partielle' | 'complete';
+  type Range = { label: string; min: number; max: number; mean: number; side: string };
+
+  const RANGES: Record<Key, Range> = {
+    coordination: {
+      label: 'coordination du jour J',
+      min: 1300,
+      max: 3050,
+      mean: 1750,
+      side: 'Repère rennais : Petits Points de Tout affiche la coordination dès 2 500 € HT, soit environ 3 000 € TTC avec une TVA de 20 %.'
+    },
+    partielle: {
+      label: 'organisation partielle',
+      min: 1500,
+      max: 4700,
+      mean: 2500,
+      side: 'Repère rennais : aucune des cinq agences relevées ne publie de prix pour l’organisation partielle.'
+    },
+    complete: {
+      label: 'organisation complète',
+      min: 3050,
+      max: 6050,
+      mean: 4250,
+      side: 'Repères rennais : Petits Points de Tout dès 5 600 € HT, soit environ 6 720 € TTC, avec la cérémonie laïque ; Save the Date dès 1 890 € pour une organisation de A à Z, HT ou TTC non précisé.'
+    }
+  };
+
+  const fmt = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const IDS = ['a', 'b'] as const;
+
+  const root = document.querySelector<HTMLElement>('[data-rn-widget]');
+
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const listEl = root.querySelector<HTMLElement>('[data-list]')!;
+    const diffEl = root.querySelector<HTMLElement>('[data-diff]')!;
+    const sideEl = root.querySelector<HTMLElement>('[data-side]')!;
+
+    const fields = (id: string) => ({
+      name: root.querySelector<HTMLInputElement>(`#rn-${id}-name`)!,
+      amount: root.querySelector<HTMLInputElement>(`#rn-${id}-amount`)!,
+      tax: root.querySelector<HTMLSelectElement>(`#rn-${id}-tax`)!,
+      checks: Array.from(root.querySelectorAll<HTMLInputElement>(`input[name="rn-${id}-inc"]`))
+    });
+
+    const line = (tag: string, className: string, text: string) => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+
+    const selectedKey = () =>
+      (form.querySelector<HTMLInputElement>('input[name="rn-formula"]:checked')?.value ?? 'coordination') as Key;
+
+    const compute = () => {
+      const range = RANGES[selectedKey()];
+      sideEl.textContent = range.side;
+
+      const results = IDS.map((id, index) => {
+        const f = fields(id);
+        const raw = Number(f.amount.value);
+        if (!f.amount.value || !Number.isFinite(raw) || raw <= 0) return null;
+        const ttc = f.tax.value === 'ht' ? Math.round(raw * 1.2) : Math.round(raw);
+        const included = f.checks.filter((c) => c.checked).map((c) => c.dataset.label ?? c.value);
+        const missing = f.checks.filter((c) => !c.checked).map((c) => c.dataset.label ?? c.value);
+        const name = f.name.value.trim() || `Devis ${index === 0 ? 'A' : 'B'}`;
+        return { name, ttc, included, missing, total: f.checks.length };
+      });
+
+      const valid = results.filter((r): r is NonNullable<typeof r> => r !== null);
+      listEl.hidden = valid.length === 0;
+      diffEl.hidden = valid.length < 2;
+
+      listEl.replaceChildren(
+        ...valid.map((r) => {
+          const inside = r.ttc >= range.min && r.ttc <= range.max;
+          const position = r.ttc < range.min ? 'Sous la fourchette' : r.ttc > range.max ? 'Au-dessus de la fourchette' : 'Dans la fourchette';
+          const li = document.createElement('li');
+          li.className = 'rn-widget__item';
+          li.append(
+            line('p', 'rn-widget__who', r.name),
+            line('p', 'rn-widget__amount', `${fmt.format(r.ttc)} TTC`),
+            line('p', 'rn-widget__badge ' + (inside ? 'rn-widget__badge--in' : 'rn-widget__badge--out'), `${position} Planners.fr`),
+            line('p', 'rn-widget__what', `Fourchette ${range.label} : ${fmt.format(range.min)} à ${fmt.format(range.max)} TTC, moyenne ${fmt.format(range.mean)}.`),
+            line('p', 'rn-widget__what', `Inclus : ${r.included.length} élément(s) sur ${r.total}.`),
+            line(
+              'p',
+              'rn-widget__what',
+              r.missing.length ? `Non inclus ou non précisé : ${r.missing.join(', ').toLowerCase()}.` : 'Tous les éléments de la liste sont inclus.'
+            )
+          );
+          return li;
+        })
+      );
+
+      if (valid.length === 2) {
+        const [first, second] = valid;
+        const higher = first.ttc >= second.ttc ? first : second;
+        const lower = higher === first ? second : first;
+        const gap = higher.ttc - lower.ttc;
+        const more = first.included.length === second.included.length ? null : first.included.length > second.included.length ? first : second;
+        const gapText = gap === 0 ? 'Les deux devis ont le même montant TTC.' : `${higher.name} est plus élevé de ${fmt.format(gap)} TTC que ${lower.name}.`;
+        const scopeText = more
+          ? ` ${more.name} inclut ${Math.abs(first.included.length - second.included.length)} élément(s) de plus : l’écart ne se lit pas seul.`
+          : ' Le nombre d’éléments inclus est identique : vérifiez tout de même leur contenu exact.';
+        diffEl.textContent = gapText + scopeText;
+      }
+    };
+
+    form.addEventListener('input', compute);
+    form.addEventListener('change', compute);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    compute();
+  }
+</script>

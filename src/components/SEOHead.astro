@@ -41,7 +41,7 @@ const pageId=`${url}#webpage`;
 const crumbs:Crumb[]=breadcrumbs||((path==='/'||path==='/prestataires-var')?[]:[{name:'Accueil',url:`${site}/`},{name:names[path]||title,url}]);
 const organization={'@type':'Organization','@id':orgId,name:'Prestataires de Mariage',url:site,email:'contact@prestatairesdemariage.fr',logo:{'@type':'ImageObject',url:new URL('/favicon.svg',site).toString()}};
 const website={'@type':'WebSite','@id':siteId,url:site,name:'Prestataires de Mariage',inLanguage:'fr-FR',publisher:{'@id':orgId}};
-const person={'@type':'Person','@id':personId,name:'Coralie Foussard',jobTitle:'Wedding planner',url:`${site}/a-propos/#coralie-foussard`};
+const person={'@type':'Person','@id':personId,name:'Coralie Foussard',jobTitle:'Wedding planner',url:`${site}/a-propos/#coralie-foussard`,sameAs:['https://www.linkedin.com/in/coralie-foussard-mariage/','https://www.instagram.com/c.foussard/','https://www.facebook.com/profile.php?id=61598370231165']};
 const webpage:Record<string,unknown>={'@type':pageTypes[path]||'WebPage','@id':pageId,url,name:fullTitle,description:metaDescription,inLanguage:'fr-FR',isPartOf:{'@id':siteId},publisher:{'@id':orgId}};
 const graph:Record<string,unknown>[]=[organization,website,webpage];
 if(crumbs.length){webpage.breadcrumb={'@id':`${url}#breadcrumb`};graph.push({'@type':'BreadcrumbList','@id':`${url}#breadcrumb`,itemListElement:crumbs.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,item:c.url}))});}

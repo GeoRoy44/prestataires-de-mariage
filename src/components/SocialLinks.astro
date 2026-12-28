@@ -1,11 +1,13 @@
 ---
+interface Props { tone?: 'light' | 'dark'; }
+const { tone = 'light' } = Astro.props;
 const links = [
   { key: 'linkedin', name: 'LinkedIn', href: 'https://www.linkedin.com/in/coralie-foussard-mariage/' },
   { key: 'instagram', name: 'Instagram', href: 'https://www.instagram.com/c.foussard/' },
   { key: 'facebook', name: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61598370231165' }
 ];
 ---
-<ul class="social-links" aria-label="Les réseaux de Coralie Foussard">
+<ul class:list={['social-links', `social-links--${tone}`]} aria-label="Les réseaux de Coralie Foussard">
   {links.map((link) => (
     <li>
       <a class="social-link" href={link.href} target="_blank" rel="noopener noreferrer me" aria-label={`Coralie Foussard sur ${link.name} (nouvel onglet)`}>
@@ -25,9 +27,12 @@ const links = [
 
 <style>
 .social-links{display:flex;gap:10px;margin:16px 0 0;padding:0;list-style:none}
-.social-links li{margin:0}
-.social-links .social-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;border:1px solid rgba(255,255,255,.35);border-radius:50%;color:#f8f5ef;transition:background .2s ease,color .2s ease}
+.social-links li{margin:0;padding:0}
+.social-links .social-link{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;border:1px solid rgba(255,255,255,.35);border-radius:50%;color:#f8f5ef;text-decoration:none;transition:background .2s ease,color .2s ease}
 .social-links .social-link:hover{background:#fffdf9;color:#252321}
 .social-links .social-link:focus-visible{outline:3px solid var(--gold-soft);outline-offset:3px}
 .social-links .social-link svg{display:block;width:20px;height:20px}
+.social-links--dark .social-link{border-color:var(--line);color:var(--forest)}
+.social-links--dark .social-link:hover{background:var(--forest);border-color:var(--forest);color:#fff}
+.social-links--dark .social-link:focus-visible{outline-color:var(--forest)}
 </style>

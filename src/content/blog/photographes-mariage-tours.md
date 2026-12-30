@@ -2,7 +2,7 @@
 title: "Photographes de mariage à Tours : cinq pistes"
 description: "Comparez cinq photographes de mariage à Tours : durée du reportage, fichiers ou albums, prix des formules et avis publics avec leur nombre."
 pubDate: 2026-10-27
-updatedDate: 2026-11-27
+updatedDate: 2026-12-30
 category: "photographie-video"
 tags: [photographe mariage, Tours, Indre-et-Loire]
 draft: false
@@ -88,5 +88,7 @@ Pour la mairie seule, notez l’heure de début et de fin, puis prévoyez un mom
 La [fiche de Studio Clémentine](https://www.mariages.net/photo-mariage/studio-clementine--e111059) mentionne 100 km autour de Tours pour les déplacements et 150 € par heure supplémentaire. Celle de [Mélodie Lochon](https://www.mariages.net/photo-mariage/melodie-lochon--e287610) indique 80 € par heure au-delà du forfait et des trajets facturés selon la zone. Un rayon de 100 km et 100 km aller-retour ne correspondent pas au même trajet : faites noter votre itinéraire dans le devis.
 
 Lisez aussi les mots autour des chiffres. Chez [Un Instant Photo](https://uninstantphoto.com/photographe-mariage/), 450 photos retouchées est un minimum annoncé pour 8 heures. Chez [Brian Photographe](https://www.brianphotographe.com/photographe-mariage-tours/), 1 000 photos est un maximum possible pour une journée complète. Demandez le minimum écrit pour votre formule : ces deux nombres ne mesurent pas la même chose. Vous hésitez entre plusieurs villes de l’Ouest ? Voyez aussi notre comparatif des [photographes de mariage à Rennes](/blog/photographes-mariage-rennes/).
+
+Pour compléter votre équipe, notre comparatif des [wedding planners à Tours](/blog/wedding-planners-tours/) présente cinq agences, leurs prix affichés et leur zone d’intervention en Touraine.
 
 *Repérage actualisé le 27 novembre 2026. La date de fin de validité n’est pas toujours indiquée sur les grilles. Aucun reportage n’a été commandé ni testé ; prix, disponibilité et assurance sont à confirmer.*

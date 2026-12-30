@@ -2,7 +2,7 @@
 title: "Wedding planner Angers : 5 profils, tarifs et missions"
 description: "Comparez cinq wedding planners à Angers : missions, prix affichés, déplacement en Maine-et-Loire et avis Google. Relevé le 26 décembre 2026."
 pubDate: 2026-12-26
-updatedDate: 2026-12-26
+updatedDate: 2026-12-30
 category: "organisation-accompagnement"
 tags: [wedding planner Angers, wedding planner Maine-et-Loire, coordination jour J, mariage Angers]
 draft: false
@@ -101,7 +101,7 @@ Bon à savoir : sans précision écrite, une somme versée d’avance à un prof
 
 Modèle de message : « Bonjour, nous nous marions le [date] à [lieu de cérémonie], avec une réception à [lieu de réception], pour environ [nombre] invités. Pouvez-vous nous envoyer un devis pour [organisation complète ou coordination du jour J], avec les frais de déplacement, l’heure de fin de présence et la nature du versement à la réservation ? »
 
-Pour préparer votre sélection, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou, côté Loire-Atlantique, les [wedding planners à Nantes](/blog/wedding-planners-nantes/). Pour comparer avec une grande ville du Sud-Ouest, voyez les [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/).
+Pour préparer votre sélection, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou, côté Loire-Atlantique, les [wedding planners à Nantes](/blog/wedding-planners-nantes/). Si votre réception se tient en Touraine, comparez aussi les [wedding planners à Tours](/blog/wedding-planners-tours/). Pour comparer avec une grande ville du Sud-Ouest, voyez les [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/).
 
 ## FAQ : wedding planner à Angers
 

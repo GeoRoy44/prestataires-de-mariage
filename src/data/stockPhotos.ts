@@ -10,6 +10,7 @@ export const stockPhotos: Record<string, StockPhoto> = {
   'slQQXlY-3ww': { id: 'slQQXlY-3ww', author: 'Cody Chan', alt: 'Une mariée tenant un bouquet coloré' },
   'a6Kee4s4aPw': { id: 'a6Kee4s4aPw', author: 'Vidit Goswami', alt: 'Une réception de mariage en extérieur avec des tables joliment décorées' },
   'maniSlspSyg': { id: 'maniSlspSyg', author: 'Mikael Padeiro', alt: 'Le miroir d’eau et la place de la Bourse à Bordeaux' },
+  'Jpk6xRjDFm8': { id: 'Jpk6xRjDFm8', author: 'Jametlene Reskp', alt: 'Le château de Chenonceau et son reflet dans le Cher, en Indre-et-Loire' },
 };
 
 const pools: Record<string, string[]> = {
@@ -21,6 +22,7 @@ const pools: Record<string, string[]> = {
 
 const overrides: Record<string, string> = {
   'wedding-planners-bordeaux': 'a6Kee4s4aPw',
+  'wedding-planners-tours': 'Jpk6xRjDFm8',
 };
 
 export function pickPhoto(articleId: string, category: string): StockPhoto {

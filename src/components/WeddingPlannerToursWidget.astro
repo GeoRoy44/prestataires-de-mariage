@@ -1,0 +1,248 @@
+---
+const quotes = [
+  { id: 'a', label: 'Devis A' },
+  { id: 'b', label: 'Devis B' }
+];
+const items = [
+  { key: 'evening', label: 'Présence jusqu’à la fin de soirée' },
+  { key: 'travel', label: 'Déplacement inclus' },
+  { key: 'decor', label: 'Décoration ou matériel de location inclus' },
+  { key: 'secular', label: 'Cérémonie laïque incluse' },
+  { key: 'meetings', label: 'Rendez-vous de préparation (au moins trois)' },
+  { key: 'assistant', label: 'Assistante présente le jour J' },
+  { key: 'commission', label: 'Aucune commission sur les prestataires' }
+];
+---
+<section class='tr-widget' aria-labelledby='tr-title' data-tr-widget>
+  <p class='tr-widget__eyebrow'>Outil</p>
+  <p class='tr-widget__title' id='tr-title'>Comparez deux devis de wedding planner à Tours, mensualités comprises</p>
+  <p class='tr-widget__intro'>
+    À Tours, les prix affichés ne reposent pas sur la même base : HT ou TTC non précisé, et certaines agences de Touraine annoncent des mensualités plutôt qu’un forfait. Saisissez deux devis pour les ramener à un total TTC et voir ce que chacun laisse de côté.
+  </p>
+
+  <form class='tr-widget__form' novalidate>
+    <fieldset class='tr-widget__fieldset'>
+      <legend>Formule concernée</legend>
+      <label class='tr-widget__choice'><input type='radio' name='tr-formula' value='coordination' checked />Coordination du jour J</label>
+      <label class='tr-widget__choice'><input type='radio' name='tr-formula' value='partielle' />Organisation partielle</label>
+      <label class='tr-widget__choice'><input type='radio' name='tr-formula' value='complete' />Organisation complète</label>
+    </fieldset>
+
+    {quotes.map((q) => (
+      <fieldset class='tr-widget__quote'>
+        <legend>{q.label}</legend>
+        <div class='tr-widget__field'>
+          <label for={`tr-${q.id}-name`}>Agence (facultatif)</label>
+          <input id={`tr-${q.id}-name`} type='text' maxlength='60' autocomplete='off' placeholder='Nom de l’agence' />
+        </div>
+        <div class='tr-widget__field'>
+          <label for={`tr-${q.id}-mode`}>Le montant est</label>
+          <select id={`tr-${q.id}-mode`}>
+            <option value='total'>Un total</option>
+            <option value='monthly'>Une mensualité</option>
+          </select>
+        </div>
+        <div class='tr-widget__field'>
+          <label for={`tr-${q.id}-amount`}>Montant en euros</label>
+          <input id={`tr-${q.id}-amount`} type='number' inputmode='numeric' min='0' max='50000' step='10' placeholder='2 000' />
+        </div>
+        <div class='tr-widget__field' id={`tr-${q.id}-months-wrap`} hidden>
+          <label for={`tr-${q.id}-months`}>Durée du paiement (en mois)</label>
+          <input id={`tr-${q.id}-months`} type='number' inputmode='numeric' min='1' max='60' step='1' value='12' />
+        </div>
+        <div class='tr-widget__field'>
+          <label for={`tr-${q.id}-tax`}>Base du montant</label>
+          <select id={`tr-${q.id}-tax`}>
+            <option value='ttc'>TTC</option>
+            <option value='ht'>HT (TVA 20 % ajoutée)</option>
+            <option value='franchise'>TVA non applicable</option>
+          </select>
+        </div>
+        <fieldset class='tr-widget__checks'>
+          <legend>Ce que le devis inclut</legend>
+          {items.map((item) => (
+            <label class='tr-widget__check'>
+              <input type='checkbox' name={`tr-${q.id}-inc`} value={item.key} data-label={item.label} />{item.label}
+            </label>
+          ))}
+        </fieldset>
+      </fieldset>
+    ))}
+  </form>
+
+  <ul class='tr-widget__list' data-list aria-live='polite' hidden></ul>
+  <p class='tr-widget__diff' data-diff aria-live='polite' hidden></p>
+  <p class='tr-widget__side' data-side></p>
+
+  <p class='tr-widget__note'>
+    Fourchettes : enquête Planners.fr auprès de 125 professionnels, en TTC. Repères tourangeaux relevés le 30 décembre 2026 sur les sites des agences et sur Mariages.net. La conversion HT vers TTC applique une TVA de 20 %. Ces repères sont indicatifs : ils ne jugent pas la qualité d’une agence et ne remplacent pas un devis.
+  </p>
+</section>
+
+<style>
+.tr-widget{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.tr-widget__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.tr-widget__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.tr-widget__intro{margin:0 0 22px;max-width:660px;color:var(--muted)}
+.tr-widget__form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-bottom:12px}
+.tr-widget__fieldset{grid-column:1 / -1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;padding:0;border:0}
+.tr-widget__fieldset legend,.tr-widget__checks legend{grid-column:1 / -1;margin-bottom:8px;padding:0;font-size:.85rem;font-weight:700;color:var(--forest)}
+.tr-widget__choice{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-weight:600;cursor:pointer}
+.tr-widget__choice input{width:20px;height:20px;accent-color:var(--forest)}
+.tr-widget__quote{display:flex;flex-direction:column;gap:12px;min-width:0;margin:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tr-widget__quote>legend{padding:0 6px;font-weight:800;color:var(--ink)}
+.tr-widget__field{display:flex;flex-direction:column;gap:6px}
+.tr-widget__field[hidden]{display:none}
+.tr-widget__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.tr-widget__field input,.tr-widget__field select{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.tr-widget__checks{display:grid;gap:6px;margin:0;padding:0;border:0}
+.tr-widget__check{display:flex;align-items:center;gap:10px;min-height:36px;color:var(--ink);font-size:.92rem;cursor:pointer}
+.tr-widget__check input{width:18px;height:18px;accent-color:var(--forest)}
+.tr-widget__field input:focus-visible,.tr-widget__field select:focus-visible,.tr-widget__choice:focus-within,.tr-widget__check:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.tr-widget__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.tr-widget__item{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.tr-widget__who{margin:0;font-weight:800;color:var(--ink)}
+.tr-widget__amount{margin:0;font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:var(--forest)}
+.tr-widget__what{margin:0;color:var(--muted);font-size:.9rem}
+.tr-widget__badge{align-self:flex-start;margin:0;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800}
+.tr-widget__badge--in{background:var(--forest);color:#fff}
+.tr-widget__badge--out{background:#f3e3c3;color:#6b4a0a}
+.tr-widget__diff{margin:14px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600;line-height:1.5}
+.tr-widget__side{margin:14px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);line-height:1.5}
+.tr-widget__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.tr-widget__list[hidden],.tr-widget__diff[hidden]{display:none}
+@media(max-width:700px){.tr-widget{padding:22px 18px}.tr-widget__form,.tr-widget__fieldset,.tr-widget__list{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<script>
+  type Key = 'coordination' | 'partielle' | 'complete';
+  type Range = { label: string; min: number; max: number; mean: number; side: string };
+
+  const RANGES: Record<Key, Range> = {
+    coordination: {
+      label: 'coordination du jour J',
+      min: 1300,
+      max: 3050,
+      mean: 1750,
+      side: 'Repère tourangeau : Ma Demoiselle Planner affiche l’organisation du jour J dès 1 300 € (HT ou TTC non précisé). Les quatre autres agences de la sélection travaillent sur devis.'
+    },
+    partielle: {
+      label: 'organisation partielle',
+      min: 1500,
+      max: 4700,
+      mean: 2500,
+      side: 'Repère tourangeau : Ma Demoiselle Planner affiche l’organisation partielle dès 2 000 € (HT ou TTC non précisé). Mariages.net Tours : prix moyen de 1 887 €, coût le plus habituel de 970 € à 2 480 €.'
+    },
+    complete: {
+      label: 'organisation complète',
+      min: 3050,
+      max: 6050,
+      mean: 4250,
+      side: 'Repère tourangeau : Ma Demoiselle Planner affiche l’organisation de A à Z dès 3 500 € (HT ou TTC non précisé). Les quatre autres agences de la sélection travaillent sur devis.'
+    }
+  };
+
+  const fmt = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  const IDS = ['a', 'b'] as const;
+  const TAX_LABELS: Record<string, string> = { ttc: 'TTC', ht: 'HT', franchise: 'sans TVA' };
+
+  const root = document.querySelector<HTMLElement>('[data-tr-widget]');
+
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const listEl = root.querySelector<HTMLElement>('[data-list]')!;
+    const diffEl = root.querySelector<HTMLElement>('[data-diff]')!;
+    const sideEl = root.querySelector<HTMLElement>('[data-side]')!;
+
+    const fields = (id: string) => ({
+      name: root.querySelector<HTMLInputElement>(`#tr-${id}-name`)!,
+      mode: root.querySelector<HTMLSelectElement>(`#tr-${id}-mode`)!,
+      amount: root.querySelector<HTMLInputElement>(`#tr-${id}-amount`)!,
+      months: root.querySelector<HTMLInputElement>(`#tr-${id}-months`)!,
+      monthsWrap: root.querySelector<HTMLElement>(`#tr-${id}-months-wrap`)!,
+      tax: root.querySelector<HTMLSelectElement>(`#tr-${id}-tax`)!,
+      checks: Array.from(root.querySelectorAll<HTMLInputElement>(`input[name="tr-${id}-inc"]`))
+    });
+
+    const line = (tag: string, className: string, text: string) => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+
+    const selectedKey = () =>
+      (form.querySelector<HTMLInputElement>('input[name="tr-formula"]:checked')?.value ?? 'coordination') as Key;
+
+    const compute = () => {
+      const range = RANGES[selectedKey()];
+      sideEl.textContent = range.side;
+
+      const results = IDS.map((id, index) => {
+        const f = fields(id);
+        const monthly = f.mode.value === 'monthly';
+        f.monthsWrap.hidden = !monthly;
+
+        const raw = Number(f.amount.value);
+        if (!f.amount.value || !Number.isFinite(raw) || raw <= 0) return null;
+
+        const months = Math.round(Number(f.months.value));
+        if (monthly && (!Number.isFinite(months) || months < 1 || months > 60)) return null;
+
+        const base = monthly ? raw * months : raw;
+        const ttc = f.tax.value === 'ht' ? Math.round(base * 1.2) : Math.round(base);
+        const taxLabel = TAX_LABELS[f.tax.value] ?? 'TTC';
+        const detail = monthly ? `${fmt.format(raw)} par mois pendant ${months} mois, soit ${fmt.format(Math.round(base))} ${taxLabel}.` : '';
+        const included = f.checks.filter((c) => c.checked).map((c) => c.dataset.label ?? c.value);
+        const missing = f.checks.filter((c) => !c.checked).map((c) => c.dataset.label ?? c.value);
+        const name = f.name.value.trim() || `Devis ${index === 0 ? 'A' : 'B'}`;
+        return { name, ttc, detail, included, missing, total: f.checks.length };
+      });
+
+      const valid = results.filter((r): r is NonNullable<typeof r> => r !== null);
+      listEl.hidden = valid.length === 0;
+      diffEl.hidden = valid.length < 2;
+
+      listEl.replaceChildren(
+        ...valid.map((r) => {
+          const inside = r.ttc >= range.min && r.ttc <= range.max;
+          const position = r.ttc < range.min ? 'Sous la fourchette' : r.ttc > range.max ? 'Au-dessus de la fourchette' : 'Dans la fourchette';
+          const li = document.createElement('li');
+          li.className = 'tr-widget__item';
+          li.append(
+            line('p', 'tr-widget__who', r.name),
+            line('p', 'tr-widget__amount', `${fmt.format(r.ttc)} TTC`),
+            line('p', 'tr-widget__badge ' + (inside ? 'tr-widget__badge--in' : 'tr-widget__badge--out'), `${position} Planners.fr`),
+            line('p', 'tr-widget__what', `Fourchette ${range.label} : ${fmt.format(range.min)} à ${fmt.format(range.max)} TTC, moyenne ${fmt.format(range.mean)}.`),
+            line('p', 'tr-widget__what', `Inclus : ${r.included.length} élément(s) sur ${r.total}.`),
+            line(
+              'p',
+              'tr-widget__what',
+              r.missing.length ? `Non inclus ou non précisé : ${r.missing.join(', ').toLowerCase()}.` : 'Tous les éléments de la liste sont inclus.'
+            )
+          );
+          if (r.detail) li.insertBefore(line('p', 'tr-widget__what', r.detail), li.children[2]);
+          return li;
+        })
+      );
+
+      if (valid.length === 2) {
+        const [first, second] = valid;
+        const higher = first.ttc >= second.ttc ? first : second;
+        const lower = higher === first ? second : first;
+        const gap = higher.ttc - lower.ttc;
+        const more = first.included.length === second.included.length ? null : first.included.length > second.included.length ? first : second;
+        const gapText = gap === 0 ? 'Les deux devis ont le même montant TTC.' : `${higher.name} est plus élevé de ${fmt.format(gap)} TTC que ${lower.name}.`;
+        const scopeText = more
+          ? ` ${more.name} inclut ${Math.abs(first.included.length - second.included.length)} élément(s) de plus : l’écart ne se lit pas seul.`
+          : ' Le nombre d’éléments inclus est identique : vérifiez tout de même leur contenu exact.';
+        diffEl.textContent = gapText + scopeText;
+      }
+    };
+
+    form.addEventListener('input', compute);
+    form.addEventListener('change', compute);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    compute();
+  }
+</script>

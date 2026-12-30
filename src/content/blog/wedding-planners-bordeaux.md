@@ -2,7 +2,7 @@
 title: "Wedding planner Bordeaux : 5 profils, tarifs et missions"
 description: "Comparez cinq wedding planners à Bordeaux : missions, prix affichés, zone d’intervention en Gironde et avis. Relevé le 27 décembre 2026."
 pubDate: 2026-12-27
-updatedDate: 2026-12-27
+updatedDate: 2026-12-30
 category: "organisation-accompagnement"
 tags: [wedding planner Bordeaux, wedding planner Gironde, organisatrice de mariage Bordeaux, coordination jour J]
 draft: false
@@ -93,7 +93,7 @@ Le saviez-vous ? Selon l’enquête Planners.fr menée auprès de 125 profession
 
 Du côté des annuaires, la page Mariages.net de Bordeaux affiche un prix le plus bas de 943 €, un coût le plus habituel de 1 500 € à 3 200 €, un prix moyen de 2 413 € et un maximum de 3 891 €, à partir des opinions de couples. Ces chiffres ne distinguent pas les formules, ce qui peut expliquer qu’ils tombent entre la coordination et l’organisation complète. Ils ressemblent d’ailleurs à ce qu’on observe ailleurs en France, où le [prix d’un wedding planner](/blog/prix-wedding-planner/) varie surtout selon la formule choisie, et pas tant selon la ville.
 
-Si vous hésitez avec la Loire, les ordres de grandeur sont proches : les agences affichent des coordinations autour de 1 200 à 2 300 € dans nos [wedding planners à Nantes](/blog/wedding-planners-nantes/) et de 1 300 à 1 750 € chez les [wedding planners à Angers](/blog/wedding-planners-angers/). Reste à replacer ces honoraires dans votre [budget des prestataires](/blog/budget-prestataires-mariage/), puisque le lieu, le traiteur et le reste se règlent à part.
+Si vous hésitez avec la Loire, les ordres de grandeur sont proches : les agences affichent des coordinations autour de 1 200 à 2 300 € dans nos [wedding planners à Nantes](/blog/wedding-planners-nantes/) et de 1 300 à 1 750 € chez les [wedding planners à Angers](/blog/wedding-planners-angers/). Pour élargir la comparaison, voyez aussi les [wedding planners à Toulouse](/blog/wedding-planners-toulouse/), côté Occitanie, et les [wedding planners à Tours](/blog/wedding-planners-tours/), en Touraine. Reste à replacer ces honoraires dans votre [budget des prestataires](/blog/budget-prestataires-mariage/), puisque le lieu, le traiteur et le reste se règlent à part.
 
 ## Gironde, Arcachon et Dordogne : jusqu’où vont-elles ?
 

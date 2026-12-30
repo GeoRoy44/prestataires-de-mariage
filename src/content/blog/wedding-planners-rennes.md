@@ -2,7 +2,7 @@
 title: "Wedding planner Rennes : 5 profils, tarifs et missions"
 description: "Comparez cinq wedding planners à Rennes : missions, prix affichés, zone d’intervention en Ille-et-Vilaine et avis. Relevé le 28 décembre 2026."
 pubDate: 2026-12-28
-updatedDate: 2026-12-28
+updatedDate: 2026-12-30
 category: "organisation-accompagnement"
 tags: [wedding planner Rennes, wedding planner Ille-et-Vilaine, organisatrice de mariage Rennes, coordination jour J]
 draft: false
@@ -14,7 +14,7 @@ comparison:
   rows:
     - name: "EF Agency (ex-Esprit Fête)"
       scope: "[Quatre formules : « Coup de pouce » (coordination du jour J), « Premium », « Gold » et « Inclusive »](https://esprit-fete.com/wedding-planner-rennes/)."
-      detail: "[Laillé ; Ille-et-Vilaine, Bretagne et Grand Ouest ; deux wedding planners du vendredi au dimanche en « Inclusive »](https://esprit-fete.com/wedding-planner-rennes/)."
+      detail: "[Laillié ; Ille-et-Vilaine, Bretagne et Grand Ouest ; deux wedding planners du vendredi au dimanche en « Inclusive »](https://esprit-fete.com/wedding-planner-rennes/)."
       price: "Non publié sur la page consultée."
       reviews: "Note et nombre d’avis non relevés."
     - name: "Le Temps des Amours"
@@ -49,7 +49,7 @@ Les cinq fiches suivent l’ordre alphabétique.
 
 ### EF Agency (ex-Esprit Fête)
 
-Installée à Laillé, dans l’agglomération rennaise, l’agence accompagne des mariages depuis 2011 en Ille-et-Vilaine, en Bretagne et dans le Grand Ouest. Elle propose quatre formules : « Coup de pouce » pour déléguer la coordination du jour J, « Premium », « Gold », qui ajoute le montage de la décoration (centre de table, table test, installation de la salle), et « Inclusive », avec deux wedding planners présentes du vendredi au dimanche. Aucun prix n’est publié sur la page consultée.
+Installée à Laillié, dans l’agglomération rennaise, l’agence accompagne des mariages depuis 2011 en Ille-et-Vilaine, en Bretagne et dans le Grand Ouest. Elle propose quatre formules : « Coup de pouce » pour déléguer la coordination du jour J, « Premium », « Gold », qui ajoute le montage de la décoration (centre de table, table test, installation de la salle), et « Inclusive », avec deux wedding planners présentes du vendredi au dimanche. Aucun prix n’est publié sur la page consultée.
 
 Source : [EF Agency](https://esprit-fete.com/wedding-planner-rennes/), page consultée le 28 décembre 2026.
 
@@ -97,11 +97,11 @@ Le saviez-vous ? Selon l’enquête Planners.fr menée auprès de 125 profession
 
 Du côté des annuaires, la page Mariages.net de Rennes affiche un prix le plus bas de 805 €, un coût le plus habituel de 1 100 € à 2 700 €, un prix moyen de 2 041 € et un maximum de 3 841 €, à partir des opinions de couples. Ces chiffres ne distinguent pas les formules. Les fiches de l’annuaire indiquent aussi des « à partir de » : 1 000 € pour Toujours Oui, 1 050 € pour Save the Date et 1 500 € pour Petits Points de Tout. Ils sont inférieurs aux montants publiés sur le site de Petits Points de Tout, ce qui rappelle qu’un « à partir de » d’annuaire désigne souvent la prestation la plus légère. Le prix moyen rennais reste proche de celui de Toulouse (2 129 €), d’Angers (2 175 €) et de Bordeaux (2 413 €) : le [prix d’un wedding planner](/blog/prix-wedding-planner/) varie surtout selon la formule, et pas tant selon la ville.
 
-Pour comparer avec d’autres grandes villes, voyez les [wedding planners à Nantes](/blog/wedding-planners-nantes/), où plusieurs agences publient leurs grilles, ou les [wedding planners à Toulouse](/blog/wedding-planners-toulouse/) et [à Bordeaux](/blog/wedding-planners-bordeaux/), où une seule agence affiche un tarif de départ sur son site. Reste à replacer ces honoraires dans votre [budget des prestataires](/blog/budget-prestataires-mariage/), puisque le lieu, le traiteur et le reste se règlent à part, tout comme les achats de matériel, de fleurs et d’hébergements que Petits Points de Tout exclut de son tarif.
+Pour comparer avec d’autres grandes villes, voyez les [wedding planners à Nantes](/blog/wedding-planners-nantes/), où plusieurs agences publient leurs grilles, ou les [wedding planners à Toulouse](/blog/wedding-planners-toulouse/) et [à Bordeaux](/blog/wedding-planners-bordeaux/), où une seule agence affiche un tarif de départ sur son site. Même constat en Touraine avec les [wedding planners à Tours](/blog/wedding-planners-tours/), où une seule agence sur cinq publie ses prix. Reste à replacer ces honoraires dans votre [budget des prestataires](/blog/budget-prestataires-mariage/), puisque le lieu, le traiteur et le reste se règlent à part, tout comme les achats de matériel, de fleurs et d’hébergements que Petits Points de Tout exclut de son tarif.
 
 ## Ille-et-Vilaine, Bretagne : jusqu’où vont-elles ?
 
-Pour trouver une wedding planner en Bretagne, Rennes n’est souvent que le point de départ, et la plupart des agences sont installées en périphérie : Pleumeleuc pour Save the Date, Laillé pour EF Agency, Bréal-sous-Montfort pour Le Temps des Amours. Ce n’est pas un handicap si votre mariage se tient dans le département, mais la distance compte dès que la réception s’éloigne du bassin rennais.
+Pour trouver une wedding planner en Bretagne, Rennes n’est souvent que le point de départ, et la plupart des agences sont installées en périphérie : Pleumeleuc pour Save the Date, Laillié pour EF Agency, Bréal-sous-Montfort pour Le Temps des Amours. Ce n’est pas un handicap si votre mariage se tient dans le département, mais la distance compte dès que la réception s’éloigne du bassin rennais.
 
 Les zones annoncées varient. EF Agency se présente comme une agence d’Ille-et-Vilaine, de Bretagne et du Grand Ouest. Save the Date indique sur sa fiche Google intervenir en Ille-et-Vilaine, dans les Côtes-d’Armor, le Finistère et le Morbihan. Petits Points de Tout couvre la Bretagne, la Normandie et les Pays de la Loire, avec des frais kilométriques calculés au départ de Rennes ou de Concarneau. Le Temps des Amours se dit basée près de Rennes et active en Ille-et-Vilaine, et Toujours Oui se présente comme une agence de la région rennaise.
 

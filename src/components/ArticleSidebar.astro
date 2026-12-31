@@ -4,7 +4,7 @@ const { headings = [] } = Astro.props;
 const items = headings.filter((h) => h.depth === 2);
 ---
 <aside class="article-sidebar" aria-label="Aide à la lecture">
-  {items.length >= 2 && (
+  {items.length >= 1 && (
     <nav class="sidebar-card sidebar-toc" aria-label="Sommaire">
       <p class="sidebar-label sidebar-toc__title">Sommaire</p>
       <ol class="sidebar-toc__list">

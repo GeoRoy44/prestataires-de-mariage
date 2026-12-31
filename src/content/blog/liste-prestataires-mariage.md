@@ -68,7 +68,7 @@ Vous tenez à une date d’été ? L’[Insee](https://www.insee.fr/fr/metadonne
 
 Cotton Bird conseille de chercher votre photographe au moins neuf mois avant le mariage ([Cotton Bird](https://www.cottonbird.fr/mariage/organisation/budget/prix-photographe-mariage)). LiveTonight recommande de contacter les DJs dès que la date et le lieu sont fixés, surtout pour un samedi entre mai et septembre ([LiveTonight](https://www.livetonight.fr/tarifs-dj-mariage)). Ces repères viennent de professionnels du secteur ; ils ne garantissent aucune disponibilité.
 
-Pour la musique, le lieu donne le cadre : heure de fin, limiteur de son éventuel, accès pour le matériel. Demandez ces informations avant de comparer deux DJs ou deux groupes.
+Pour la musique, le lieu donne le cadre : heure de fin, limiteur de son éventuel, accès pour le matériel. Demandez ces informations avant de comparer deux DJs ou deux groupes. Pour comparer des profils près de chez vous, voyez nos sélections de [DJ de mariage à Nantes](/blog/dj-mariage-nantes/) et de [DJ de mariage à Angers](/blog/dj-mariage-angers/).
 
 ## Fleurs, décoration, cérémonie et beauté selon votre projet
 

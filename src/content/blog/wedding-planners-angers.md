@@ -101,7 +101,7 @@ Bon à savoir : sans précision écrite, une somme versée d’avance à un prof
 
 Modèle de message : « Bonjour, nous nous marions le [date] à [lieu de cérémonie], avec une réception à [lieu de réception], pour environ [nombre] invités. Pouvez-vous nous envoyer un devis pour [organisation complète ou coordination du jour J], avec les frais de déplacement, l’heure de fin de présence et la nature du versement à la réservation ? »
 
-Pour préparer votre sélection, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou, côté Loire-Atlantique, les [wedding planners à Nantes](/blog/wedding-planners-nantes/). Si votre réception se tient en Touraine, comparez aussi les [wedding planners à Tours](/blog/wedding-planners-tours/). Pour comparer avec une grande ville du Sud-Ouest, voyez les [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/).
+Pour préparer votre sélection, consultez la [liste des prestataires de mariage](/blog/liste-prestataires-mariage/) ou, côté Loire-Atlantique, les [wedding planners à Nantes](/blog/wedding-planners-nantes/). Si votre réception se tient en Touraine, comparez aussi les [wedding planners à Tours](/blog/wedding-planners-tours/). Pour comparer avec une grande ville du Sud-Ouest, voyez les [wedding planners à Bordeaux](/blog/wedding-planners-bordeaux/). Pour la musique de la soirée, comparez nos [DJ de mariage à Angers](/blog/dj-mariage-angers/).
 
 ## FAQ : wedding planner à Angers
 

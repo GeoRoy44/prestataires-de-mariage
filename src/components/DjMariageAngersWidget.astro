@@ -1,0 +1,254 @@
+---
+const quotes = [
+  { id: 'a', label: 'Devis A' },
+  { id: 'b', label: 'Devis B' }
+];
+const items = [
+  { key: 'setup', label: 'Installation et démontage inclus' },
+  { key: 'lights', label: 'Éclairage de piste inclus' },
+  { key: 'mics', label: 'Micros sans fil inclus' },
+  { key: 'meeting', label: 'Rendez-vous de préparation' },
+  { key: 'timeline', label: 'Conducteur de soirée' },
+  { key: 'backup', label: 'Matériel de secours' }
+];
+---
+<section class='dj-widget' aria-labelledby='dj-title' data-dj-widget>
+  <p class='dj-widget__eyebrow'>Outil</p>
+  <p class='dj-widget__title' id='dj-title'>Comparez deux devis de DJ mariage à Angers à durée égale</p>
+  <p class='dj-widget__intro'>
+    Un forfait de base bas peut cacher des heures supplémentaires, une sonorisation du cocktail en option ou un déplacement facturé. Indiquez votre soirée, puis saisissez deux devis : le total est recalculé sur le même périmètre.
+  </p>
+
+  <form class='dj-widget__form' novalidate>
+    <fieldset class='dj-widget__scope'>
+      <legend>Votre soirée</legend>
+      <div class='dj-widget__field'>
+        <label for='dj-hours'>Durée d’animation souhaitée (en heures)</label>
+        <input id='dj-hours' type='number' inputmode='numeric' min='1' max='16' step='1' value='4' />
+      </div>
+      <div class='dj-widget__needs'>
+        <label class='dj-widget__check'><input type='checkbox' id='dj-need-cocktail' />Sonoriser le cocktail</label>
+        <label class='dj-widget__check'><input type='checkbox' id='dj-need-ceremony' />Sonoriser la cérémonie laïque</label>
+        <label class='dj-widget__check'><input type='checkbox' id='dj-need-travel' />Prévoir un déplacement hors de la zone du DJ</label>
+      </div>
+    </fieldset>
+
+    {quotes.map((q) => (
+      <fieldset class='dj-widget__quote'>
+        <legend>{q.label}</legend>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-name`}>DJ (facultatif)</label>
+          <input id={`dj-${q.id}-name`} type='text' maxlength='60' autocomplete='off' placeholder='Nom du DJ' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-base`}>Forfait de base (en euros)</label>
+          <input id={`dj-${q.id}-base`} type='number' inputmode='numeric' min='0' max='20000' step='10' placeholder='1 300' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-included`}>Heures comprises dans le forfait</label>
+          <input id={`dj-${q.id}-included`} type='number' inputmode='numeric' min='1' max='16' step='1' placeholder='2' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-extra`}>Prix d’une heure supplémentaire (en euros)</label>
+          <input id={`dj-${q.id}-extra`} type='number' inputmode='numeric' min='0' max='2000' step='10' placeholder='150' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-cocktail`}>Sonorisation du cocktail (0 si incluse)</label>
+          <input id={`dj-${q.id}-cocktail`} type='number' inputmode='numeric' min='0' max='5000' step='10' placeholder='100' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-ceremony`}>Sonorisation de la cérémonie (0 si incluse)</label>
+          <input id={`dj-${q.id}-ceremony`} type='number' inputmode='numeric' min='0' max='5000' step='10' placeholder='120' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-travel`}>Déplacement (0 si inclus)</label>
+          <input id={`dj-${q.id}-travel`} type='number' inputmode='numeric' min='0' max='5000' step='10' placeholder='0' />
+        </div>
+        <div class='dj-widget__field'>
+          <label for={`dj-${q.id}-tax`}>Base des montants</label>
+          <select id={`dj-${q.id}-tax`}>
+            <option value='ttc'>TTC</option>
+            <option value='ht'>HT (TVA 20 % ajoutée)</option>
+            <option value='franchise'>TVA non applicable</option>
+          </select>
+        </div>
+        <fieldset class='dj-widget__checks'>
+          <legend>Ce que le devis précise</legend>
+          {items.map((item) => (
+            <label class='dj-widget__check'>
+              <input type='checkbox' name={`dj-${q.id}-inc`} value={item.key} data-label={item.label} />{item.label}
+            </label>
+          ))}
+        </fieldset>
+      </fieldset>
+    ))}
+  </form>
+
+  <ul class='dj-widget__list' data-list aria-live='polite' hidden></ul>
+  <p class='dj-widget__diff' data-diff aria-live='polite' hidden></p>
+  <p class='dj-widget__side'>
+    Repères relevés le 31 décembre 2026 : Dj's For You affiche un mariage d’après-midi dès 1 200 € selon la période ; les fiches DJ du Maine-et-Loire sur Mariages.net affichent des « à partir de » de 390 € à 2 750 € ; LiveTonight cite 1 200 € en moyenne, de 400 à 3 500 €.
+  </p>
+
+  <p class='dj-widget__note'>
+    La fourchette de 400 à 3 500 € et la moyenne de 1 200 € viennent de LiveTonight, à partir de ses propres réservations : elles ne représentent ni toute la France ni Angers. L’heure supplémentaire est comptée par heure entamée. La conversion HT vers TTC applique une TVA de 20 %. Ces repères sont indicatifs : ils ne jugent pas la qualité d’un DJ et ne remplacent pas un devis.
+  </p>
+</section>
+
+<style is:global>
+.dj-widget{max-width:880px;margin:0 0 40px;padding:28px 32px;border:1px solid var(--line);border-left:6px solid var(--forest);border-radius:12px;background:var(--surface)}
+.dj-widget__eyebrow{margin:0 0 6px;color:var(--gold-dark);font-size:.76rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.dj-widget__title{margin:0 0 10px;font-family:'DM Serif Display',Georgia,serif;font-size:1.65rem;line-height:1.2;color:var(--ink)}
+.dj-widget__intro{margin:0 0 22px;max-width:660px;color:var(--muted)}
+.dj-widget__form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin-bottom:12px}
+.dj-widget__scope{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:0;padding:0;border:0}
+.dj-widget__scope legend,.dj-widget__checks legend{grid-column:1 / -1;margin-bottom:8px;padding:0;font-size:.85rem;font-weight:700;color:var(--forest)}
+.dj-widget__needs{display:grid;gap:6px}
+.dj-widget__quote{display:flex;flex-direction:column;gap:12px;min-width:0;margin:0;padding:16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.dj-widget__quote>legend{padding:0 6px;font-weight:800;color:var(--ink)}
+.dj-widget__field{display:flex;flex-direction:column;gap:6px}
+.dj-widget__field label{font-size:.85rem;font-weight:700;color:var(--forest)}
+.dj-widget__field input,.dj-widget__field select{min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.dj-widget__checks{display:grid;gap:6px;margin:0;padding:0;border:0}
+.dj-widget__check{display:flex;align-items:center;gap:10px;min-height:36px;color:var(--ink);font-size:.92rem;cursor:pointer}
+.dj-widget__check input{width:18px;height:18px;accent-color:var(--forest)}
+.dj-widget__field input:focus-visible,.dj-widget__field select:focus-visible,.dj-widget__check:focus-within{outline:3px solid var(--gold);outline-offset:2px}
+.dj-widget__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.dj-widget__item{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.dj-widget__who{margin:0;font-weight:800;color:var(--ink)}
+.dj-widget__amount{margin:0;font-family:'DM Serif Display',Georgia,serif;font-size:1.5rem;color:var(--forest)}
+.dj-widget__what{margin:0;color:var(--muted);font-size:.9rem}
+.dj-widget__warn{margin:0;color:#6b4a0a;font-size:.88rem;font-weight:600}
+.dj-widget__badge{align-self:flex-start;margin:0;padding:4px 10px;border-radius:999px;font-size:.78rem;font-weight:800}
+.dj-widget__badge--in{background:var(--forest);color:#fff}
+.dj-widget__badge--out{background:#f3e3c3;color:#6b4a0a}
+.dj-widget__diff{margin:14px 0 0;padding:12px 16px;border-radius:10px;background:var(--forest);color:#fff;font-weight:600;line-height:1.5}
+.dj-widget__side{margin:14px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);line-height:1.5}
+.dj-widget__note{margin:18px 0 0;color:var(--muted);font-size:.85rem;line-height:1.6}
+.dj-widget__list[hidden],.dj-widget__diff[hidden]{display:none}
+@media(max-width:700px){.dj-widget{padding:22px 18px}.dj-widget__form,.dj-widget__scope,.dj-widget__list{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<script>
+  const REF = { low: 400, high: 3500, mean: 1200 };
+  const IDS = ['a', 'b'] as const;
+  const fmt = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+
+  const root = document.querySelector<HTMLElement>('[data-dj-widget]');
+
+  if (root) {
+    const form = root.querySelector<HTMLFormElement>('form')!;
+    const listEl = root.querySelector<HTMLElement>('[data-list]')!;
+    const diffEl = root.querySelector<HTMLElement>('[data-diff]')!;
+    const hoursEl = root.querySelector<HTMLInputElement>('#dj-hours')!;
+    const needCocktail = root.querySelector<HTMLInputElement>('#dj-need-cocktail')!;
+    const needCeremony = root.querySelector<HTMLInputElement>('#dj-need-ceremony')!;
+    const needTravel = root.querySelector<HTMLInputElement>('#dj-need-travel')!;
+
+    const num = (el: HTMLInputElement): number | null => {
+      if (el.value === '') return null;
+      const v = Number(el.value);
+      return Number.isFinite(v) && v >= 0 ? v : null;
+    };
+
+    const fields = (id: string) => ({
+      name: root.querySelector<HTMLInputElement>(`#dj-${id}-name`)!,
+      base: root.querySelector<HTMLInputElement>(`#dj-${id}-base`)!,
+      included: root.querySelector<HTMLInputElement>(`#dj-${id}-included`)!,
+      extra: root.querySelector<HTMLInputElement>(`#dj-${id}-extra`)!,
+      cocktail: root.querySelector<HTMLInputElement>(`#dj-${id}-cocktail`)!,
+      ceremony: root.querySelector<HTMLInputElement>(`#dj-${id}-ceremony`)!,
+      travel: root.querySelector<HTMLInputElement>(`#dj-${id}-travel`)!,
+      tax: root.querySelector<HTMLSelectElement>(`#dj-${id}-tax`)!,
+      checks: Array.from(root.querySelectorAll<HTMLInputElement>(`input[name="dj-${id}-inc"]`))
+    });
+
+    const line = (tag: string, className: string, text: string) => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+
+    const compute = () => {
+      const hours = num(hoursEl);
+
+      const results = IDS.map((id, index) => {
+        const f = fields(id);
+        const base = num(f.base);
+        const included = num(f.included);
+        if (hours === null || hours < 1 || base === null || base <= 0 || included === null || included < 1) return null;
+
+        const extraHours = Math.max(0, Math.ceil(hours - included));
+        const extraPrice = num(f.extra) ?? 0;
+        const cocktail = needCocktail.checked ? num(f.cocktail) ?? 0 : 0;
+        const ceremony = needCeremony.checked ? num(f.ceremony) ?? 0 : 0;
+        const travel = needTravel.checked ? num(f.travel) ?? 0 : 0;
+
+        const subtotal = base + extraHours * extraPrice + cocktail + ceremony + travel;
+        const ttc = f.tax.value === 'ht' ? Math.round(subtotal * 1.2) : Math.round(subtotal);
+
+        const parts = [`forfait ${fmt.format(base)}`];
+        if (extraHours > 0) parts.push(`${extraHours} h supplémentaire(s) × ${fmt.format(extraPrice)}`);
+        if (cocktail > 0) parts.push(`sono cocktail ${fmt.format(cocktail)}`);
+        if (ceremony > 0) parts.push(`sono cérémonie ${fmt.format(ceremony)}`);
+        if (travel > 0) parts.push(`déplacement ${fmt.format(travel)}`);
+
+        const assumed: string[] = [];
+        if (extraHours > 0 && f.extra.value === '') assumed.push('heure supplémentaire');
+        if (needCocktail.checked && f.cocktail.value === '') assumed.push('sonorisation du cocktail');
+        if (needCeremony.checked && f.ceremony.value === '') assumed.push('sonorisation de la cérémonie');
+        if (needTravel.checked && f.travel.value === '') assumed.push('déplacement');
+
+        const included_ = f.checks.filter((c) => c.checked).map((c) => c.dataset.label ?? c.value);
+        const missing = f.checks.filter((c) => !c.checked).map((c) => c.dataset.label ?? c.value);
+        const name = f.name.value.trim() || `Devis ${index === 0 ? 'A' : 'B'}`;
+        return { name, ttc, breakdown: parts.join(' + '), assumed, included: included_, missing, total: f.checks.length, taxHt: f.tax.value === 'ht' };
+      });
+
+      const valid = results.filter((r): r is NonNullable<typeof r> => r !== null);
+      listEl.hidden = valid.length === 0;
+      diffEl.hidden = valid.length < 2;
+
+      listEl.replaceChildren(
+        ...valid.map((r) => {
+          const inside = r.ttc >= REF.low && r.ttc <= REF.high;
+          const position = r.ttc < REF.low ? 'Sous la fourchette' : r.ttc > REF.high ? 'Au-dessus de la fourchette' : 'Dans la fourchette';
+          const li = document.createElement('li');
+          li.className = 'dj-widget__item';
+          li.append(
+            line('p', 'dj-widget__who', r.name),
+            line('p', 'dj-widget__amount', `${fmt.format(r.ttc)} ${r.taxHt ? 'TTC (TVA ajoutée)' : ''}`.trim()),
+            line('p', `dj-widget__badge ${inside ? 'dj-widget__badge--in' : 'dj-widget__badge--out'}`, `${position} LiveTonight`),
+            line('p', 'dj-widget__what', `Détail : ${r.breakdown}.`),
+            line('p', 'dj-widget__what', `Repère LiveTonight : ${fmt.format(REF.low)} à ${fmt.format(REF.high)}, moyenne ${fmt.format(REF.mean)}.`),
+            line('p', 'dj-widget__what', `Précisé dans le devis : ${r.included.length} élément(s) sur ${r.total}.`),
+            line('p', 'dj-widget__what', r.missing.length ? `Non précisé : ${r.missing.join(', ').toLowerCase()}.` : 'Tous les éléments de la liste sont précisés.')
+          );
+          if (r.assumed.length) {
+            li.append(line('p', 'dj-widget__warn', `Montant non renseigné, compté 0 € : ${r.assumed.join(', ')}.`));
+          }
+          return li;
+        })
+      );
+
+      if (valid.length === 2) {
+        const [first, second] = valid;
+        const higher = first.ttc >= second.ttc ? first : second;
+        const lower = higher === first ? second : first;
+        const gap = higher.ttc - lower.ttc;
+        const more = first.included.length === second.included.length ? null : first.included.length > second.included.length ? first : second;
+        const gapText = gap === 0 ? 'Les deux devis ont le même total sur ce périmètre.' : `${higher.name} est plus élevé de ${fmt.format(gap)} que ${lower.name} pour la même soirée.`;
+        const scopeText = more
+          ? ` ${more.name} précise ${Math.abs(first.included.length - second.included.length)} élément(s) de plus : l’écart ne se lit pas seul.`
+          : ' Le nombre d’éléments précisés est identique : vérifiez tout de même leur contenu exact.';
+        diffEl.textContent = gapText + scopeText;
+      }
+    };
+
+    form.addEventListener('input', compute);
+    form.addEventListener('change', compute);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    compute();
+  }
+</script>

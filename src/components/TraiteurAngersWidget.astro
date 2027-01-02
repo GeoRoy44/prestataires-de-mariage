@@ -1,0 +1,66 @@
+---
+const uid=`traiteur-${crypto.randomUUID()}`;
+const offers=[{key:'a',title:'Devis A'},{key:'b',title:'Devis B'}];
+const fields=[
+{key:'adult',label:'Menu adulte TTC, par personne',help:'Incluez le cocktail ici si son prix fait partie du menu.'},
+{key:'child',label:'Menu enfant TTC, par enfant',help:'Zéro si aucun enfant ne participe au repas.'},
+{key:'staff',label:'Personnel : supplément total TTC',help:'Zéro si le service est déjà compris.'},
+{key:'equipment',label:'Matériel : supplément total TTC',help:'Vaisselle, verrerie et mobilier non compris ailleurs.'},
+{key:'drinks',label:'Boissons : supplément total TTC',help:'Montant pour toute la réception, non par personne.'},
+{key:'travel',label:'Déplacement : supplément total TTC',help:'Ajoutez ici les frais de livraison distincts.'},
+{key:'other',label:'Autres frais TTC',help:'Repas prestataires, prolongation ou options non comptées ailleurs.'}
+];
+---
+<traiteur-comparator class="tc">
+<header class="tc__header"><p class="tc__eyebrow">Votre budget réception</p><h2 id="comparateur-devis-traiteur">Comparer vos deux devis traiteur</h2><p>Mêmes invités, mêmes prestations : regardez le total, pas seulement le prix du menu.</p></header>
+<form novalidate>
+<p class="tc__notice">Tous les montants sont en euros TTC. Une prestation déjà incluse reste à zéro dans les suppléments. Aucun tarif professionnel n’est prérempli.</p>
+<fieldset class="tc__guests"><legend>Vos invités au dîner</legend>
+<label for={`${uid}-adults`}>Adultes<input id={`${uid}-adults`} name="adults" type="number" min="1" max="10000" step="1" value="80" required/></label>
+<label for={`${uid}-children`}>Enfants<input id={`${uid}-children`} name="children" type="number" min="0" max="10000" step="1" value="0" required/></label></fieldset>
+<div class="tc__offers">{offers.map(offer=><fieldset class="tc__offer"><legend>{offer.title}</legend>{fields.map(field=>{const id=`${uid}-${offer.key}-${field.key}`;return <div class="tc__field"><label for={id}>{field.label}</label><input id={id} name={`${offer.key}-${field.key}`} type="number" min="0" max="10000000" step="0.01" inputmode="decimal" placeholder="0,00" required={field.key==='adult'} aria-describedby={`${id}-help`}/><small id={`${id}-help`}>{field.help}</small></div>;})}</fieldset>)}</div>
+<fieldset class="tc__checks"><legend>Avant de comparer</legend><label><input name="same-scope" type="checkbox" required/>Les deux devis couvrent les mêmes repas, les mêmes horaires et les mêmes prestations. Les boissons sont traitées de la même façon.</label></fieldset>
+<div class="tc__actions"><button type="submit">Comparer les totaux</button><button class="tc__reset" type="reset">Réinitialiser</button></div><p class="tc__error" role="alert" hidden></p>
+</form>
+<section class="tc__results" aria-live="polite" aria-atomic="true"><div class="tc__result-content" hidden><h3>Votre comparaison</h3><div class="tc__totals">{offers.map(offer=><div class="tc__total"><h4>{offer.title}</h4><p class="tc__amount" data-total={offer.key}></p><p data-average={offer.key}></p></div>)}</div><p class="tc__difference"></p><p class="tc__explanation">Le coût par adulte équivalent répartit le total, y compris les menus enfants et les frais fixes, sur le nombre d’adultes. Ce n’est pas le prix du menu adulte.</p><p>Le résultat compare uniquement les montants saisis. Vérifiez les exclusions et les conditions écrites avant de choisir.</p></div></section>
+<footer class="tc__footer"><a href="/blog/questions-poser-traiteur-mariage/">Les questions à poser au traiteur</a><a href="/blog/prix-traiteur-mariage/">Comprendre les prix des formules</a><p>Aucune donnée de ce formulaire n’est envoyée par le widget.</p></footer>
+<noscript><p class="tc__notice">Activez JavaScript pour calculer les totaux, ou additionnez les menus et suppléments manuellement.</p></noscript>
+</traiteur-comparator>
+<script>
+class TraiteurComparator extends HTMLElement {
+ connectedCallback(){
+  if(this.dataset.ready)return;
+  this.dataset.ready='true';
+  const form=this.querySelector<HTMLFormElement>('form')!;
+  const error=this.querySelector<HTMLParagraphElement>('.tc__error')!;
+  const results=this.querySelector<HTMLElement>('.tc__result-content')!;
+  const euro=new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'});
+  const input=(name:string)=>form.elements.namedItem(name) as HTMLInputElement;
+  const cents=(name:string)=>input(name).value===''?0:Math.round(Number(input(name).value)*100);
+  const amount=(value:number)=>euro.format(value/100);
+  const clear=()=>{results.hidden=true;error.hidden=true;error.textContent='';};
+  form.addEventListener('input',clear);
+  form.addEventListener('reset',clear);
+  form.addEventListener('submit',event=>{
+   event.preventDefault();clear();
+   if(!form.checkValidity()){error.textContent='Renseignez les effectifs et les deux prix des menus adultes, puis confirmez le périmètre. Utilisez des montants positifs ou nuls avec deux décimales au maximum.';error.hidden=false;form.reportValidity();return;}
+   const adults=Number(input('adults').value);
+   const children=Number(input('children').value);
+   const totals:Record<string,number>={};
+   for(const key of ['a','b']){
+    const fixed=['staff','equipment','drinks','travel','other'].reduce((sum,field)=>sum+cents(`${key}-${field}`),0);
+    totals[key]=adults*cents(`${key}-adult`)+children*cents(`${key}-child`)+fixed;
+    this.querySelector(`[data-total="${key}"]`)!.textContent=`${amount(totals[key])} TTC`;
+    this.querySelector(`[data-average="${key}"]`)!.textContent=`${amount(Math.round(totals[key]/adults))} par adulte équivalent`;
+   }
+   const difference=Math.abs(totals.a-totals.b);
+   this.querySelector('.tc__difference')!.textContent=difference===0?'Les deux totaux sont identiques pour les montants renseignés.':`Le devis ${totals.a<totals.b?'A':'B'} est inférieur de ${amount(difference)} TTC, sous réserve d’un périmètre équivalent.`;
+   results.hidden=false;
+  });
+ }
+}
+if(!customElements.get('traiteur-comparator'))customElements.define('traiteur-comparator',TraiteurComparator);
+</script>
+<style>
+.tc{display:block;margin:32px 0;overflow:hidden;border:1px solid #cbd4ce;border-radius:16px;background:#f1f3f3;color:#1e2424;line-height:1.6}.tc *,.tc *::before,.tc *::after{box-sizing:border-box}.tc [hidden]{display:none!important}.tc__header{padding:28px;background:#0c4023;color:#f1f3f3}.tc__eyebrow{margin:0 0 8px;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.tc__header h2{margin:0 0 12px;color:inherit;font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;scroll-margin-top:100px}.tc__header p:last-child{margin:0}.tc form,.tc__results,.tc__footer{padding:24px}.tc__notice{margin:0 0 24px;padding:16px;border-left:4px solid #eb5e55;background:#fff}.tc fieldset{min-width:0;margin:0 0 24px;padding:20px;border:1px solid #cbd4ce;border-radius:10px}.tc legend{padding:0 8px;font-weight:700}.tc__guests,.tc__offers,.tc__totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.tc__offer{background:#fff}.tc__field+.tc__field{margin-top:18px}.tc label,.tc small{display:block}.tc label{font-size:.9rem;font-weight:600}.tc small{margin-top:6px;color:#48564e;font-size:.8rem}.tc input[type=number]{width:100%;min-height:46px;margin-top:8px;padding:10px 12px;border:1px solid #718477;border-radius:6px;background:#fff;color:#1e2424;font:inherit}.tc__checks label{display:flex;gap:12px;align-items:flex-start;font-weight:400}.tc input[type=checkbox]{flex-shrink:0;width:20px;height:20px;margin-top:3px;accent-color:#0c4023}.tc__actions{display:flex;flex-wrap:wrap;gap:12px}.tc button{min-height:46px;padding:12px 18px;border:1px solid #0c4023;border-radius:6px;background:#0c4023;color:#fff;font:inherit;font-weight:700;cursor:pointer}.tc button:hover{background:#1e2424}.tc button.tc__reset{background:transparent;color:#0c4023}.tc :is(input,button,a):focus-visible{outline:3px solid #eb5e55;outline-offset:3px}.tc__error{padding:14px;border-left:4px solid #a92c25;background:#fff;color:#8b241f}.tc__results:has(.tc__result-content[hidden]){display:none}.tc__results{border-top:1px solid #cbd4ce;background:#fff}.tc__results h3{margin:0 0 20px}.tc__total{padding:18px;border:1px solid #cbd4ce;border-radius:10px;background:#f1f3f3}.tc__total h4,.tc__total p{margin:0 0 8px}.tc__amount{color:#0c4023;font-size:clamp(1.3rem,3vw,1.8rem);font-weight:700;overflow-wrap:anywhere}.tc__difference{padding-left:14px;border-left:4px solid #eb5e55;font-weight:700}.tc__explanation,.tc__footer p{font-size:.82rem}.tc__footer{border-top:1px solid #cbd4ce}.tc__footer a{display:block;margin-bottom:10px;color:#0c4023;text-decoration:underline;text-underline-offset:3px}.tc__footer p{margin-bottom:0}@media(max-width:640px){.tc__guests,.tc__offers,.tc__totals{grid-template-columns:minmax(0,1fr)}.tc__header,.tc form,.tc__results,.tc__footer{padding:18px}.tc fieldset{padding:14px}.tc__actions button{width:100%}}
+</style>
